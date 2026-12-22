@@ -290,6 +290,25 @@ function formatDate(date: Date): string {
     font-style: italic;
   }
 
+  .prose-blog :global(figure) {
+    margin: 2rem 0;
+  }
+
+  .prose-blog :global(figure img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 1rem;
+  }
+
+  .prose-blog :global(figcaption) {
+    color: var(--color-text-muted);
+    font-size: 0.875rem;
+    line-height: 1.5;
+    margin-top: 0.75rem;
+    text-align: center;
+  }
+
   .prose-blog :global(hr) {
     border-color: var(--color-outline-variant);
     margin: 2.5rem 0;
