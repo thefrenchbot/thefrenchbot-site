@@ -194,6 +194,68 @@ function formatDate(date: Date): string {
   </div>
 </BaseLayout>
 
+<script>
+  // Bouton « Copier le prompt » sur les blocs de code et sur les citations qui
+  // s'ouvrent par un libellé seul en gras :
+  //   > **La maison**
+  //   >
+  //   > Utilise 3D Builds pour…
+  // Les autres citations (témoignages, répliques) n'ont pas de bouton.
+  async function copyText(text: string): Promise<boolean> {
+    try {
+      await navigator.clipboard.writeText(text);
+      return true;
+    } catch {
+      // Navigateurs intégrés (LinkedIn, Instagram…) qui bloquent l'API Clipboard.
+      const area = document.createElement('textarea');
+      area.value = text;
+      area.readOnly = true;
+      area.style.cssText = 'position:fixed;top:0;opacity:0';
+      document.body.append(area);
+      area.select();
+      const ok = document.execCommand('copy');
+      area.remove();
+      return ok;
+    }
+  }
+
+  function createButton(getText: () => string): HTMLButtonElement {
+    const button = document.createElement('button');
+    const label = 'Copier le prompt';
+    let timer: number | undefined;
+    button.type = 'button';
+    button.className = 'copy-prompt';
+    button.textContent = label;
+    button.setAttribute('aria-live', 'polite');
+    button.addEventListener('click', async () => {
+      const ok = await copyText(getText());
+      button.textContent = ok ? 'Copié' : 'Copie impossible';
+      button.focus({ preventScroll: true });
+      clearTimeout(timer);
+      timer = window.setTimeout(() => (button.textContent = label), 2000);
+    });
+    return button;
+  }
+
+  for (const quote of document.querySelectorAll('.prose-blog blockquote')) {
+    const [title, ...body] = quote.children;
+    const strong = title?.firstElementChild;
+    const isLabel =
+      title?.tagName === 'P' && strong?.tagName === 'STRONG' && title.textContent?.trim() === strong.textContent?.trim();
+    if (!isLabel || body.length === 0) continue;
+    title.classList.add('prompt-title');
+    title.append(createButton(() => body.map((el) => el.textContent?.trim()).join('\n\n')));
+  }
+
+  for (const pre of document.querySelectorAll('.prose-blog pre')) {
+    const text = pre.textContent?.trim() ?? '';
+    const bar = document.createElement('div');
+    bar.className = 'prompt-bar';
+    bar.append(createButton(() => text));
+    pre.before(bar);
+  }
+</script>
+
 <style>
   .prose-blog :global(h2) {
     font-family: var(--font-headline);
@@ -288,6 +350,46 @@ function formatDate(date: Date): string {
     margin: 1.5rem 0;
     color: var(--color-text-muted);
     font-style: italic;
+  }
+
+  .prose-blog :global(.prompt-title) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .prose-blog :global(.prompt-bar) {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 0.5rem;
+  }
+
+  .prose-blog :global(.copy-prompt) {
+    flex: none;
+    min-width: 9.5rem;
+    min-height: 2.5rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--color-outline-variant);
+    border-radius: 9999px;
+    background: var(--color-bg-surface-high);
+    color: var(--color-text-primary);
+    font-family: var(--font-headline);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    font-style: normal;
+    line-height: 1.2;
+    cursor: pointer;
+    transition: border-color 0.2s;
+  }
+
+  .prose-blog :global(.copy-prompt:hover) {
+    border-color: var(--color-primary-light);
+  }
+
+  .prose-blog :global(.copy-prompt:focus-visible) {
+    outline: 2px solid var(--color-primary-light);
+    outline-offset: 3px;
   }
 
   .prose-blog :global(figure) {
