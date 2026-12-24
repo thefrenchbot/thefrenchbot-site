@@ -119,7 +119,9 @@ Si vous ne faites qu'une chose cette semaine, c'est celle-là :
 
 **Prenez un avis d'imposition fictif (ou anonymisé), uploadez-le dans Claude, et écrivez ce prompt :**
 
-> "Tu es un expert en gestion de patrimoine. Analyse cet avis d'imposition et produis : (1) un résumé du foyer fiscal, (2) une lecture des revenus, (3) une lecture fiscale avec scoring urgence, (4) les points d'attention à creuser, (5) cinq questions à poser au client en rendez-vous, (6) une synthèse avec plan d'action."
+> **L'avis d'imposition**
+>
+> Tu es un expert en gestion de patrimoine. Analyse cet avis d'imposition et produis : (1) un résumé du foyer fiscal, (2) une lecture des revenus, (3) une lecture fiscale avec scoring urgence, (4) les points d'attention à creuser, (5) cinq questions à poser au client en rendez-vous, (6) une synthèse avec plan d'action.
 
 Regardez ce que ça donne. Pas en théorie. Maintenant.
 

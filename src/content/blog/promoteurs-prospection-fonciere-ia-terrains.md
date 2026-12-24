@@ -72,6 +72,8 @@ Brutal, mais libérateur.
 
 **Un point de départ à copier :**
 
+> **La recherche de terrains**
+>
 > À [commune], trouve des terrains d'au moins 1 000 m², avec moins de 20 % d'emprise bâtie, à moins de 10 minutes à pied d'un arrêt de tramway. Pour chacun : références cadastrales, carte, zonage du PLU, contraintes, interlocuteur à contacter. Signale tout ce que tu n'as pas pu vérifier.
 
 La dernière phrase n'est pas décorative. C'est elle qui vous protège.

@@ -68,7 +68,9 @@ Avec un outil comme Claude, vous pouvez partir d'un simple logo, d'une charte gr
 
 Par exemple :
 
-> "Crée-moi une présentation de 3 slides pour présenter mon cabinet de gestion de patrimoine. Respecte ma charte graphique, mets en avant nos expertises, nos chiffres clés, notre promesse client et prépare un format modifiable dans PowerPoint."
+> **La présentation du cabinet**
+>
+> Crée-moi une présentation de 3 slides pour présenter mon cabinet de gestion de patrimoine. Respecte ma charte graphique, mets en avant nos expertises, nos chiffres clés, notre promesse client et prépare un format modifiable dans PowerPoint.
 
 L'intérêt, ce n'est pas d'obtenir une présentation parfaite du premier coup.
 
@@ -98,7 +100,9 @@ Avec l'intégration de Claude dans Outlook ou Gmail, vous pouvez rédiger direct
 
 Par exemple :
 
-> "Rédige un mail à Monsieur Martin pour lui rappeler qu'il nous manque son dernier avis d'imposition, le tableau d'amortissement de son prêt immobilier et son relevé d'épargne salariale. Le ton doit être professionnel, clair et rassurant. Propose-lui aussi un créneau d'échange si besoin."
+> **Les pièces manquantes**
+>
+> Rédige un mail à Monsieur Martin pour lui rappeler qu'il nous manque son dernier avis d'imposition, le tableau d'amortissement de son prêt immobilier et son relevé d'épargne salariale. Le ton doit être professionnel, clair et rassurant. Propose-lui aussi un créneau d'échange si besoin.
 
 Ce type de demande permet de gagner du temps sans sacrifier la qualité.
 
@@ -122,7 +126,9 @@ Avec l'IA, vous pouvez préparer un support pédagogique beaucoup plus rapidemen
 
 Par exemple :
 
-> "Je suis conseiller en gestion de patrimoine. Mon client envisage d'investir 100 000 € dans une SCPI. Prépare une synthèse claire avec les points forts, les points de vigilance, une projection pédagogique sur 2, 5 et 10 ans, et une explication simple des hypothèses utilisées."
+> **La synthèse SCPI**
+>
+> Je suis conseiller en gestion de patrimoine. Mon client envisage d'investir 100 000 € dans une SCPI. Prépare une synthèse claire avec les points forts, les points de vigilance, une projection pédagogique sur 2, 5 et 10 ans, et une explication simple des hypothèses utilisées.
 
 Évidemment, ce travail doit être vérifié. Évidemment, les données doivent être à jour. Évidemment, ce n'est pas un conseil automatisé à envoyer brut au client.
 

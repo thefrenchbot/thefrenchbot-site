@@ -20,7 +20,9 @@ Je viens de passer une semaine à tester une approche qui change cette équation
 
 Nate Herk, créateur de contenu américain, a publié une démonstration qui m'a arrêté net dans mon scroll : **il déplace son visage sur l'écran et ajoute des graphiques animés à une vidéo en donnant des instructions vocales**. Pas en ouvrant Premiere Pro. Pas en cherchant un plugin. En parlant.
 
-"Déplace mon visage en bas à gauche. Ajoute une bannière animée qui présente le concept. Insère des sous-titres avec ma charte graphique."
+> **Le montage vidéo**
+>
+> Déplace mon visage en bas à gauche. Ajoute une bannière animée qui présente le concept. Insère des sous-titres avec ma charte graphique.
 
 Et Claude le fait.
 

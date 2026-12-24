@@ -54,7 +54,9 @@ Et là, première leçon qui compte pour vous : ce n'est pas Claude qui invente 
 
 Une fois la charte créée, j'ai demandé à Claude de générer une plaquette de vente. Le brief était volontairement simple, écrit en langage naturel, comme on parlerait à un collaborateur :
 
-"Je suis promoteur immobilier, j'ai trois T2 et quatre T3 à vendre, le reste tu inventes. Mets en avant le côté luxe, dans l'esprit Cheval Blanc Patrimoine."
+> **La plaquette immobilière**
+>
+> Je suis promoteur immobilier, j'ai trois T2 et quatre T3 à vendre, le reste tu inventes. Mets en avant le côté luxe, dans l'esprit Cheval Blanc Patrimoine.
 
 J'ai ajouté des photos de biens trouvées sur internet — des villas dans le sud, vue mer, ambiance Méditerranée.
 

@@ -104,6 +104,8 @@ Le deuxième cas d'usage part d'un élément que beaucoup d'entreprises possède
 
 Une fois l'appel terminé, je copie le transcript dans Claude et je lui donne cette instruction :
 
+> **La fiche client**
+>
 > Vérifie si ce client existe dans HubSpot. S'il existe, mets sa fiche à jour avec les informations importantes de notre échange. Ajoute également une tâche de relance dans sept jours.
 
 Claude interroge le CRM, retrouve la fiche du client et analyse l'échange pour en extraire les informations utiles : besoin exprimé, nature de l'accompagnement, montant évoqué, prochaine étape et date de suivi.
@@ -130,6 +132,8 @@ Avec les bons connecteurs, Claude peut s'appuyer sur des outils métiers comme P
 
 Un collaborateur pourrait par exemple demander :
 
+> **La lettre de mission**
+>
 > Retrouve les informations de ce nouveau client à partir de son numéro SIREN, vérifie les éléments disponibles dans notre dossier, puis prépare une première version de sa lettre de mission à partir de notre modèle.
 
 Autre scénario : à la fin de l'exercice, Claude rassemble les données utiles, les organise et prépare une présentation claire pour le rendez-vous de bilan.

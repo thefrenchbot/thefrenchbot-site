@@ -54,7 +54,9 @@ Plus précisément, un script Google Apps Script. Ne fuyez pas tout de suite. Un
 
 Ma demande ressemble à ça, souvent dictée à la voix :
 
-« Je veux que tu me fasses un script Google Apps Script qui crée un Google Form avec toutes ces questions. Ajoute une description en introduction et un message de remerciement à la fin. »
+> **Le questionnaire**
+>
+> Je veux que tu me fasses un script Google Apps Script qui crée un Google Form avec toutes ces questions. Ajoute une description en introduction et un message de remerciement à la fin.
 
 C'est tout.
 

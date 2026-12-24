@@ -48,7 +48,9 @@ Vous savez quoi ? C'est exactement ce que ferait un bon assistant commercial. Sa
 
 Voici le prompt exact que j'ai utilisé :
 
-> *"Utilise Apify avec un scrappeur Google Maps et donne-moi tous les cabinets comptables sur Dijon ou dans un rayon de 20 km."*
+> **Les cabinets comptables**
+>
+> Utilise Apify avec un scrappeur Google Maps et donne-moi tous les cabinets comptables sur Dijon ou dans un rayon de 20 km.
 
 Simple. Direct. Spécifique.
 

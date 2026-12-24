@@ -36,7 +36,9 @@ Avec les connecteurs, **ChatGPT ou Claude peuvent accéder aux informations auto
 
 Vous pourriez alors formuler une demande comme :
 
-> « Analyse mon rendez-vous commercial d'hier, retrouve les précédents échanges avec ce prospect, prépare une proposition commerciale et crée une tâche de relance dans mon CRM. »
+> **Le suivi de rendez-vous**
+>
+> Analyse mon rendez-vous commercial d'hier, retrouve les précédents échanges avec ce prospect, prépare une proposition commerciale et crée une tâche de relance dans mon CRM.
 
 L'IA peut rechercher les informations utiles et, lorsque les connecteurs et autorisations le permettent, effectuer les actions demandées.
 
@@ -152,7 +154,9 @@ Chaque mois, le dirigeant doit vérifier les règlements, identifier les retards
 
 Avec une connexion entre son logiciel comptable, son IA et sa messagerie, il peut demander :
 
-> « Recherche les factures échues et non réglées, prépare un email de relance personnalisé pour chaque client et classe les dossiers par ancienneté du retard. »
+> **Les factures en retard**
+>
+> Recherche les factures échues et non réglées, prépare un email de relance personnalisé pour chaque client et classe les dossiers par ancienneté du retard.
 
 L'assistant peut alors exploiter les données accessibles pour préparer les relances.
 

@@ -46,7 +46,9 @@ Le modèle ? Sonnet 4.6. C'est l'équilibre parfait entre performance et rapidit
 
 Voilà ce que j'ai tapé dans Claude Code. Mot pour mot :
 
-> "Je veux que tu déploies un site internet Astro qui va me permettre ensuite d'être déployé sur Vercel. Avec ce site internet, je veux présenter mes formations sur l'intelligence artificielle à Dijon en présentiel."
+> **Le site internet**
+>
+> Je veux que tu déploies un site internet Astro qui va me permettre ensuite d'être déployé sur Vercel. Avec ce site internet, je veux présenter mes formations sur l'intelligence artificielle à Dijon en présentiel.
 
 C'est tout. Pas de specs techniques. Pas de brief de 40 pages. Une phrase.
 

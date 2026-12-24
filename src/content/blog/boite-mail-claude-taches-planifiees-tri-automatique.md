@@ -32,6 +32,8 @@ Le principe est simple : vous décrivez ce que vous voulez, Claude vous pose des
 
 Voici ce que j'ai dicté à Claude, à la voix, sans chercher à faire joli :
 
+> **Le tri du matin**
+>
 > Je souhaite créer une tâche planifiée qui regarde chaque matin à 5 h tous les mails de ma boîte. Classe-les avec des libellés : urgent, modéré, faible. Pose-moi d'abord des questions sur mon métier pour adapter les priorités. Ensuite, génère des brouillons de réponse, en te basant uniquement sur ma façon d'écrire : scanne mes mails envoyés et copie mon ton.
 
 C'est tout.

@@ -36,6 +36,8 @@ Mon take personnel : d'ici quelques mois, tout le monde dictera ses demandes à 
 
 Je suis dans un document. J'appuie sur le raccourci et je parle, comme à un collègue :
 
+> **Le tri des mails**
+>
 > Bonjour Claude, prépare-moi un prompt qui va consulter ma boîte mail tous les matins, repérer les mails en attente et les prioriser. Ensuite, regarde mon agenda et crée une tâche planifiée pour que je reste à jour. Réponds aussi à tous mes brouillons.
 
 Résultat ? Un prompt propre, ponctué, structuré. Pas un pavé de transcription brute.

@@ -56,7 +56,9 @@ C'est l'étape que la plupart des gens ratent. Et c'est pourtant la plus puissan
 
 Avant de fermer ChatGPT, utilisez-le une dernière fois. Collez-lui ce prompt :
 
-> *"Tu me connais depuis [X mois/années]. Je migre vers un autre assistant. Donne-moi en plusieurs pages : mon identité, mon contexte professionnel, mon style de communication, ma façon de travailler, mes projets en cours, mes préférences et habitudes."*
+> **Le transfert de mémoire**
+>
+> Tu me connais depuis [X mois/années]. Je migre vers un autre assistant. Donne-moi en plusieurs pages : mon identité, mon contexte professionnel, mon style de communication, ma façon de travailler, mes projets en cours, mes préférences et habitudes.
 
 Ce que vous obtenez en sortie, c'est un **passeport IA** : une synthèse intelligente rédigée par celui qui vous connaît le mieux parmi les assistants. Plusieurs pages denses, organisées, exploitables.
 

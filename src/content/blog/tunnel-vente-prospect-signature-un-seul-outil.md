@@ -38,7 +38,9 @@ Pour ça j'utilise Claude connecté à un outil qui s'appelle Apify. Apify, c'es
 
 Concrètement, voilà ce que je fais. Je dicte à Claude — oui, à la voix, parce que ça me permet de partir dans une longue narration et de lui donner un contexte énorme :
 
-> « Bonjour Claude, je suis formateur en IA. Fais-moi une liste de 15 agences immobilières sur Dijon, classées de la plus grosse structure à la plus petite. Utilise Apify. »
+> **Les agences immobilières**
+>
+> Bonjour Claude, je suis formateur en IA. Fais-moi une liste de 15 agences immobilières sur Dijon, classées de la plus grosse structure à la plus petite. Utilise Apify.
 
 Quelques secondes plus tard, j'ai ma liste. Foncia Transaction Dijon en tête, avec numéro de téléphone. Je peux enchaîner : va me chercher les adresses mail, va me trouver sur LinkedIn le responsable RH de chaque agence — parce que c'est lui qui décide des formations, pas le standard.
 
@@ -70,7 +72,9 @@ Sauf que ce CRM, je l'ai connecté à Claude.
 
 Ce qui veut dire que chaque matin, je peux lui demander :
 
-> « Liste-moi mes cinq dernières tâches sur HubSpot, et rédige-moi les mails de relance qui vont avec. »
+> **Les relances du matin**
+>
+> Liste-moi mes cinq dernières tâches sur HubSpot, et rédige-moi les mails de relance qui vont avec.
 
 Il va chercher dans le CRM. Il croise avec ma boîte mail. Il me sort des relances 100 % personnalisées, prêtes à partir. Ce prospect qui n'a pas répondu à mon devis ? Il a déjà son mail de relance rédigé avant même que j'aie fini mon café.
 

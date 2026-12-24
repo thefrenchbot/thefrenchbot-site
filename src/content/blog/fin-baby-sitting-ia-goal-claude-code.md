@@ -79,9 +79,11 @@ J'avais une liste de prospects : des gens qui m'avaient contacté, qui s'étaien
 
 Ma requête à Claude Code, avec `/goal` :
 
-> *Effectue une recherche approfondie sur chacun de ces prospects. Pour chaque personne, crée un fichier Markdown nommé selon son nom, structuré en quatre sections : présentation de l'entrepreneur ou de l'entreprise / outils technologiques actuellement utilisés / points de douleur probables liés à l'adoption de l'IA / angle d'approche personnalisé pour mes services.*
+> **Les briefs prospects**
 >
-> *Sortie : un dossier "brief-prospect-thefrenchbot" dans mes téléchargements. La tâche est terminée quand chaque prospect du fichier source a son fichier Markdown avec ses quatre sections complètes. Limite : 20 itérations maximum.*
+> Effectue une recherche approfondie sur chacun de ces prospects. Pour chaque personne, crée un fichier Markdown nommé selon son nom, structuré en quatre sections : présentation de l'entrepreneur ou de l'entreprise / outils technologiques actuellement utilisés / points de douleur probables liés à l'adoption de l'IA / angle d'approche personnalisé pour mes services.
+>
+> Sortie : un dossier "brief-prospect-thefrenchbot" dans mes téléchargements. La tâche est terminée quand chaque prospect du fichier source a son fichier Markdown avec ses quatre sections complètes. Limite : 20 itérations maximum.
 
 Résultat : pendant que je répondais à des messages, que je passais un appel, que je faisais autre chose — Claude travaillait.
 
