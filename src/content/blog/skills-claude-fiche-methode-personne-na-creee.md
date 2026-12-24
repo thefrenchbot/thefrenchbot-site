@@ -4,6 +4,7 @@ description: "Une skill, c'est une fiche méthode que Claude applique à chaque 
 pubDate: 2026-11-17
 author: "Julian Luneau"
 tags: ["Claude", "Skills", "Automatisation", "Productivité"]
+image: "/images/blog/skills-claude-fiche-methode-personne-na-creee/claude-sans-skill-avec-skill.jpg"
 ---
 
 Plus de cinquante skills dans mon Claude. Et dans les entreprises que j'accompagne, très peu de gens en ont créé ne serait-ce qu'une.
@@ -12,7 +13,10 @@ Aïe.
 
 Pourtant, c'est la fonction qui change le plus la donne au quotidien. Alors on revient au b.a.-ba, parce que sans les bases, le reste ne sert à rien.
 
-[IMAGE : capture de l'onglet Personnalisation > Skills dans Claude]
+<figure>
+  <a href="/images/blog/skills-claude-fiche-methode-personne-na-creee/liste-skills-claude.webp" target="_blank" rel="noopener"><img src="/images/blog/skills-claude-fiche-methode-personne-na-creee/liste-skills-claude.webp" alt="Liste de skills installés dans Claude" width="720" height="320" loading="lazy" decoding="async"></a>
+  <figcaption>Un extrait de ma liste de skills. Un métier, une fiche, un déclencheur. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ## Une skill, c'est quoi ?
 
@@ -35,7 +39,10 @@ Quelques familles qui marchent très bien :
 - **Les chiffrages** : dans le bâtiment, une skill de métrés qui range les quantités de matériaux par type de pièce.
 - **L'écriture** : une skill qui reproduit votre façon de répondre à vos mails.
 
-[IMAGE : exemple de livrable généré avec une skill, avant / après]
+<figure>
+  <a href="/images/blog/skills-claude-fiche-methode-personne-na-creee/avant-apres-skill.webp" target="_blank" rel="noopener"><img src="/images/blog/skills-claude-fiche-methode-personne-na-creee/avant-apres-skill.webp" alt="Illustration : comparaison entre « Sans skill » (Page blanche, Tout réexpliquer) et « Avec une skill » (Fiche méthode, Format imposé, Livrable prêt)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La page blanche, c'est un choix. Illustration.</figcaption>
+</figure>
 
 ## La skill d'écriture : la plus rentable, la plus sous-estimée
 
@@ -63,7 +70,10 @@ Je n'ai rien relancé à la main. Et personne n'a été oublié.
 
 Voilà la mécanique : **fiche méthode, puis planification, puis exécution.** Sans la première étape, les deux autres n'existent pas. C'est pour ça que les skills sont la porte d'entrée vers l'automatisation, et pas un gadget de plus.
 
-[IMAGE : schéma en 3 étapes : skill, planification, exécution]
+<figure>
+  <a href="/images/blog/skills-claude-fiche-methode-personne-na-creee/fiche-planification-execution.webp" target="_blank" rel="noopener"><img src="/images/blog/skills-claude-fiche-methode-personne-na-creee/fiche-planification-execution.webp" alt="Illustration : Trois étapes, dans l&#x27;ordre : Fiche méthode → Planification → Exécution" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Sans la première, les deux autres n'existent pas. Illustration.</figcaption>
+</figure>
 
 ## « Moi, j'utilise ma tête, pas l'IA »
 

@@ -4,6 +4,7 @@ description: "Comment j'ai récupéré 1 500 cabinets comptables et plus de 800 
 pubDate: 2026-12-19
 author: "Julian Luneau"
 tags: ["Prospection IA", "Firecrawl", "ChatGPT", "Claude", "MCP", "Brevo", "RGPD"]
+image: "/images/blog/prospection-ia-1500-cabinets-comptables-45-minutes/prospection-ia-1500-cabinets.jpg"
 ---
 
 **1 500 cabinets comptables. Entre 800 et 950 emails professionnels. 45 minutes.**
@@ -37,6 +38,11 @@ On s'est posé la question que tout le monde se pose : comment aller chercher ce
 - Sur les cinq villes, plus de 1 500 cabinets et entre 800 et 950 emails
 
 **Le coût.** Ce run m'a consommé environ 1 500 crédits Firecrawl. L'offre gratuite donne un quota mensuel de crédits (vérifiez la grille actuelle, elle évolue). Vous n'irez peut-être pas aussi loin que moi. Mais récolter déjà 700 adresses, c'est puissant.
+
+<figure>
+  <a href="/images/blog/prospection-ia-1500-cabinets-comptables-45-minutes/tarifs-firecrawl.webp" target="_blank" rel="noopener"><img src="/images/blog/prospection-ia-1500-cabinets-comptables-45-minutes/tarifs-firecrawl.webp" alt="Page tarifs de Firecrawl avec 1 000 crédits gratuits par mois" width="1124" height="627" loading="lazy" decoding="async"></a>
+  <figcaption>Firecrawl démarre à 0 €, avec 1 000 crédits par mois. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ## Le piège : « c'est public, donc c'est légal »
 

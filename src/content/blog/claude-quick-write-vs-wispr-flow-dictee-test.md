@@ -4,6 +4,7 @@ description: "Claude lance Quick Write, sa dictée intégrée gratuite. Je l'ai 
 pubDate: 2026-12-21
 author: "Julian Luneau"
 tags: ["Claude", "Wispr Flow", "Productivité", "Dictée"]
+image: "/images/blog/claude-quick-write-vs-wispr-flow-dictee-test/claude-contre-wispr-flow.jpg"
 ---
 
 Jusqu'à 4 fois plus vite. C'est ce que vous pouvez gagner en dictant un long prompt au lieu de le taper.
@@ -37,7 +38,10 @@ Ensuite, maintenez la touche **Commande de droite** sur Mac, ou **Contrôle droi
 
 Une limite à connaître : la dictée s'arrête au bout de 2 minutes. Pour un long brief, procédez en plusieurs fois.
 
-[IMAGE : capture du réglage « Dictez partout » dans l'application Claude]
+<figure>
+  <a href="/images/blog/claude-quick-write-vs-wispr-flow-dictee-test/grille-comparaison-dictee.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-quick-write-vs-wispr-flow-dictee-test/grille-comparaison-dictee.webp" alt="Grille de comparaison entre Claude et Wispr Flow sur cinq critères" width="1050" height="740" loading="lazy" decoding="async"></a>
+  <figcaption>La grille de notation, prise en cours de route : cinq critères, un point à la fois. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ## Le match : même phrases, deux outils
 

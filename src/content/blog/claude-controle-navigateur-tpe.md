@@ -4,6 +4,7 @@ description: "Claude pilote Chrome à votre place : recherche, lecture, navigati
 pubDate: 2026-10-02
 author: "Julian Luneau"
 tags: ["IA", "Claude", "Navigateur", "TPE", "Productivité"]
+image: "/images/blog/claude-controle-navigateur-tpe/claude-curseur-navigateur.jpg"
 ---
 
 Imaginez. Vous lancez une requête, vous croisez les bras, et l'écran se surligne en orange. La souris bouge toute seule. Elle clique, elle capture l'écran, elle navigue.
@@ -25,6 +26,11 @@ C'est lui qui conduit. Vous lui donnez le cap, rien de plus.
 Parlons vrai : le contrôle du navigateur n'est pas toujours la bonne option.
 
 Si vous avez un connecteur vers votre messagerie, n'envoyez pas Claude fouiller dans votre boîte mail via Chrome. C'est lent et inutile. Avec un connecteur, vous lui dites « regarde mes mails, réponds à mon directeur technique, réponds à Isabelle » et c'est réglé, en direct.
+
+<figure>
+  <a href="/images/blog/claude-controle-navigateur-tpe/claude-in-chrome-pilote-site.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-controle-navigateur-tpe/claude-in-chrome-pilote-site.webp" alt="Claude in Chrome en train de naviguer sur thefrenchbot.com" width="1600" height="725" loading="lazy" decoding="async"></a>
+  <figcaption>Claude in Chrome aux commandes, en direct sur notre propre site. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Le navigateur prend le relais quand il n'y a pas de connecteur. Et là, c'est redoutable.
 

@@ -4,6 +4,7 @@ description: "Il n'y a pas un Claude, mais trois niveaux d'outils. Chat réfléc
 pubDate: 2026-07-16
 author: "Julian Luneau"
 tags: ["Claude", "Productivité", "IA", "Automatisation", "Formation"]
+image: "/images/blog/claude-chat-cowork-code-difference/chat-cowork-code.jpg"
 ---
 
 350 dossiers clients à trier et renommer. 2 minutes 30 pour les traiter. Pas une équipe entière un vendredi soir. Une IA, seule, pendant que le conseiller en gestion de patrimoine buvait son café.
@@ -61,6 +62,11 @@ Voilà le tableau simple à garder en tête :
 - **Vous avez un besoin métier récurrent qui mérite un outil dédié** → Claude Code construit la solution.
 
 Un cabinet comptable qui étudie des fichiers Excel toute la journée n'a pas les mêmes besoins qu'un courtier en crédit qui veut automatiser ses relances LinkedIn ou qu'un conseiller en gestion de patrimoine qui veut proposer un audit interactif à ses clients. Trois métiers, trois usages, trois niveaux d'outils. Pas UN outil magique qu'on utilise au hasard.
+
+<figure>
+  <a href="/images/blog/claude-chat-cowork-code-difference/choisir-le-bon-niveau.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-chat-cowork-code-difference/choisir-le-bon-niveau.webp" alt="Illustration : liste « Votre besoin, votre niveau » : Une question ou un mail, Une tâche répétitive, Un outil sur mesure" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La plupart des gens restent au premier étage. Illustration.</figcaption>
+</figure>
 
 Arf. C'est là que la plupart des dirigeants perdent un temps fou : ils tapent leurs questions dans le chat pendant six mois avant de découvrir qu'ils auraient pu déléguer 80% de leurs tâches administratives à Cowork depuis le début.
 

@@ -4,6 +4,7 @@ description: "Des prospects qui traînent depuis trois semaines, des relances ou
 pubDate: 2026-05-10
 author: "Julian Luneau"
 tags: ["CRM", "Airtable", "Automatisation", "Claude", "Gestion client", "TPE PME"]
+image: "/images/blog/crm-claude-airtable-automatisation/crm-claude-airtable.jpg"
 ---
 
 Vous avez des prospects qui traînent dans Airtable depuis trois semaines. Des fiches incomplètes. Des relances que vous avez "prévues de faire" depuis lundi. Un pipeline commercial qui ressemble plus à un cimetière de bonnes intentions qu'à une machine à vendre.
@@ -29,6 +30,11 @@ C'est exactement là que Claude change les règles du jeu. Pas en théorie — e
 ## Ce que ça donne concrètement : trois cas d'usage qui valent de l'or
 
 Je vais vous montrer ce que j'ai fait moi-même, avec mon propre CRM Airtable, depuis le chat Claude. Sans script. Sans développeur. Sans magie noire.
+
+<figure>
+  <a href="/images/blog/crm-claude-airtable-automatisation/relances-prioritaires.webp" target="_blank" rel="noopener"><img src="/images/blog/crm-claude-airtable-automatisation/relances-prioritaires.webp" alt="Illustration : tableau « À rappeler cette semaine » (Contact, Statut, Raison)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La liste, la raison, l'ordre. Exemple fictif.</figcaption>
+</figure>
 
 ### Cas n°1 : identifier les 20 contacts à relancer en priorité cette semaine
 

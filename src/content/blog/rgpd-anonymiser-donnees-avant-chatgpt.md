@@ -4,6 +4,7 @@ description: "Trois outils concrets pour anonymiser vos données sensibles avant
 pubDate: 2026-08-29
 author: "Julian Luneau"
 tags: ["RGPD", "IA", "Anonymisation"]
+image: "/images/blog/rgpd-anonymiser-donnees-avant-chatgpt/anonymiser-donnees.jpg"
 ---
 
 La CNIL n'a pas besoin de vous prendre la main dans le sac. Il lui suffit d'un signalement, d'un contrôle de routine, ou d'un client mécontent qui pose la mauvaise question. Et si vous êtes avocat, médecin, ou expert-comptable, la question qui tue est simple : "Vous avez collé mon dossier où, exactement ?"
@@ -25,6 +26,11 @@ Deux discours dominent en ce moment. Le premier : "L'IA c'est risqué, on n'y to
 ## Microsoft Presidio : l'option open source pour les cabinets équipés
 
 Premier outil : **Microsoft Presidio**. C'est une solution open source, donc gratuite à l'usage, qui tourne en local.
+
+<figure>
+  <a href="/images/blog/rgpd-anonymiser-donnees-avant-chatgpt/outils-anonymisation.webp" target="_blank" rel="noopener"><img src="/images/blog/rgpd-anonymiser-donnees-avant-chatgpt/outils-anonymisation.webp" alt="Illustration : liste « Trois outils » : Microsoft Presidio, Aux Redxs, Limina" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Local, en ligne ou en test. Choisissez selon vos contraintes. Illustration.</figcaption>
+</figure>
 
 L'avantage est évident : vos données ne sortent jamais de chez vous. Aucune donnée envoyée à un serveur tiers. Pour un cabinet qui manipule des dossiers médicaux ou des pièces judiciaires, c'est exactement le niveau de contrôle qu'on cherche.
 

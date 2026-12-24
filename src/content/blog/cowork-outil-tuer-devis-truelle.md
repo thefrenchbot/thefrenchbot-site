@@ -4,6 +4,7 @@ description: "Claude Cowork transforme la gestion des devis dans le bâtiment. C
 pubDate: 2026-08-15
 author: "Julian Luneau"
 tags: ["Claude", "Cowork", "Bâtiment", "Productivité", "Formation IA"]
+image: "/images/blog/cowork-outil-tuer-devis-truelle/devis-moins-24h.jpg"
 ---
 
 Vous répondez à vos clients en 3 jours. Votre concurrent répond en 3 heures. Devinez qui signe le chantier.
@@ -57,6 +58,11 @@ Exemple concret : je lui donne un devis type de plomberie, mes tarifs, et je tra
 ## Le scénario terrain : de la fuite au devis envoyé en 5 minutes
 
 Prenons un cas réel. Vous intervenez chez un client pour une fuite. Vous sortez votre téléphone, vous dictez : "J'ai une fuite chez Madame Onfleur, sur un mitigeur, il faut remplacer le flexible. Fais-moi un devis avec mes tarifs."
+
+<figure>
+  <a href="/images/blog/cowork-outil-tuer-devis-truelle/fuite-au-devis.webp" target="_blank" rel="noopener"><img src="/images/blog/cowork-outil-tuer-devis-truelle/fuite-au-devis.webp" alt="Illustration : De la fuite au devis : Appel client → Description → Cowork → Devis chiffré → Envoyé" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Cinq minutes, depuis le chantier. Illustration.</figcaption>
+</figure>
 
 Grâce à la skill configurée en amont, Claude génère le devis à partir de votre gabarit, avec vos prestations, vos montants, vos formules de calcul déjà en place. Et parce qu'il est connecté à votre boîte mail — Gmail ou Outlook, peu importe — il peut l'envoyer automatiquement.
 

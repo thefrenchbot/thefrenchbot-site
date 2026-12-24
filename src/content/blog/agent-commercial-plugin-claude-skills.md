@@ -4,6 +4,7 @@ description: "14 skills empilées dans un seul plugin, c'est la mort assurée. R
 pubDate: 2026-09-01
 author: "Julian Luneau"
 tags: ["Claude", "Skills", "Plugin", "Prospection", "Formation IA"]
+image: "/images/blog/agent-commercial-plugin-claude-skills/14-skills-un-plugin.jpg"
 ---
 
 **14 skills empilées dans un seul outil. Résultat : la mort assurée.** C'est Claude lui-même qui me l'a dit, en pleine démo, devant mes clients.
@@ -31,6 +32,11 @@ Alors j'ai décidé de construire, en direct, un plugin agent commercial.
 ## L'agent commercial : donner une cible, obtenir un client
 
 L'idée de départ était simple sur le papier. Je donne une offre, une cible, un persona type. Le plugin fait le reste : il trouve le bon prospect, détecte qui peut faire l'introduction, prépare le script d'appel.
+
+<figure>
+  <a href="/images/blog/agent-commercial-plugin-claude-skills/agent-commercial-etapes.webp" target="_blank" rel="noopener"><img src="/images/blog/agent-commercial-plugin-claude-skills/agent-commercial-etapes.webp" alt="Illustration : Ce que fait l&#x27;agent : Qualifier → Choisir le canal → Créer la confiance → Suivre" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Vous donnez une cible. Il déroule le métier. Illustration.</figcaption>
+</figure>
 
 Le système que j'ai voulu bâtir tient en six étapes.
 

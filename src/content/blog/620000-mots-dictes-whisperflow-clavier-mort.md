@@ -4,6 +4,7 @@ description: "WhisperFlow, l'outil de dictée IA que j'utilise plus que Claude. 
 pubDate: 2026-10-02
 author: "Julian Luneau"
 tags: ["WhisperFlow", "Speech-to-text", "Productivité", "IA", "Outils"]
+image: "/images/blog/620000-mots-dictes-whisperflow-clavier-mort/statistiques-dictee-vocale.jpg"
 ---
 
 620 000 mots. C'est ce que j'ai dicté à un seul outil. Dont plus de 8 000 prompts.
@@ -13,8 +14,6 @@ Faites le calcul. Si j'avais dû taper tout ça au clavier, je serais encore en 
 Cet outil s'appelle WhisperFlow. Derrière Claude, c'est celui dont je ne peux plus me passer. J'ai commencé en gratuit. Je suis passé au payant sans même hésiter.
 
 Et je vais être honnête : ce n'est pas un simple gain de temps. C'est ma méthode de travail qui a changé.
-
-[IMAGE : capture de l'écran Insights de WhisperFlow affichant 620 000 mots dictés et 54 % de prompts]
 
 ## Le vrai problème n'est pas l'IA. C'est votre clavier.
 
@@ -46,7 +45,10 @@ Cerise sur le gâteau : il a ajouté mon adresse mail tout seul. Je ne l'avais p
 
 C'est énorme.
 
-[IMAGE : capture avant/après — la dictée brute vs le prompt mis en forme par WhisperFlow]
+<figure>
+  <a href="/images/blog/620000-mots-dictes-whisperflow-clavier-mort/dictee-brute-vs-propre.webp" target="_blank" rel="noopener"><img src="/images/blog/620000-mots-dictes-whisperflow-clavier-mort/dictee-brute-vs-propre.webp" alt="Illustration : comparaison entre « Ce que je dis » (Euh, donc, Je reprends, Attends, non) et « Ce qui s&#x27;écrit » (Phrases nettes, Prénom correct, Mail ajouté)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Julian, avec un A. Il a trouvé tout seul. Illustration.</figcaption>
+</figure>
 
 ## Démo 2 : un mail prêt à partir, sans toucher au clavier
 
@@ -62,7 +64,10 @@ Et c'est là qu'on comprend : **ce n'est pas un outil de dictée. Il lit l'envir
 
 Même voix, même vitesse. Le texte s'adapte à l'endroit où il atterrit.
 
-[IMAGE : un même message dicté, rendu dans un mail puis dans WhatsApp]
+<figure>
+  <a href="/images/blog/620000-mots-dictes-whisperflow-clavier-mort/meme-voix-formats.webp" target="_blank" rel="noopener"><img src="/images/blog/620000-mots-dictes-whisperflow-clavier-mort/meme-voix-formats.webp" alt="Illustration : Même voix, le bon format : Dictée → Word → LinkedIn → WhatsApp" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le texte s'adapte à l'endroit où il atterrit. Illustration.</figcaption>
+</figure>
 
 ## Ce qui fait vraiment la différence
 
@@ -84,11 +89,19 @@ Vous savez quoi ? Ces chiffres, je ne les aurais jamais atteints au clavier. Pas
 
 Je paie une fois. J'ai l'outil sur mon ordinateur ET sur mon téléphone. Dans le train, en marchant, entre deux rendez-vous : je dicte.
 
-[IMAGE : écran du dictionnaire WhisperFlow avec les corrections personnalisées]
+<figure>
+  <a href="/images/blog/620000-mots-dictes-whisperflow-clavier-mort/dictionnaire-dictee.webp" target="_blank" rel="noopener"><img src="/images/blog/620000-mots-dictes-whisperflow-clavier-mort/dictionnaire-dictee.webp" alt="Illustration : liste « Dictionnaire personnel » : Julian, avec un A, Noms de clients, Termes métier" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>On le corrige une fois. Il s'en souvient. Illustration.</figcaption>
+</figure>
 
 ## Le prix, les limites, et les alternatives
 
 Parlons vrai : ce n'est pas donné.
+
+<figure>
+  <a href="/images/blog/620000-mots-dictes-whisperflow-clavier-mort/tarifs-wispr-flow.webp" target="_blank" rel="noopener"><img src="/images/blog/620000-mots-dictes-whisperflow-clavier-mort/tarifs-wispr-flow.webp" alt="Page tarifs de Wispr Flow avec les trois formules" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Les formules de Wispr Flow, telles qu'affichées pendant la vidéo.</figcaption>
+</figure>
 
 | Formule | Prix |
 |---|---|

@@ -4,6 +4,7 @@ description: "Prospection, devis en 24h, relance automatique : voici comment je 
 pubDate: 2026-07-13
 author: "Julian Luneau"
 tags: ["Vente", "Automatisation", "Claude", "CRM", "Prospection"]
+image: "/images/blog/tunnel-vente-prospect-signature-un-seul-outil/tunnel-de-vente.jpg"
 ---
 
 Un devis envoyé dans les 24 heures a trois fois plus de chances d'être signé qu'un devis envoyé deux jours plus tard.
@@ -47,6 +48,11 @@ Retenez ce point, il est capital : **aujourd'hui, le contexte compte plus que le
 ## Étape 2 — Le devis en 24 heures, pas en 3 jours
 
 On revient à notre chiffre du début. Le devis rapide gagne. C'est mathématique.
+
+<figure>
+  <a href="/images/blog/tunnel-vente-prospect-signature-un-seul-outil/propale-sous-24-heures.webp" target="_blank" rel="noopener"><img src="/images/blog/tunnel-vente-prospect-signature-un-seul-outil/propale-sous-24-heures.webp" alt="Illustration : Un appel, un lien : Transcript → Claude → Propale en ligne → Lien envoyé" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le contexte compte plus que le prompt. Illustration.</figcaption>
+</figure>
 
 Sauf que rédiger une proposition commerciale propre, personnalisée, ça prend du temps. Sauf si.
 

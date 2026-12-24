@@ -4,6 +4,7 @@ description: "J'ai testé Hermes, l'agent IA qui se branche à votre boîte mail
 pubDate: 2026-05-28
 author: "Julian Luneau"
 tags: ["Agent IA", "Hermes", "Telegram", "Automatisation", "TPE PME"]
+image: "/images/blog/hermes-agent-ia-mails-telegram-local/hermes-telegram.jpg"
 ---
 
 Un agent IA qui répond à vos emails pendant que vous dormez. Qui mémorise ce que vous lui apprenez. Qui tourne 24h/24 depuis votre téléphone.
@@ -13,8 +14,6 @@ Un agent IA qui répond à vos emails pendant que vous dormez. Qui mémorise ce 
 C'est pourtant exactement ce que j'ai testé cette semaine avec **Hermes** — et je vais vous dire ce que j'en pense, sans vous ménager.
 
 ---
-
-[IMAGE : capture d'écran de l'interface Telegram avec l'agent Hermes en action]
 
 ## Ce qu'est Hermes, concrètement
 
@@ -48,7 +47,10 @@ C'est tout bête. Mais c'est exactement ce qui manquait.
 
 ---
 
-[IMAGE : démonstration de la fonctionnalité mémoire de Hermes dans Telegram]
+<figure>
+  <a href="/images/blog/hermes-agent-ia-mails-telegram-local/hermes-memoire.webp" target="_blank" rel="noopener"><img src="/images/blog/hermes-agent-ia-mails-telegram-local/hermes-memoire.webp" alt="Illustration : conversation avec Hermes sur téléphone" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Tout bête. Exactement ce qui manquait. Illustration.</figcaption>
+</figure>
 
 ## Ce que ça fait dans la vraie vie
 
@@ -88,7 +90,10 @@ Règle absolue : **ne partagez jamais vos clés API dans un environnement non s�
 
 ---
 
-[IMAGE : schéma de sécurité recommandé pour un agent IA en entreprise]
+<figure>
+  <a href="/images/blog/hermes-agent-ia-mails-telegram-local/securite-agent.webp" target="_blank" rel="noopener"><img src="/images/blog/hermes-agent-ia-mails-telegram-local/securite-agent.webp" alt="Illustration : liste « Hygiène de base » : Clés API dans le chat, Clés dans un document partagé, Environnement sécurisé" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Ce n'est pas du pessimisme. C'est de l'hygiène. Illustration.</figcaption>
+</figure>
 
 ## Hermes ou Open Clow : lequel choisir ?
 

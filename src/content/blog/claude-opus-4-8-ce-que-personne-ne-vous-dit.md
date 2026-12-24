@@ -4,6 +4,7 @@ description: "6 semaines pour rendre Opus 4.7 obsolète. Ce que ça change vraim
 pubDate: 2026-05-30
 author: "Julian Luneau"
 tags: ["Claude", "Opus 4.8", "Anthropic", "Productivité IA", "Workflows"]
+image: "/images/blog/claude-opus-4-8-ce-que-personne-ne-vous-dit/opus-4-8-effort.jpg"
 ---
 
 **6 semaines.** C'est le temps qu'il a fallu à Anthropic pour rendre Opus 4.7 obsolète.
@@ -11,8 +12,6 @@ tags: ["Claude", "Opus 4.8", "Anthropic", "Productivité IA", "Workflows"]
 Si vous avez passé du temps à peaufiner vos workflows avec 4.7, bonne nouvelle : vous n'avez pas tout à jeter. Mauvaise nouvelle : ceux qui vont rester sur 4.7 par flemme vont creuser l'écart avec le reste du marché plus vite qu'ils ne le pensent.
 
 Alors voilà ce que je vois sur le terrain, après avoir testé Opus 4.8 en conditions réelles. Pas la plaquette commerciale. Pas le thread LinkedIn enthousiaste. Ce que ça change concrètement pour vous.
-
-[IMAGE : Capture d'écran de l'interface Claude Opus 4.8 avec le sélecteur d'effort affiché]
 
 ---
 
@@ -46,7 +45,10 @@ Vous gérez un projet multi-fichiers avec des workflows imbriqués ? Ultra code.
 
 C'est comme prendre votre voiture de sport pour aller chercher une baguette. Vous consommez des tokens inutilement, vous épuisez votre quota, et vous finissez à 90% d'utilisation avant vendredi. Faites le calcul. Avec un abonnement Pro à 20 dollars par mois, l'optimisation de l'effort, c'est ce qui sépare celui qui tient tout le mois de celui qui freine en fin de semaine.
 
-[IMAGE : Schéma des 4 niveaux d'effort avec cas d'usage concrets pour chaque niveau]
+<figure>
+  <a href="/images/blog/claude-opus-4-8-ce-que-personne-ne-vous-dit/niveaux-effort.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-opus-4-8-ce-que-personne-ne-vous-dit/niveaux-effort.webp" alt="Illustration : graphique « L&#x27;effort se règle » : Question simple Bas, Rédaction Moyen, Analyse Élevé, Dossier complexe Maximal" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Tout pousser à fond, c'est vider le réservoir avant vendredi. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -80,7 +82,10 @@ Ce que je recommande en pratique :
 
 Et surveillez votre jauge d'utilisation en temps réel. Anthropic affiche la consommation hebdomadaire dans l'interface. Utilisez-la. Si vous êtes à 80% le mercredi, vous avez un problème de pilotage, pas un problème de modèle.
 
-[IMAGE : Capture de la jauge d'utilisation Claude avec les différents seuils annotés]
+<figure>
+  <a href="/images/blog/claude-opus-4-8-ce-que-personne-ne-vous-dit/jauge-utilisation.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-opus-4-8-ce-que-personne-ne-vous-dit/jauge-utilisation.webp" alt="Illustration : graphique « Votre jauge de la semaine » : Lundi Tranquille, Mercredi Alerte" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>80 % le mercredi ? Problème de pilotage, pas de modèle. Illustration.</figcaption>
+</figure>
 
 ---
 

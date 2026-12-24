@@ -4,6 +4,7 @@ description: "Pas besoin d'un DSI pour démarrer avec l'IA. Voici un plan en 3 �
 pubDate: 2026-04-03
 author: "Julian Luneau"
 tags: ["Débutant", "TPE", "IA", "Guide"]
+image: "/images/blog/ia-pour-tpe-par-ou-commencer/par-ou-commencer.jpg"
 ---
 
 La question que j'entends le plus souvent en appel découverte : *"Par où je commence ?"*
@@ -24,6 +25,11 @@ Notez cette tâche. Juste une.
 ## Étape 2 : Commencez avec Claude, pas avec un outil
 
 Je vois beaucoup de TPE se perdre dans des outils sophistiqués — Make, Zapier, des intégrations complexes — avant même d'avoir validé que l'IA peut réellement les aider.
+
+<figure>
+  <a href="/images/blog/ia-pour-tpe-par-ou-commencer/trois-pieges.webp" target="_blank" rel="noopener"><img src="/images/blog/ia-pour-tpe-par-ou-commencer/trois-pieges.webp" alt="Illustration : liste « Les trois pièges » : Attendre le prompt parfait, Craindre l&#x27;erreur, Tout automatiser d&#x27;un coup" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Commencez petit. Maîtrisez. Passez à la suivante. Illustration.</figcaption>
+</figure>
 
 Commencez plus simple : Claude.ai, un compte gratuit, et votre tâche douloureuse.
 

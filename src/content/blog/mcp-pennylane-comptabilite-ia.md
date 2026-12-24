@@ -4,6 +4,7 @@ description: "Pennylane sort son connecteur MCP : interrogez vos comptes, client
 pubDate: 2026-08-05
 author: "Julian Luneau"
 tags: ["MCP", "Pennylane", "Comptabilité", "IA", "Expert-comptable"]
+image: "/images/blog/mcp-pennylane-comptabilite-ia/mcp-pennylane.jpg"
 ---
 
 Mardi 4 août. Pennylane sort son connecteur MCP. Mercredi 5 août, je vous écris ces lignes en l'ayant déjà branché sur trois assistants IA différents. Zéro export. Zéro copier-coller. Zéro fichier Excel qui traîne sur un bureau.
@@ -40,6 +41,11 @@ Avant, pour faire ce travail, vous exportiez des données depuis Pennylane, vous
 ## Le discours qu'on vous vend vs ce que je vois sur le terrain
 
 Le discours dominant sur l'IA en cabinet comptable, c'est "gain de temps massif, révolution du métier, l'expert-comptable de demain". J'entends ça depuis deux ans. C'est vrai sur le papier.
+
+<figure>
+  <a href="/images/blog/mcp-pennylane-comptabilite-ia/questions-pennylane.webp" target="_blank" rel="noopener"><img src="/images/blog/mcp-pennylane-comptabilite-ia/questions-pennylane.webp" alt="Illustration : demande « Quels sont mes cinq plus gros clients ? » et résultat : Classement par chiffre d&#x27;affaires, Lettres de mission vérifiées, Dépendance mesurée" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Lecture seule. Il regarde, il ne touche pas. Illustration.</figcaption>
+</figure>
 
 Ce que je vois vraiment, en accompagnant plus d'une trentaine de cabinets d'experts-comptables depuis mai 2025 : la majorité des collaborateurs n'ont jamais testé un connecteur MCP de leur vie. Ils ont entendu parler de ChatGPT, peut-être utilisé Claude une fois pour reformuler un mail. Le fossé entre le discours et l'usage réel est énorme.
 

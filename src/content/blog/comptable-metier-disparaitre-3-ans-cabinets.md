@@ -4,6 +4,7 @@ description: "Le métier de comptable pourrait disparaître d'ici 3 ans. Ce que 
 pubDate: 2026-12-05
 author: "Julian Luneau"
 tags: ["Comptabilité", "IA", "Formation IA", "Cabinets comptables", "Transformation digitale"]
+image: "/images/blog/comptable-metier-disparaitre-3-ans-cabinets/cockpit-financier-simulation.jpg"
 ---
 
 **20 000.**
@@ -19,6 +20,11 @@ Je vais être cash : il a raison. Entièrement raison. Et je ne le dis pas parce
 ## Ce que l'IA sait déjà faire dans un cabinet (et que beaucoup refusent de voir)
 
 Parlons concret.
+
+<figure>
+  <a href="/images/blog/comptable-metier-disparaitre-3-ans-cabinets/construction-4d-planning.webp" target="_blank" rel="noopener"><img src="/images/blog/comptable-metier-disparaitre-3-ans-cabinets/construction-4d-planning.webp" alt="Construction 4D : maquette de structure et planning synchronisés" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Même logique dans le bâtiment : la maquette et le planning avancent ensemble. Projet de démonstration. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Aujourd'hui, l'intelligence artificielle est capable de créer un tableau de bord complet à partir de zéro. Pas un brouillon. Un vrai dashboard, intuitif, propre, avec un petit chatbot intégré. Vous lui demandez quel était votre chiffre d'affaires de juillet : réponse en quelques secondes. Vous voulez vos cinq plus gros clients ? Tableau affiché, classé, lisible.
 

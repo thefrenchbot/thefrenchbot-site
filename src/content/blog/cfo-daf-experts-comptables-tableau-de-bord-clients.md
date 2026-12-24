@@ -4,6 +4,7 @@ description: "Un dashboard financier avec chatbot intégré, vendu en prestation
 pubDate: 2026-10-16
 author: "Julian Luneau"
 tags: ["IA", "Finance", "Expert-comptable", "Dashboard", "Claude Code"]
+image: "/images/blog/cfo-daf-experts-comptables-tableau-de-bord-clients/cfo-cockpit-simulation.jpg"
 ---
 
 Combien Carrefour vous doit-il à plus de 60 jours ?
@@ -11,8 +12,6 @@ Combien Carrefour vous doit-il à plus de 60 jours ?
 Une question, une réponse, un graphique. Directement dans le tableau de bord, sans export Excel ni demande au service compta.
 
 C'est ce que je montre aujourd'hui aux directeurs financiers que j'accompagne. Et si vous êtes CFO, DAF ou expert-comptable, vous devez voir ça.
-
-[IMAGE : capture du dashboard Élise de Bourgogne avec le chatbot ouvert sur la droite]
 
 ## Un dashboard pour une société qui n'existe pas (mais qui vend de la moutarde)
 
@@ -37,7 +36,10 @@ Attention, ça ne s'est pas fait en un après-midi. Ce niveau de pertinence, c'e
 
 J'ai déployé ces outils avec Claude, mais aussi avec ChatGPT. Le modèle compte moins que ce que vous construisez autour.
 
-[IMAGE : onglet des simulations T4, trois courbes prudent / central / ambitieux]
+<figure>
+  <a href="/images/blog/cfo-daf-experts-comptables-tableau-de-bord-clients/simulations-t4.webp" target="_blank" rel="noopener"><img src="/images/blog/cfo-daf-experts-comptables-tableau-de-bord-clients/simulations-t4.webp" alt="Illustration : graphique « Simulation du T4 » : Prudent, Central, Ambitieux" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Trois scénarios, un curseur. Échelle illustrative.</figcaption>
+</figure>
 
 ## Le vrai sujet : ce que vous allez vendre
 
@@ -61,7 +63,10 @@ Même logique pour d'autres besoins que je rencontre sur le terrain :
 
 Chaque fois, même mécanique. Vous ne vendez plus des heures. Vous vendez un service qui tourne.
 
-[IMAGE : outil de diagnostic « êtes-vous prêt pour la facture électronique ? »]
+<figure>
+  <a href="/images/blog/cfo-daf-experts-comptables-tableau-de-bord-clients/diagnostic-facture-electronique.webp" target="_blank" rel="noopener"><img src="/images/blog/cfo-daf-experts-comptables-tableau-de-bord-clients/diagnostic-facture-electronique.webp" alt="Illustration : liste « Prêt pour la facture électronique ? » : Réception des factures, Émission, Mentions légales" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le client répond. Le cabinet sait qui appeler. Exemple fictif.</figcaption>
+</figure>
 
 ## Deux profils de professionnels dans les prochaines années
 

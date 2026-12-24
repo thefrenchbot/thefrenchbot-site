@@ -4,6 +4,7 @@ description: "Comment configurer une tâche planifiée Claude pour trier, priori
 pubDate: 2026-10-02
 author: "Julian Luneau"
 tags: ["Claude", "Productivité", "Tâches planifiées", "Gmail", "Formation IA"]
+image: "/images/blog/boite-mail-claude-taches-planifiees-tri-automatique/claude-travaille.jpg"
 ---
 
 Une à deux heures. Par jour. Sur vos mails.
@@ -48,6 +49,11 @@ Ce qui me plaît, c'est la transparence. Claude affiche une barre de progression
 4. Il vérifie que la configuration fonctionne.
 
 Résultat : tous les matins à 5 h, la tâche se lance. Elle classe vos mails en trois niveaux de priorité. Elle rédige des brouillons **uniquement pour l'urgent et le modéré**. Les mails de priorité faible (notifications, spams, newsletters) n'ont pas besoin de réponse, donc pas de brouillon, pas de temps perdu.
+
+<figure>
+  <a href="/images/blog/boite-mail-claude-taches-planifiees-tri-automatique/prompt-tri-urgent-modere-faible.webp" target="_blank" rel="noopener"><img src="/images/blog/boite-mail-claude-taches-planifiees-tri-automatique/prompt-tri-urgent-modere-faible.webp" alt="Prompt de tri des mails en trois niveaux : urgent, modéré, faible" width="744" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le prompt de tri. Trois niveaux, pas un de plus. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Et vous recevez un compte rendu à chaque fois que des brouillons sont créés.
 

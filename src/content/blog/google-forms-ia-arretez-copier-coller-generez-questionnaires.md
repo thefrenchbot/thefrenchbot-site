@@ -4,6 +4,7 @@ description: "Créez un Google Form complet en quelques minutes avec Claude ou C
 pubDate: 2026-12-05
 author: "Julian Luneau"
 tags: ["IA", "Automatisation", "Google Forms", "Formation"]
+image: "/images/blog/google-forms-ia-arretez-copier-coller-generez-questionnaires/google-forms-resultats.jpg"
 ---
 
 14 questions. 14 copier-coller. 14 allers-retours entre ChatGPT et Google Forms.
@@ -72,6 +73,11 @@ L'IA vous renvoie un bloc de code avec les questions, les types de réponses, la
 Vous ouvrez le premier lien.
 
 Les 14 questions sont là. La description en haut. Le remerciement à l'envoi.
+
+<figure>
+  <a href="/images/blog/google-forms-ia-arretez-copier-coller-generez-questionnaires/formulaire-audit-ia-genere.webp" target="_blank" rel="noopener"><img src="/images/blog/google-forms-ia-arretez-copier-coller-generez-questionnaires/formulaire-audit-ia-genere.webp" alt="Formulaire d&#x27;audit IA généré automatiquement dans Google Forms" width="433" height="493" loading="lazy" decoding="async"></a>
+  <figcaption>Le questionnaire d'audit, généré et prêt à envoyer. Extrait de ma vidéo.</figcaption>
+</figure>
 
 J'adore.
 

@@ -4,6 +4,7 @@ description: "Démo live avec un courtier : comment Claude et ChatGPT trient, pr
 pubDate: 2026-08-29
 author: "Julian Luneau"
 tags: ["IA", "Email", "Productivité", "Claude", "ChatGPT"]
+image: "/images/blog/boite-mail-3-semaines-retard-ia-rattrape-3-minutes/30-mails-de-retard.jpg"
 ---
 
 30 mails. Trois semaines de congés. Et parmi eux, un compromis à signer avec un délai bancaire qui tourne pendant que vous êtes sur la plage.
@@ -53,6 +54,11 @@ Cette anecdote dit quelque chose d'important : on n'est plus sur un outil qui g�
 ## L'IA qui trie l'urgent du secondaire — celle qui vous sauve la mise
 
 Revenons au courtier. C'est là que l'exercice prend tout son sens business.
+
+<figure>
+  <a href="/images/blog/boite-mail-3-semaines-retard-ia-rattrape-3-minutes/tri-urgent-secondaire.webp" target="_blank" rel="noopener"><img src="/images/blog/boite-mail-3-semaines-retard-ia-rattrape-3-minutes/tri-urgent-secondaire.webp" alt="Illustration : liste « Retour de congés » : Client qui s&#x27;impatiente, Pièce à transmettre, Newsletter" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Des brouillons, pas des envois. Vous gardez la main. Illustration.</figcaption>
+</figure>
 
 Sur les 20 mails de la démo, l'IA a fait un travail que je qualifierais de triage d'urgences : un compromis à signer avec un délai bancaire à respecter, une offre à accepter, un mandat de vente à signer, une histoire de facturation électronique à traiter. Des dossiers avec des enjeux réels et des dates limites.
 

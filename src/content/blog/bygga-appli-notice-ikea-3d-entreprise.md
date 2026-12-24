@@ -4,6 +4,7 @@ description: "Bygga transforme 1 176 notices IKEA en guides 3D interactifs. Grat
 pubDate: 2026-10-29
 author: "Julian Luneau"
 tags: ["IA", "Productivité", "Outils"]
+image: "/images/blog/bygga-appli-notice-ikea-3d-entreprise/bygga-commode-3d.jpg"
 ---
 
 1 176 meubles IKEA. Chaque étape en 3D, chaque vis en gros plan, chaque consigne lue à voix haute. Gratuit, sans compte.
@@ -51,6 +52,11 @@ Puis l'inventaire. Vous vérifiez vos pièces, une par une. Il en manque une ? L
 Première consigne : protéger la surface de travail. Basique, mais c'est le genre de détail qui sauve un parquet.
 
 Et là, chaque étape s'anime en 3D. Les pièces viennent se placer sous vos yeux. Vous faites pivoter le meuble pour voir l'autre face. Étape après étape, la commode prend forme.
+
+<figure>
+  <a href="/images/blog/bygga-appli-notice-ikea-3d-entreprise/bygga-etape-1.webp" target="_blank" rel="noopener"><img src="/images/blog/bygga-appli-notice-ikea-3d-entreprise/bygga-etape-1.webp" alt="Première étape de montage sur 35 dans l&#x27;application Bygga" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Étape 1 sur 35. Une action, les bonnes pièces, zéro devinette. Extrait de ma vidéo.</figcaption>
+</figure>
 
 J'adore.
 

@@ -4,6 +4,7 @@ description: "Un dossier de marchand de biens complet passé dans Claude Cowork 
 pubDate: 2026-08-19
 author: "Julian Luneau"
 tags: ["Immobilier", "Claude Cowork", "Marchand de biens", "Cas client", "Formation IA"]
+image: "/images/blog/52-sur-100-ia-analyse-operation-immobiliere-marchand-de-biens/score-operation-52-sur-100.jpg"
 ---
 
 **52/100. C'est le score qu'a donné une IA à une opération immobilière avant même que je signe l'offre.**
@@ -27,6 +28,11 @@ L'outil ne compense pas l'incompétence. Il amplifie ce que vous êtes déjà.
 ## Le dossier complet, donné à Claude
 
 Voici ce qu'on a testé concrètement. Un outil qui s'appelle Claude — le "ChatGPT des professionnels", si vous voulez une comparaison rapide, mais en réalité bien plus taillé pour le travail de fond en entreprise.
+
+<figure>
+  <a href="/images/blog/52-sur-100-ia-analyse-operation-immobiliere-marchand-de-biens/dossier-marchand-de-biens.webp" target="_blank" rel="noopener"><img src="/images/blog/52-sur-100-ia-analyse-operation-immobiliere-marchand-de-biens/dossier-marchand-de-biens.webp" alt="Illustration : documents (Profil, Visite, Urbanisme, Diagnostics, Travaux) transformés en « Analyse »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Tout le dossier, d'un coup. C'est là que les contradictions sortent. Illustration.</figcaption>
+</figure>
 
 La fonctionnalité clé ici, c'est Cowork : on donne à Claude l'accès direct à un dossier sur l'ordinateur. Pas un copier-coller de trois lignes dans un chat. Le dossier entier. Le vrai. Celui avec :
 

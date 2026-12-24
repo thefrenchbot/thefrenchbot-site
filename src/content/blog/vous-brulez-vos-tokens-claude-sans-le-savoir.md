@@ -4,6 +4,7 @@ description: "Vos crédits Claude s'évaporent avant la fin de la journée ? Ce 
 pubDate: 2026-05-06
 author: "Julian Luneau"
 tags: ["Claude", "Tokens", "Productivité", "IA", "Optimisation"]
+image: "/images/blog/vous-brulez-vos-tokens-claude-sans-le-savoir/tokens-claude.jpg"
 ---
 
 Vos crédits s'évaporent avant la fin de votre session. Vous atteignez la limite à 15h alors que vous avez du travail jusqu'à 19h. Et vous regardez l'écran en vous demandant ce qui s'est passé.
@@ -15,8 +16,6 @@ Depuis fin mars 2026, Anthropic a resserré ses fenêtres d'utilisation. La rais
 Mais voilà ce que personne ne vous dit : **la plupart des gens gaspillent leurs tokens sans même le réaliser.** Pas parce que Claude est gourmand. Parce que leur façon d'utiliser l'outil est fondamentalement inefficace.
 
 Ça se règle. Et ça prend dix minutes.
-
-[IMAGE : capture d'écran de l'interface Claude avec la barre d'utilisation des tokens visible]
 
 ---
 
@@ -78,7 +77,10 @@ La recherche web, le mode Research, les connecteurs Slack ou Google Drive — ch
 
 Désactivez-les par défaut. Activez-les ponctuellement quand la tâche le demande.
 
-[IMAGE : capture d'écran de l'interface Claude avec les outils activés/désactivés]
+<figure>
+  <a href="/images/blog/vous-brulez-vos-tokens-claude-sans-le-savoir/outils-desactives.webp" target="_blank" rel="noopener"><img src="/images/blog/vous-brulez-vos-tokens-claude-sans-le-savoir/outils-desactives.webp" alt="Illustration : liste « Outils » : Recherche web, Réflexion étendue, Connecteurs" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Coupez par défaut. Rallumez quand la tâche l'exige. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -104,7 +106,10 @@ Uploader le même document dans dix conversations différentes, c'est le faire l
 
 Si vous avez une base documentaire que vous sollicitez régulièrement — grilles tarifaires, textes réglementaires, templates internes — les Projets sont faits pour vous.
 
-[IMAGE : interface des Projets Claude avec un document partagé entre plusieurs conversations]
+<figure>
+  <a href="/images/blog/vous-brulez-vos-tokens-claude-sans-le-savoir/projets-documents.webp" target="_blank" rel="noopener"><img src="/images/blog/vous-brulez-vos-tokens-claude-sans-le-savoir/projets-documents.webp" alt="Illustration : Projet relié à Grille tarifaire, Textes de référence, Modèles, Conversations" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un document chargé une fois, partagé entre toutes les conversations. Illustration.</figcaption>
+</figure>
 
 ---
 

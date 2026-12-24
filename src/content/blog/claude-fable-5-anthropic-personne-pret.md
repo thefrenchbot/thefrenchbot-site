@@ -4,6 +4,7 @@ description: "Anthropic lance Claude Fable 5, premier modèle Mythos accessible 
 pubDate: 2026-06-09
 author: "Julian Luneau"
 tags: ["Claude", "Anthropic", "IA", "Fable 5", "Productivité"]
+image: "/images/blog/claude-fable-5-anthropic-personne-pret/claude-fable-5.jpg"
 ---
 
 Ce matin, Anthropic a appuyé sur le bouton. Claude Fable 5 est en ligne — premier modèle de classe Mythos accessible au grand public.
@@ -30,8 +31,6 @@ Arf. Pas faux comme approche.
 
 Sauf que deux mois plus tard, Anthropic a étendu l'accès à des centaines d'organisations dans 15 pays, et aujourd'hui ils franchissent l'étape suivante : **Fable 5 pour tout le monde.**
 
-[IMAGE : annonce officielle Anthropic — lancement Claude Fable 5]
-
 ---
 
 ## Fable 5 vs Mythos 5 : la différence qui compte
@@ -50,7 +49,10 @@ C'est élégant. Et c'est inédit.
 
 ## Les performances : arrêtez de comparer avec hier
 
-[IMAGE : capture benchmark Fable 5 vs modèles précédents]
+<figure>
+  <a href="/images/blog/claude-fable-5-anthropic-personne-pret/benchmark-fable-5.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-fable-5-anthropic-personne-pret/benchmark-fable-5.webp" alt="Illustration : graphique « SWE-Bench Pro » : Opus 4.8 69,2 %, Fable 5 80,3 %" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Onze points d'écart sur le code. Ça ne se rattrape pas au café. Illustration.</figcaption>
+</figure>
 
 Sur **SWE-Bench Pro** — le benchmark de référence pour le code — Fable 5 atteint **80,3 %**. Opus 4.8 était à 69,2 %. Onze points d'écart. Sur un benchmark où chaque point se gagne dans la douleur.
 
@@ -78,7 +80,10 @@ Si vous gérez une TPE ou travaillez en indépendant, Fable 5 change trois chose
 
 **3. Le prix va piquer.** Soyons honnêtes là-dessus.
 
-[IMAGE : interface Claude avec sélection de modèle Fable 5]
+<figure>
+  <a href="/images/blog/claude-fable-5-anthropic-personne-pret/taches-longues.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-fable-5-anthropic-personne-pret/taches-longues.webp" alt="Illustration : comparaison entre « Tâche courte » (Écart faible, Un modèle léger suffit) et « Tâche longue » (L&#x27;écart se creuse, Fable 5 prend l&#x27;avantage)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Plus c'est long et complexe, plus la différence se voit. Illustration.</figcaption>
+</figure>
 
 ---
 

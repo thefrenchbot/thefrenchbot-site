@@ -4,13 +4,12 @@ description: "Claude Design, c'est la première pierre visible d'un écosystème
 pubDate: 2026-04-20
 author: "Julian Luneau"
 tags: ["Claude", "Design", "TPE", "PME", "Automatisation", "Anthropic", "Outils IA"]
+image: "/images/blog/claude-design-ecosysteme-anthropic-tpe-pme/claude-design-landing.jpg"
 ---
 
 **Combien de temps passez-vous chaque semaine à jongler entre Canva, Figma, WordPress, Notion et votre CRM ?** Pour la plupart des dirigeants de TPE/PME que je rencontre, la réponse honnête se situe entre 5 et 12 heures. Des heures qui ne servent pas à faire avancer votre business — juste à coller des outils ensemble.
 
 Anthropic vient de lancer **Claude Design**. Et si vous pensez que c'est juste "un autre outil de création de contenu", vous passez à côté de quelque chose de structurel.
-
-[IMAGE : Interface Claude Design montrant la création d'une landing page en temps réel à partir d'un prompt texte]
 
 ---
 
@@ -30,7 +29,10 @@ Ce n'est plus de l'assistance. C'est de la co-construction.
 
 ## Le Concept de "Cerveau Décentralisé" : La Leçon Que Personne Ne Vous Enseigne
 
-[IMAGE : Schéma du cerveau décentralisé — données stockées en local, accessibles à toutes les IA]
+<figure>
+  <a href="/images/blog/claude-design-ecosysteme-anthropic-tpe-pme/cerveau-decentralise.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-design-ecosysteme-anthropic-tpe-pme/cerveau-decentralise.webp" alt="Illustration : Vos données relié à Claude, ChatGPT, Gemini, Stockage local" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Vos données chez vous. Les IA viennent s'y brancher, pas l'inverse. Illustration.</figcaption>
+</figure>
 
 Avant de parler des fonctionnalités, je dois vous parler d'un concept que j'enseigne à tous mes clients depuis 6 mois : **le cerveau décentralisé**.
 
@@ -70,7 +72,10 @@ Ce que je n'avais pas anticipé, c'est la fluidité de l'édition. Claude Design
 
 Je dois avouer que... j'ai été surpris par la précision des corrections visuelles. C'est plus proche d'un éditeur de design classique que d'une interface IA.
 
-[IMAGE : Mode d'édition visuelle avec les contrôles Knops superposés sur une landing page]
+<figure>
+  <a href="/images/blog/claude-design-ecosysteme-anthropic-tpe-pme/edition-visuelle.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-design-ecosysteme-anthropic-tpe-pme/edition-visuelle.webp" alt="Illustration : liste « Réglages visuels » : Taille du titre, Couleurs, Espacement" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>On règle à la souris, sans repasser par le texte. Illustration.</figcaption>
+</figure>
 
 ### Claude Design vs Claude Code : Lequel Choisir ?
 
@@ -86,7 +91,10 @@ Ma recommandation : commencez avec Claude Design pour valider le concept visuel 
 
 ## L'Agent Claude : Le Troisième Pilier Qu'On Sous-Estime
 
-[IMAGE : Schéma de l'Agent Claude connecté à Gmail, Calendar et Telegram]
+<figure>
+  <a href="/images/blog/claude-design-ecosysteme-anthropic-tpe-pme/agent-claude-connecte.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-design-ecosysteme-anthropic-tpe-pme/agent-claude-connecte.webp" alt="Illustration : Agent Claude relié à Gmail, Calendar, Telegram" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un agent, trois prises, votre quotidien. Illustration.</figcaption>
+</figure>
 
 Parallèlement à Claude Design, Anthropic déploie ce qu'ils appellent **l'Agent Claude** — un module capable de gérer votre agenda, répondre à vos emails et traiter vos factures de manière autonome.
 
@@ -119,7 +127,10 @@ L'IA génère ce que vous lui décrivez. Un brief vague donne un résultat gén�
 **Limite 3 — Pas de Déploiement Automatique (Encore)**
 Claude Design crée. Mais pour mettre votre site en ligne, vous avez encore besoin d'une étape de déploiement manuelle (via GitHub + Netlify par exemple, ou un hébergeur classique). Ce n'est pas un obstacle technique majeur, mais cela nécessite 30 minutes de configuration la première fois.
 
-[IMAGE : Flux complet : Claude Design → Claude Code → GitHub → Netlify → Site en ligne]
+<figure>
+  <a href="/images/blog/claude-design-ecosysteme-anthropic-tpe-pme/design-vers-site-en-ligne.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-design-ecosysteme-anthropic-tpe-pme/design-vers-site-en-ligne.webp" alt="Illustration : Du dessin au site en ligne : Claude Design → Claude Code → GitHub → Netlify → En ligne" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Trente minutes de réglages la première fois. Ensuite, ça roule. Illustration.</figcaption>
+</figure>
 
 ---
 

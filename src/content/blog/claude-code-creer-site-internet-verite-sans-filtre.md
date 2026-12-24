@@ -4,6 +4,7 @@ description: "Après avoir accompagné des dizaines d'entreprises avec Claude Co
 pubDate: 2026-05-21
 author: "Julian Luneau"
 tags: ["Claude Code", "Site internet", "TPE", "Création web", "IA"]
+image: "/images/blog/claude-code-creer-site-internet-verite-sans-filtre/site-genere-claude-code.jpg"
 ---
 
 **Tout le monde en parle. Personne ne dit la vérité.**
@@ -30,8 +31,6 @@ Sur ce terrain-là, j'ai vu des résultats bluffants. J'ai moi-même créé plus
 
 Donc la règle de base, simple et non négociable : **prototype d'application, oui. Site internet professionnel, feu vert.**
 
-[IMAGE : capture d'écran du site The French Bot généré avec Claude Code, montrant la navigation et les sections]
-
 ---
 
 ## Ce que vous pouvez réellement faire avec Claude Code — du concret, pas des promesses
@@ -54,7 +53,10 @@ Des slides qui s'enchaînent, des animations au survol, des sections qui donnent
 
 Vous savez quoi ? Ce qui me frappe, c'est à quelle vitesse on peut aller de zéro à quelque chose qui tient la route visuellement.
 
-[IMAGE : exemple de questionnaire interactif généré avec Claude Code, montrant les étapes et le résultat personnalisé]
+<figure>
+  <a href="/images/blog/claude-code-creer-site-internet-verite-sans-filtre/questionnaire-interactif.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-code-creer-site-internet-verite-sans-filtre/questionnaire-interactif.webp" alt="Illustration : Le questionnaire interactif : Questions → Calcul → Résultat personnalisé → Rendez-vous" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le visiteur répond. Il repart avec un résultat, vous avec un contact. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -82,7 +84,10 @@ Créer le site, c'est 50 % du travail. Le publier proprement, c'est l'autre moit
 
 C'est énorme. Et c'est quelque chose que beaucoup de créateurs de sites amateurs ne font pas.
 
-[IMAGE : capture d'écran de l'interface Vercel montrant l'historique des déploiements]
+<figure>
+  <a href="/images/blog/claude-code-creer-site-internet-verite-sans-filtre/historique-versions.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-code-creer-site-internet-verite-sans-filtre/historique-versions.webp" alt="Illustration : frise « Revenir en arrière en trois clics » : 21 mai, 23 mai, Retour" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Ce filet-là, beaucoup de sites amateurs ne l'ont pas. Illustration.</figcaption>
+</figure>
 
 ---
 

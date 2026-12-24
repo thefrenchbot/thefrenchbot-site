@@ -4,6 +4,7 @@ description: "Synthèses visuelles, gestion des mails, lettres de mission automa
 pubDate: 2026-09-26
 author: "Julian Luneau"
 tags: ["Claude", "Cabinet comptable", "Formation", "Comptabilité", "Automatisation"]
+image: "/images/blog/69000-cabinets-comptables-ferment-3-cas-usage-ia/trois-cas-cabinets.jpg"
 ---
 
 69 000 boîtes qui ferment. C'est pas moi qui le dis, c'est la démographie des cabinets comptables français en 2026.
@@ -51,6 +52,11 @@ L'exemple typique : un dirigeant qui envisage d'acheter une résidence secondair
 ## Cas d'usage n°3 : la lettre de mission qui se duplique toute seule
 
 Là, on touche à un vrai irritant du quotidien. Chaque nouveau client, c'est une lettre de mission à refaire : forme juridique, nombre de bulletins de paie, volume d'écritures, tarifs de vos prestations.
+
+<figure>
+  <a href="/images/blog/69000-cabinets-comptables-ferment-3-cas-usage-ia/lettre-de-mission-dupliquee.webp" target="_blank" rel="noopener"><img src="/images/blog/69000-cabinets-comptables-ferment-3-cas-usage-ia/lettre-de-mission-dupliquee.webp" alt="Illustration : La lettre de mission : Modèle → Données client → Claude → À valider" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Une tâche répétitive qui ne devrait plus vous voler une soirée. Illustration.</figcaption>
+</figure>
 
 Vous donnez à Claude votre gabarit habituel. Il vous pose les questions qu'il faut — comme un collaborateur qui découvre le dossier. Il produit une première version. Vous ajustez : le logo, les informations légales de votre cabinet. Et ensuite, vous lui demandez de transformer ça en automatisation — ce qu'on appelle une skill.
 

@@ -4,6 +4,7 @@ description: "Consolidation de groupe, contrôle TVA ligne par ligne, analyse de
 pubDate: 2026-08-04
 author: "Julian Luneau"
 tags: ["Claude", "Comptabilité", "Finance", "Formation", "Expert-comptable"]
+image: "/images/blog/claude-rapport-annuel-300-pages-expert-comptable/rapport-300-pages.jpg"
 ---
 
 Trois sociétés à consolider. Une TVA à contrôler ligne par ligne. Et 300 pages de rapport annuel LVMH à décortiquer.
@@ -22,7 +23,10 @@ Sauf que voilà : j'ai passé une session complète à tester Claude sur trois c
 
 Je vous raconte.
 
-[IMAGE : capture d'écran de Claude analysant un fichier Excel de balance comptable]
+<figure>
+  <a href="/images/blog/claude-rapport-annuel-300-pages-expert-comptable/balance-analysee.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-rapport-annuel-300-pages-expert-comptable/balance-analysee.webp" alt="Illustration : documents (Filiale A, Filiale B, Holding) transformés en « Consolidation »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Plusieurs entités, un seul tableau. Illustration.</figcaption>
+</figure>
 
 ## Cas d'usage 1 : la consolidation de groupe en quelques minutes
 

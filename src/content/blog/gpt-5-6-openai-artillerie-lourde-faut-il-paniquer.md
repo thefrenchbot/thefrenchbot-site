@@ -4,6 +4,7 @@ description: "Sol, Terra, Luna, ChatGPT Work : décryptage sans filtre de la nou
 pubDate: 2026-07-09
 author: "Julian Luneau"
 tags: ["ChatGPT", "OpenAI", "Claude", "Productivité IA", "Outils IA"]
+image: "/images/blog/gpt-5-6-openai-artillerie-lourde-faut-il-paniquer/sol-terra-luna.jpg"
 ---
 
 5 dollars le million de tokens en entrée, 30 en sortie. Trois modèles d'un coup. Et un mode "Work" qui pilote vos dossiers tout seul.
@@ -24,7 +25,10 @@ Après deux semaines de blocage réglementaire — le Département du Commerce a
 
 Vous voyez le mot skill ? Oui. C'est celui qu'on utilise depuis des mois chez The French Bot avec Claude. OpenAI ne réinvente rien, il rattrape.
 
-[IMAGE : capture d'écran du sélecteur de modèles Sol/Terra/Luna dans ChatGPT]
+<figure>
+  <a href="/images/blog/gpt-5-6-openai-artillerie-lourde-faut-il-paniquer/openai-rattrape.webp" target="_blank" rel="noopener"><img src="/images/blog/gpt-5-6-openai-artillerie-lourde-faut-il-paniquer/openai-rattrape.webp" alt="Illustration : Expliqué une fois, reproduit en masse. Le principe des skills. OpenAI rattrape." width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Rien de nouveau pour qui travaille déjà avec Claude. Illustration.</figcaption>
+</figure>
 
 ## L'angle que tout le monde va vous vendre
 
@@ -52,7 +56,10 @@ Vous apprenez à naviguer entre les deux, vous savez quand sortir Sol pour une t
 
 Je ne vous fais pas de cadeau : la position 2 demande du travail. Mais c'est celle qui protège votre entreprise, pas votre confort.
 
-[IMAGE : schéma comparatif Claude vs ChatGPT Work pour une TPE]
+<figure>
+  <a href="/images/blog/gpt-5-6-openai-artillerie-lourde-faut-il-paniquer/dependance-ou-resilience.webp" target="_blank" rel="noopener"><img src="/images/blog/gpt-5-6-openai-artillerie-lourde-faut-il-paniquer/dependance-ou-resilience.webp" alt="Illustration : comparaison entre « Un seul outil » (Hausse de tarif, Bug, Bloqué) et « Un process à vous » (Outil remplaçable, Méthode écrite, Vous continuez)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Ce qui protège votre entreprise demande du travail. Désolé. Illustration.</figcaption>
+</figure>
 
 ## Ce que ça change concrètement pour votre boîte
 

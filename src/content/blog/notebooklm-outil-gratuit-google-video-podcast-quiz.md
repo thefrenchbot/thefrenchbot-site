@@ -4,6 +4,7 @@ description: "Un compte Google, zéro euro, et vous produisez vidéo, podcast, P
 pubDate: 2026-10-08
 author: "Julian Luneau"
 tags: ["NotebookLM", "Google", "Experts-comptables", "Formation IA", "Facturation électronique"]
+image: "/images/blog/notebooklm-outil-gratuit-google-video-podcast-quiz/sources-notebooklm.jpg"
 ---
 
 Un outil gratuit. Un simple compte Google. Et en quelques minutes, une vidéo pédagogique, un podcast et un quiz sur la facturation électronique.
@@ -27,6 +28,11 @@ Faites le calcul.
 L'interface tient en trois colonnes.
 
 **À gauche, vos sources.** Audio, vidéo, texte, PDF. Vous agrégez tout ce qui concerne un sujet précis. Pour moi, la facturation électronique.
+
+<figure>
+  <a href="/images/blog/notebooklm-outil-gratuit-google-video-podcast-quiz/quiz-podcast-notebooklm.webp" target="_blank" rel="noopener"><img src="/images/blog/notebooklm-outil-gratuit-google-video-podcast-quiz/quiz-podcast-notebooklm.webp" alt="Quiz et lecteur podcast générés par NotebookLM" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le quiz à gauche, le podcast dans le lecteur. Mêmes sources. Extrait de ma vidéo.</figcaption>
+</figure>
 
 **Au centre, un chat.** Classique en apparence. Sauf qu'il répond uniquement à partir des sources que vous lui avez données. Pas du web en vrac. Pas d'invention. Chaque réponse indique d'où elle vient.
 

@@ -4,6 +4,7 @@ description: "J'ai testé ChatGPT Codex et Claude Code sur le même défi : cré
 pubDate: 2026-09-05
 author: "Julian Luneau"
 tags: ["Claude Code", "ChatGPT Codex", "CRM", "PME", "Outils métier"]
+image: "/images/blog/codex-vs-claude-code-crm-10-minutes-pme/codex-vs-claude-code.jpg"
 ---
 
 47 000 €. C'est le prix moyen d'un CRM sur-mesure développé par une agence. Et si je vous disais qu'on peut faire l'équivalent en local, gratuitement, en tapant une phrase dans un chat ?
@@ -21,6 +22,11 @@ Le discours ambiant dit : "L'IA générative, c'est pour écrire des mails et de
 ## Le test : même prompt, deux IA, trois outils
 
 J'ai lancé trois créations en parallèle sur ChatGPT Codex et Claude Code.
+
+<figure>
+  <a href="/images/blog/codex-vs-claude-code-crm-10-minutes-pme/trois-outils-testes.webp" target="_blank" rel="noopener"><img src="/images/blog/codex-vs-claude-code-crm-10-minutes-pme/trois-outils-testes.webp" alt="Illustration : liste « Les trois épreuves » : Mini CRM commercial, Scoring prospect, Répartition de charge" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Aucune des deux n'écrase l'autre. La méthode, si. Illustration.</figcaption>
+</figure>
 
 **Premier test : un mini CRM commercial.** Prompt simple — "créer une petite application web de suivi commercial pour une PME." Résultat : les deux IA ont produit, dès le premier essai, une application fonctionnelle. J'ajoute une opportunité — Madame Onfleur, 8 500 €, 50 % de probabilité de signature, statut gagné — et l'application l'enregistre. Je recharge la page. Elle est toujours là.
 

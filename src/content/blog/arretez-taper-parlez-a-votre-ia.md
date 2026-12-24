@@ -4,6 +4,7 @@ description: "Le vocal to vocal change la façon dont on travaille avec l'IA. Ch
 pubDate: 2026-11-13
 author: "Julian Luneau"
 tags: ["Vocal", "ChatGPT", "Claude", "Productivité"]
+image: "/images/blog/arretez-taper-parlez-a-votre-ia/parler-au-lieu-de-taper.jpg"
 ---
 
 Je n'ai plus le clavier sous les doigts quand je gère mon agenda. J'ai un balai. Ou une clé à molette, penché sur un vélo.
@@ -15,6 +16,11 @@ Voilà où j'en suis, et je crois sincèrement que c'est là que tout le monde v
 ## Le vocal, ce n'est pas ce que vous croyez
 
 Premier malentendu à lever. Quand je parle de vocal, je ne parle pas de la dictée. Des outils comme Whisper Flow transforment votre voix en texte quand vous appuyez sur une touche. C'est du **vocal to text**. C'est pratique, mais vous restez derrière votre écran.
+
+<figure>
+  <a href="/images/blog/arretez-taper-parlez-a-votre-ia/dictee-ou-conversation.webp" target="_blank" rel="noopener"><img src="/images/blog/arretez-taper-parlez-a-votre-ia/dictee-ou-conversation.webp" alt="Illustration : comparaison entre « Vocal to text » (Vous dictez, Le texte s&#x27;écrit) et « Vocal to vocal » (Vous parlez, L&#x27;IA répond, Vous rebondissez)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Deux usages. Presque tout le monde les confond. Illustration.</figcaption>
+</figure>
 
 Moi, je parle du **vocal to vocal**. Vous parlez, l'IA vous répond à voix haute, et elle agit. ChatGPT et Claude le proposent tous les deux.
 

@@ -4,6 +4,7 @@ description: "Poser des questions à une IA ne suffit plus. Vos concurrents cons
 pubDate: 2026-11-07
 author: "Julian Luneau"
 tags: ["IA", "Outils", "TPE-PME", "Formation"]
+image: "/images/blog/arretez-utiliser-chatgpt-moteur-recherche-ameliore/diagnostic-maturite-ia.jpg"
 ---
 
 Une comptable de Dijon qui demande à ChatGPT de reformuler un mail, ça ne fait pas d'elle un cabinet augmenté par l'IA.
@@ -54,6 +55,11 @@ Attendez. Je dois être clair sur un point.
 Les outils simples, ce n'est pas à nous de les construire à votre place. Notre rôle, c'est de **vous apprendre à les faire, à nos côtés**. Nos formations vous font monter en compétences, configurer vos outils et les brancher à vos logiciels métiers.
 
 Pourquoi ? Parce que le jour où vous savez fabriquer, vous ne dépendez plus de personne. Et vous proposez à votre tour des outils à vos propres clients. C'est là que se joue la différence avec le voisin qui, lui, a juste "essayé ChatGPT".
+
+<figure>
+  <a href="/images/blog/arretez-utiliser-chatgpt-moteur-recherche-ameliore/diagnostic-equipe.webp" target="_blank" rel="noopener"><img src="/images/blog/arretez-utiliser-chatgpt-moteur-recherche-ameliore/diagnostic-equipe.webp" alt="Slide de diagnostic d&#x27;équipe : 7 personnes, 4 réalités terrain" width="1208" height="573" loading="lazy" decoding="async"></a>
+  <figcaption>Sept personnes, quatre métiers, quatre usages. Un seul prompt pour tous ? Non. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ## Le calendrier est contre vous
 

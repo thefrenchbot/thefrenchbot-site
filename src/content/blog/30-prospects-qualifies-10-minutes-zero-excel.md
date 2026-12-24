@@ -4,6 +4,7 @@ description: "Comment j'ai généré 30 prospects qualifiés pour un cabinet com
 pubDate: 2026-08-26
 author: "Julian Luneau"
 tags: ["IA", "Prospection", "Claude", "Experts-comptables", "Automatisation"]
+image: "/images/blog/30-prospects-qualifies-10-minutes-zero-excel/30-prospects-10-minutes.jpg"
 ---
 
 30 prospects qualifiés. 10 minutes. Zéro Excel ouvert à la main.
@@ -21,6 +22,11 @@ Et pendant ce temps, la concurrence ne dort pas. Des cabinets structurent leur p
 ## Ce que j'ai fait, concrètement, avec un client fictif "cabinet d'expertise comptable"
 
 Prenons un cas réel de mission : un cabinet veut plus de pharmacies dans son portefeuille. Bon client, marge correcte, gestion comptable récurrente. Le genre de cible qu'on identifie facilement mais qu'on ne démarche jamais faute de temps.
+
+<figure>
+  <a href="/images/blog/30-prospects-qualifies-10-minutes-zero-excel/de-la-liste-au-brouillon.webp" target="_blank" rel="noopener"><img src="/images/blog/30-prospects-qualifies-10-minutes-zero-excel/de-la-liste-au-brouillon.webp" alt="Illustration : Dix minutes, quatre étapes : Apify → Qualification → Mail personnalisé → Brouillon Gmail" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Des brouillons. L'humain relit, toujours. Illustration.</figcaption>
+</figure>
 
 J'ouvre Claude. Je lui donne un connecteur — Apify, un outil de scraping qui va chercher l'information à ma place sur Google Maps, LinkedIn, et d'autres sources publiques. Puis je lui donne un ordre simple, à l'oral :
 

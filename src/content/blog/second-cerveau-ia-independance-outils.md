@@ -4,6 +4,7 @@ description: "Le jour où Claude a planté, j'aurais dû perdre une journée ent
 pubDate: 2026-05-16
 author: "Julian Luneau"
 tags: ["IA", "Second Cerveau", "Obsidian", "Claude", "Indépendance", "Productivité", "TPE", "PME", "RGPD"]
+image: "/images/blog/second-cerveau-ia-independance-outils/limite-ia.jpg"
 ---
 
 Il y a quelques semaines, j'ai eu une sueur froide.
@@ -17,8 +18,6 @@ C'est là que j'ai compris un truc fondamental. **Dépendre à 100 % d'un seul o
 La question, ce n'est pas "Quel outil choisir ?" La question, c'est : "Comment rester agile quel que soit l'outil ?"
 
 La réponse, c'est le **second cerveau**.
-
-[IMAGE : capture d'écran d'un écran avec un compteur de limite IA à 25% dès la première requête]
 
 ---
 
@@ -74,7 +73,10 @@ Faites le calcul. Vous êtes consultant et vous êtes passionné de voitures de 
 
 Ce module, c'est le liant qui rend les deux premiers vivants.
 
-[IMAGE : schéma des trois modules du second cerveau avec flèches d'interconnexion]
+<figure>
+  <a href="/images/blog/second-cerveau-ia-independance-outils/trois-modules.webp" target="_blank" rel="noopener"><img src="/images/blog/second-cerveau-ia-independance-outils/trois-modules.webp" alt="Illustration : Second cerveau relié à Qui vous êtes, Votre activité, Votre style" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Trois modules reliés. Le troisième rend les deux premiers vivants. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -120,7 +122,10 @@ Lancez Obsidian, créez un vault local, glissez vos fichiers dedans. Commencez �
 
 C'est la discipline qui fait la différence. Chaque semaine, 10 minutes pour mettre à jour ce qui a changé. Un nouveau client important, une nouvelle offre, un changement dans votre fonctionnement. Le second cerveau, c'est vivant.
 
-[IMAGE : capture Obsidian avec des notes liées entre elles, exemple de vault The French Bot]
+<figure>
+  <a href="/images/blog/second-cerveau-ia-independance-outils/vault-obsidian.webp" target="_blank" rel="noopener"><img src="/images/blog/second-cerveau-ia-independance-outils/vault-obsidian.webp" alt="Illustration : liste « Mise à jour de la semaine » : Nouveau client important, Nouvelle offre, Changement interne" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Dix minutes par semaine. Le second cerveau, c'est vivant. Illustration.</figcaption>
+</figure>
 
 ---
 

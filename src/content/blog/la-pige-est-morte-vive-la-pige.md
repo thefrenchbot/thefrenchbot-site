@@ -4,6 +4,7 @@ description: "75 000 € d'amende si vous pigez encore. Matching IA, signaux Lin
 pubDate: 2026-09-16
 author: "Julian Luneau"
 tags: ["Immobilier", "Prospection", "IA", "LinkedIn"]
+image: "/images/blog/la-pige-est-morte-vive-la-pige/pige-nouvelle-methode.jpg"
 ---
 
 75 000 €. C'est l'amende qui vous attend si vous démarchez encore un particulier par téléphone. Depuis le 11 août 2025, la prospection téléphonique auprès des particuliers est interdite. Et si vous êtes une structure, la note grimpe encore plus haut.
@@ -27,6 +28,11 @@ Et le plus beau dans l'histoire : dès qu'un nouveau mandat rentre, vous relance
 ## Les signaux faibles, la mine d'or que vous n'exploitez pas
 
 Deuxième levier, et celui-là va en faire tiquer plus d'un : LinkedIn.
+
+<figure>
+  <a href="/images/blog/la-pige-est-morte-vive-la-pige/matching-vendeurs-acquereurs.webp" target="_blank" rel="noopener"><img src="/images/blog/la-pige-est-morte-vive-la-pige/matching-vendeurs-acquereurs.webp" alt="Illustration : Des ventes qui dorment dans vos fichiers : Base vendeurs → Croisement IA → Base acquéreurs → Bon appel" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Vous avez sans doute déjà des correspondances. Personne ne les a cherchées. Illustration.</figcaption>
+</figure>
 
 Vous avez des centaines, parfois des milliers de contacts sur ce réseau. Certains d'entre eux ont déménagé, changé de ville, changé de vie. Ce sont des signaux faibles. Et un signal faible bien repéré, c'est un mandat potentiel.
 

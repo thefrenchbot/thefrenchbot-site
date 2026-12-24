@@ -4,6 +4,7 @@ description: "ChatGPT ou Claude, le bon choix dépend de votre métier. Immobili
 pubDate: 2026-09-11
 author: "Julian Luneau"
 tags: ["ChatGPT", "Claude", "Formation IA", "Comparatif", "Entreprise"]
+image: "/images/blog/chatgpt-ou-claude-question-mal-posee/quel-outil-quel-metier.jpg"
 ---
 
 "Est-ce que tu utilises ChatGPT ou Claude ?"
@@ -87,6 +88,11 @@ C'est exactement ce qu'on déploie chez certains de nos clients du secteur médi
 ## L'angle qu'on oublie trop souvent : la sécurisation des données
 
 Tout ce que je viens de dire n'a de valeur que si vous comprenez ce qui se joue derrière.
+
+<figure>
+  <a href="/images/blog/chatgpt-ou-claude-question-mal-posee/securiser-les-donnees.webp" target="_blank" rel="noopener"><img src="/images/blog/chatgpt-ou-claude-question-mal-posee/securiser-les-donnees.webp" alt="Illustration : Et vos données ?. L&#x27;angle qu&#x27;on oublie toujours en comparant les outils." width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Choisissez l'outil. Puis choisissez le bon forfait. Illustration.</figcaption>
+</figure>
 
 Configurer des connecteurs, aller chercher les bonnes bases juridiques, sécuriser vos données. C'est un outil complexe, avec des dizaines de modules à déployer, et une bonne utilisation passe obligatoirement par une bonne sécurisation.
 

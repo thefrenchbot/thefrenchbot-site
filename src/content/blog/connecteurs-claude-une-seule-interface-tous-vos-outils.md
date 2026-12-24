@@ -4,6 +4,7 @@ description: "7 outils ouverts, 4 onglets, un CRM par-ci, une boîte mail par-l�
 pubDate: 2026-06-15
 author: "Julian Luneau"
 tags: ["Claude", "Connecteurs", "Productivité", "Outils IA", "TPE"]
+image: "/images/blog/connecteurs-claude-une-seule-interface-tous-vos-outils/une-seule-interface.jpg"
 ---
 
 7 outils ouverts en même temps. 4 onglets de navigateur. Un CRM par-ci, une boîte mail par-là, un tableur qui traîne quelque part.
@@ -13,8 +14,6 @@ tags: ["Claude", "Connecteurs", "Productivité", "Outils IA", "TPE"]
 Vous savez quoi ? C'est fini. Enfin, ça devrait l'être. Parce qu'aujourd'hui, il existe une façon de tout piloter depuis un seul endroit — et non, ce n'est pas un gadget de plus à ajouter à la pile. C'est la pile elle-même qui disparaît.
 
 On parle de Claude. Et avant que vous leviez les yeux au ciel : non, je ne suis pas sponsorisé. Ils se fichent de moi. Je vous le dis très clairement. C'est purement gratuit, purement honnête. Je l'utilise parce que c'est ce qui fonctionne le mieux sur le terrain.
-
-[IMAGE : Capture d'écran de l'interface Claude avec les connecteurs visibles dans la barre latérale]
 
 ## Le vrai pouvoir, c'est le croisement de données
 
@@ -34,7 +33,10 @@ Une instruction. Trois sources. Une réponse pertinente. Faites le calcul du tem
 
 Je ne vais pas vous faire la liste exhaustive de tout ce qui existe. Je vais vous donner ce qui tourne chez moi, chaque jour, dans mon activité de conseil et formation IA.
 
-[IMAGE : Vue des connecteurs activés dans les paramètres Claude — HubSpot, Gmail, Calendly, Airtable visibles]
+<figure>
+  <a href="/images/blog/connecteurs-claude-une-seule-interface-tous-vos-outils/connecteurs-actifs.webp" target="_blank" rel="noopener"><img src="/images/blog/connecteurs-claude-une-seule-interface-tous-vos-outils/connecteurs-actifs.webp" alt="Illustration : liste « Connecteurs » : HubSpot, Gmail, Calendly, Airtable" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Ce qui tourne chez moi, chaque jour. Illustration.</figcaption>
+</figure>
 
 ### HubSpot — le CRM
 
@@ -58,7 +60,10 @@ C'est mon deuxième cerveau opérationnel. Quand un client me dit « urgence, je
 
 Brutal, mais libérateur.
 
-[IMAGE : Schéma simplifié montrant Claude au centre avec des flèches vers HubSpot, Gmail, Calendly, Airtable]
+<figure>
+  <a href="/images/blog/connecteurs-claude-une-seule-interface-tous-vos-outils/croisement-donnees.webp" target="_blank" rel="noopener"><img src="/images/blog/connecteurs-claude-une-seule-interface-tous-vos-outils/croisement-donnees.webp" alt="Illustration : Claude relié à HubSpot, Gmail, Calendly, Airtable" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>L'info est dans l'un, l'historique dans l'autre. Claude fait le pont. Illustration.</figcaption>
+</figure>
 
 ## Excel et PowerPoint : l'IA dans vos fichiers de tous les jours
 
@@ -84,7 +89,10 @@ Pour NotebookLM, il n'existe pas de connecteur officiel. C'est moi qui l'ai cré
 
 C'est du sur-mesure. Et c'est ce qu'on voit en formation.
 
-[IMAGE : Capture de la bibliothèque des connecteurs Claude avec les connecteurs personnalisés visibles]
+<figure>
+  <a href="/images/blog/connecteurs-claude-une-seule-interface-tous-vos-outils/connecteurs-metier.webp" target="_blank" rel="noopener"><img src="/images/blog/connecteurs-claude-une-seule-interface-tous-vos-outils/connecteurs-metier.webp" alt="Illustration : liste « Connecteurs métier » : Pennylane, Pappers, Data Gouv" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le sur-mesure commence ici. Illustration.</figcaption>
+</figure>
 
 ## Le code de triche a une date de péremption
 

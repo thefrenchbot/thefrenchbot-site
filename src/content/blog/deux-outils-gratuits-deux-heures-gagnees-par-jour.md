@@ -4,6 +4,7 @@ description: "Granola + Claude Projects : deux outils gratuits, zéro compétenc
 pubDate: 2026-09-11
 author: "Julian Luneau"
 tags: ["Granola", "Claude", "Productivité", "TPE", "Outils IA"]
+image: "/images/blog/deux-outils-gratuits-deux-heures-gagnees-par-jour/granola-claude-projects.jpg"
 ---
 
 Deux heures. Par jour. Gratuitement. Pas d'abonnement à 200 balles, pas de "solution IA sur-mesure" à cinq chiffres. Deux outils, bien branchés l'un sur l'autre, et votre quotidien change de forme.
@@ -29,6 +30,11 @@ Vous savez quoi ? Ça suffit largement. Parce que le vrai levier n'est pas dans 
 ## Claude Projects : l'environnement fermé qui fait toute la différence
 
 Deuxième brique : un projet Claude, créé au nom de votre client. Un environnement clos, dédié, qui centralise tout ce que vous savez sur lui. Vous copiez-collez le transcript Granola de votre session numéro 1, vous ajoutez une date, un contexte, et voilà : Claude ne travaille plus dans le vide, il travaille avec la mémoire complète de votre relation client.
+
+<figure>
+  <a href="/images/blog/deux-outils-gratuits-deux-heures-gagnees-par-jour/un-projet-par-client.webp" target="_blank" rel="noopener"><img src="/images/blog/deux-outils-gratuits-deux-heures-gagnees-par-jour/un-projet-par-client.webp" alt="Illustration : liste « Projets Claude » : Client A, Client B, Client C" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un projet par client. Jamais un fourre-tout. Illustration.</figcaption>
+</figure>
 
 C'est là que ça devient sérieux. Vous pouvez lui demander de résumer une session. Lui faire préparer un briefing quotidien à partir de vos échanges avec un manager. Automatiser un compte-rendu qui, sinon, vous prendrait vingt minutes après chaque appel. Le tout dans un environnement où l'IA ne va pas piocher au hasard sur Internet — elle se base uniquement sur ce que vous lui avez donné.
 

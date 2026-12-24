@@ -4,6 +4,7 @@ description: "Outlook, Excel, PowerPoint, Word. Claude est maintenant intégré 
 pubDate: 2026-05-13
 author: "Julian Luneau"
 tags: ["Claude", "Microsoft 365", "Outlook", "Excel", "PowerPoint", "Automatisation", "TPE", "PME", "Productivité"]
+image: "/images/blog/claude-microsoft-365-outlook-excel-powerpoint/claude-panneau-outlook.jpg"
 ---
 
 Outlook. Excel. PowerPoint. Word.
@@ -21,8 +22,6 @@ Il y a quelques semaines, Claude s'est invité dans Excel et PowerPoint. Cette s
 Pas besoin de changer d'onglet. Pas besoin d'ouvrir claude.ai en parallèle et de faire du copier-coller. Non : vous ouvrez un complément en deux clics, et Claude apparaît sur votre droite. Il lit ce que vous avez ouvert, il comprend le contexte, et il agit.
 
 C'est le genre de chose qui passe inaperçue dans le bruit des annonces IA. Erreur. C'est structurant.
-
-[IMAGE : Capture d'écran de Claude ouvert en panneau latéral dans Outlook]
 
 ---
 
@@ -42,7 +41,10 @@ Aïe. C'est là que certains comptables commencent à transpirer.
 
 **Dans Word :** Un document mal formaté, dense, illisible. Vous demandez à Claude de le reformater, de le traduire si besoin, et de préparer l'email pour l'envoyer à votre responsable IA. Il fait les trois. Et si Outlook est ouvert à côté, le mail atterrit directement dans votre boîte de rédaction.
 
-[IMAGE : Tableau Excel avec répartition de ventes générée automatiquement + graphique]
+<figure>
+  <a href="/images/blog/claude-microsoft-365-outlook-excel-powerpoint/repartition-ventes.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-microsoft-365-outlook-excel-powerpoint/repartition-ventes.webp" alt="Illustration : tableau de bord « Répartition des ventes » : Région, Produit, Mois" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Trois demandes. Un seul aller-retour. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -60,7 +62,10 @@ Attendez. Vous mesurez ce que ça implique ?
 
 Un commercial qui prépare ses mails dans Outlook avec un Claude qui connaît le contexte du prospect, les objections types du secteur, le ton de la boîte ? C'est du one-to-one à l'échelle. Ce que seules les grandes boîtes pouvaient s'offrir avec des équipes entières.
 
-[IMAGE : Exemple de slide PowerPoint générée avec charte graphique respectée]
+<figure>
+  <a href="/images/blog/claude-microsoft-365-outlook-excel-powerpoint/slide-charte-respectee.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-microsoft-365-outlook-excel-powerpoint/slide-charte-respectee.webp" alt="Illustration : pile de diapositives « Votre réponse »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Du sur-mesure, sans l'équipe marketing. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -90,7 +95,10 @@ Si vous utilisez déjà Microsoft 365, voilà votre plan d'action à la sortie d
 
 **Étape 4 — Formez vos équipes.** Pas une heure de présentation PowerPoint où tout le monde hoche la tête et rentre chez soi sans rien changer. Une session pratique, sur leurs fichiers, avec leurs vrais problèmes. C'est comme ça que ça prend.
 
-[IMAGE : Schéma de la suite Microsoft 365 avec Claude intégré dans chaque application]
+<figure>
+  <a href="/images/blog/claude-microsoft-365-outlook-excel-powerpoint/session-pratique.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-microsoft-365-outlook-excel-powerpoint/session-pratique.webp" alt="Illustration : Former pour de vrai : Leurs fichiers → Leurs problèmes → Session pratique → Usage réel" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Pas une heure de slides où tout le monde hoche la tête. Illustration.</figcaption>
+</figure>
 
 ---
 

@@ -4,6 +4,7 @@ description: "Comment j'ai construit Elmer, mon agent IA sur Telegram, pour gér
 pubDate: 2026-05-05
 author: "Julian Luneau"
 tags: ["Agent IA", "Telegram", "Automatisation", "Productivité", "No-code"]
+image: "/images/blog/elmer-agent-ia-telegram-bras-droit-numerique/elmer-telegram.jpg"
 ---
 
 Il répond à mes mails. Il gère mon calendrier. Il rédige mes devis. Et le dimanche soir, pendant que je soufflais avec ma famille, il bossait à ma place.
@@ -27,6 +28,11 @@ Alors j'ai construit Elmer.
 ## Elmer, c'est quoi exactement ?
 
 C'est un agent conversationnel que j'ai configuré sur Telegram et branché à mes outils du quotidien : agenda Google, Gmail, et mes templates de documents. Il tourne en continu. Il dort jamais. Il se plaint jamais.
+
+<figure>
+  <a href="/images/blog/elmer-agent-ia-telegram-bras-droit-numerique/elmer-bras-droit.webp" target="_blank" rel="noopener"><img src="/images/blog/elmer-agent-ia-telegram-bras-droit-numerique/elmer-bras-droit.webp" alt="Illustration : Elmer relié à Mails, Calendrier, Devis, Telegram" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le bureau tient dans le téléphone. Illustration.</figcaption>
+</figure>
 
 Chaque matin — enfin, chaque fois que je lui cause — il me sort un brief complet. Les emails non lus depuis le weekend. Les rendez-vous de la semaine. Les priorités. Et une petite citation pour me booster parce que j'aime bien démarrer avec ça, même à 13h.
 

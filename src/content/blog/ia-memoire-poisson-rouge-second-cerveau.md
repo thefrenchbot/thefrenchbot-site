@@ -4,13 +4,12 @@ description: "Chaque matin, vous réexpliquez à votre IA qui vous êtes. Pendan
 pubDate: 2026-04-24
 author: "Julian Luneau"
 tags: ["IA", "Obsidian", "Second Cerveau", "Claude", "Productivité", "TPE", "PME", "Contexte"]
+image: "/images/blog/ia-memoire-poisson-rouge-second-cerveau/second-cerveau.jpg"
 ---
 
 Chaque matin, vous recommencez à zéro. Vous réexpliquez à ChatGPT qui vous êtes. Vous recollez vos données dans Claude. Vous réécrivez le contexte que vous aviez déjà fourni la semaine dernière. Et pendant ce temps, vos concurrents qui ont compris un truc simple sont en train de vous doubler.
 
 Ce truc simple ? Donner une mémoire à leur IA.
-
-[IMAGE : illustration d'un cerveau humain connecté à un ordinateur portable, ambiance tech minimaliste]
 
 ---
 
@@ -28,7 +27,10 @@ Une nouvelle conversation, et c'est reparti de zéro. Votre historique client, v
 
 C'est exactement pour ça qu'un second cerveau numérique n'est plus un gadget de geek. C'est devenu une nécessité opérationnelle.
 
-[IMAGE : schéma montrant un flux de données entre Obsidian et Claude, avec des notes et fichiers en entrée]
+<figure>
+  <a href="/images/blog/ia-memoire-poisson-rouge-second-cerveau/obsidian-claude.webp" target="_blank" rel="noopener"><img src="/images/blog/ia-memoire-poisson-rouge-second-cerveau/obsidian-claude.webp" alt="Illustration : De la note à la réponse : Web Clipper → Notes Obsidian → Claude → Réponse avec contexte" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le problème n'est plus le prompt. C'est le contexte. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -64,7 +66,10 @@ C'est l'effet composé appliqué à la connaissance. Comme les intérêts bancai
 
 Je dois avouer que quand j'ai vu cette mécanique à l'œuvre pour la première fois — Claude qui retrouvait une note que j'avais écrite 6 mois plus tôt et qui était exactement pertinente pour un problème du moment — j'ai eu un moment de silence. Le genre de silence qu'on a devant quelque chose qui change vraiment la façon de travailler.
 
-[IMAGE : visualisation "graph view" d'Obsidian montrant les connexions entre les notes, ambiance réseau de neurones]
+<figure>
+  <a href="/images/blog/ia-memoire-poisson-rouge-second-cerveau/notes-connectees.webp" target="_blank" rel="noopener"><img src="/images/blog/ia-memoire-poisson-rouge-second-cerveau/notes-connectees.webp" alt="Illustration : Une idée relié à Il y a 6 mois, Un client, Une lecture, Un projet" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La note oubliée qui tombe pile. Ça surprend toujours. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -98,7 +103,10 @@ Brutal, mais libérateur.
 
 Vous n'avez pas besoin d'une infrastructure à 500€/mois. Vous avez besoin d'un dossier bien structuré et de 10 minutes quotidiennes.
 
-[IMAGE : capture d'écran Obsidian avec une arborescence de notes professionnelles, propre et lisible]
+<figure>
+  <a href="/images/blog/ia-memoire-poisson-rouge-second-cerveau/arborescence-obsidian.webp" target="_blank" rel="noopener"><img src="/images/blog/ia-memoire-poisson-rouge-second-cerveau/arborescence-obsidian.webp" alt="Illustration : liste « Coffre Obsidian » : Clients, Offres, Méthodes, Idées" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Dix minutes par jour. Pas 500 € par mois. Illustration.</figcaption>
+</figure>
 
 ---
 

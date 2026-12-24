@@ -4,6 +4,7 @@ description: "Découvrez comment les connecteurs Claude permettent d'interroger 
 pubDate: 2026-07-14
 author: "Julian Luneau"
 tags: ["Claude", "Connecteurs", "Automatisation", "CRM", "Productivité"]
+image: "/images/blog/claude-connecteurs-mails-banque-crm/claude-au-centre.jpg"
 ---
 
 Imaginez une intelligence artificielle capable de vérifier si un client a payé sa facture, de retrouver son adresse email, puis de préparer automatiquement le bon message de relance.
@@ -43,8 +44,6 @@ Aucune de ces étapes n'est particulièrement compliquée. Mais leur accumulatio
 On va pas se mentir : le plus pénible n'est pas d'écrire le mail. C'est de rassembler le contexte nécessaire pour écrire le bon mail.
 
 Les connecteurs changent précisément cette partie du travail.
-
-[IMAGE : Claude au centre, relié visuellement à Outlook, Qonto, HubSpot, Slack et un calendrier]
 
 ## Un connecteur, c'est quoi concrètement ?
 
@@ -96,7 +95,10 @@ Pas parce que rédiger quatre lignes serait impossible sans intelligence artific
 
 Je peux alors consacrer mon attention à ce qui crée réellement de la valeur : comprendre les besoins de Fares, expert-comptable, et réfléchir à la manière dont je peux l'aider à gagner du temps.
 
-[IMAGE : capture ou mockup d'un brouillon d'email de relance préparé depuis Claude, avec les données personnelles masquées]
+<figure>
+  <a href="/images/blog/claude-connecteurs-mails-banque-crm/brouillon-relance.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-connecteurs-mails-banque-crm/brouillon-relance.webp" alt="Illustration : brouillon de mail « Votre règlement »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le paiement vérifié, le mail préparé. Vous n'avez plus qu'à relire. Illustration.</figcaption>
+</figure>
 
 ## Deuxième cas d'usage : transformer une visioconférence en CRM à jour
 
@@ -120,7 +122,10 @@ Avec ce workflow, le rendez-vous ne produit plus seulement une conversation. Il 
 
 Et je dois avouer que c'est exactement ce que j'attends d'un outil d'intelligence artificielle. Je n'ai pas envie de passer ma journée à faire de la saisie. J'ai envie d'écouter les gens, de comprendre leur métier et de réfléchir avec eux.
 
-[IMAGE : schéma en quatre étapes — Visio, transcript, mise à jour HubSpot, relance à J+7]
+<figure>
+  <a href="/images/blog/claude-connecteurs-mails-banque-crm/visio-vers-crm.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-connecteurs-mails-banque-crm/visio-vers-crm.webp" alt="Illustration : De la visio à la relance : Visio → Transcript → HubSpot à jour → Relance J+7" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Écouter les gens. Laisser la saisie à la machine. Illustration.</figcaption>
+</figure>
 
 ## Pour les cabinets comptables, les possibilités vont beaucoup plus loin
 
@@ -166,7 +171,10 @@ La technologie n'est donc qu'une partie du travail. L'autre partie consiste à c
 
 Je préfère une automatisation simple, utilisée chaque jour, à vingt connecteurs installés pour faire une belle démonstration.
 
-[IMAGE : tableau sobre opposant « empiler les outils » à « organiser un processus utile »]
+<figure>
+  <a href="/images/blog/claude-connecteurs-mails-banque-crm/empiler-ou-organiser.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-connecteurs-mails-banque-crm/empiler-ou-organiser.webp" alt="Illustration : comparaison entre « Empiler les outils » (Vingt connecteurs, Belle démo, Personne ne s&#x27;en sert) et « Organiser un process » (Un cas d&#x27;usage, Utilisé chaque jour, Du temps gagné)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Je préfère une automatisation simple, utilisée tous les jours. Illustration.</figcaption>
+</figure>
 
 ## Comment commencer dans votre entreprise
 

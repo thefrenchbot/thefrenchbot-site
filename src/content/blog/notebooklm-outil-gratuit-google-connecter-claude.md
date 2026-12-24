@@ -4,6 +4,7 @@ description: "98 notebooks, 50 sources par notebook, zéro euro. Comment Noteboo
 pubDate: 2026-05-19
 author: "Julian Luneau"
 tags: ["NotebookLM", "Google", "Claude", "MCP", "Outils IA", "TPE PME"]
+image: "/images/blog/notebooklm-outil-gratuit-google-connecter-claude/notebooklm-sources.jpg"
 ---
 
 98 notebooks. 50 sources par notebook. Zéro euro.
@@ -26,8 +27,6 @@ L'intelligence artificielle est devenue suffisamment fine pour reprendre un prom
 
 Mon take personnel : NotebookLM avait compris ça avant ChatGPT, avant Claude, avant tout le monde. L'outil a été conçu dès le départ pour être alimenté par VOS données. Pas par le web entier. Par vos documents, vos fichiers, vos sources métier. Et c'est précisément ce qui le rend redoutable.
 
-[IMAGE : Capture d'écran de l'interface NotebookLM avec les sources ajoutées — plaquettes, grilles, audits]
-
 Faites le calcul. Vous avez 50 sources gratuites par notebook et 98 notebooks disponibles. Ça fait potentiellement des milliers de documents métier accessibles en un clic, interrogeables en langage naturel, sans formation technique.
 
 C'est énorme.
@@ -48,7 +47,10 @@ Résultat : votre acquéreur a une vue synthétique en 30 secondes. Vous gagnez 
 
 Brutal, mais libérateur.
 
-[IMAGE : Exemple d'infographie générée par NotebookLM pour un projet immobilier — score énergétique, budget travaux, prix d'achat]
+<figure>
+  <a href="/images/blog/notebooklm-outil-gratuit-google-connecter-claude/infographie-projet-immobilier.webp" target="_blank" rel="noopener"><img src="/images/blog/notebooklm-outil-gratuit-google-connecter-claude/infographie-projet-immobilier.webp" alt="Illustration : tableau de bord « Projet immobilier » : Prix d&#x27;achat, Travaux, Énergie" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>L'acquéreur comprend en un regard. Vous passez pour le pro que vous êtes. Illustration.</figcaption>
+</figure>
 
 ### 2. Le formateur qui transforme ses ressources en base de connaissances
 
@@ -66,7 +68,10 @@ Vous mettez dans NotebookLM : fiches produit, grilles tarifaires, plaquette comm
 
 Attendez. On parle d'un outil GRATUIT qui fait ça. Je veux dire, il faut pas se priver.
 
-[IMAGE : Interface NotebookLM avec sources commerciales — fiches produit, grilles tarifaires, plaquette]
+<figure>
+  <a href="/images/blog/notebooklm-outil-gratuit-google-connecter-claude/base-commerciale.webp" target="_blank" rel="noopener"><img src="/images/blog/notebooklm-outil-gratuit-google-connecter-claude/base-commerciale.webp" alt="Illustration : demande « Quelles sont les gammes et les tarifs ? » et résultat : Gammes listées, Tarifs associés, Source citée" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le nouveau commercial demande à l'outil. Pas à vous. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -96,7 +101,10 @@ Seulement voilà : NotebookLM n'est pas encore dans la liste officielle des conn
 
 Et c'est exactement pour ça qu'on a créé un guide pas à pas chez The French Bot. Pour que n'importe qui puisse faire cette connexion, même sans bagage technique.
 
-[IMAGE : Capture de l'interface Claude avec les connecteurs MCP actifs — Gmail, Drive, Calendrier, et NotebookLM connecté]
+<figure>
+  <a href="/images/blog/notebooklm-outil-gratuit-google-connecter-claude/notebooklm-connecte-claude.webp" target="_blank" rel="noopener"><img src="/images/blog/notebooklm-outil-gratuit-google-connecter-claude/notebooklm-connecte-claude.webp" alt="Illustration : Claude relié à Gmail, Drive, Agenda, NotebookLM" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La connexion se règle à la main. Une fois. Illustration.</figcaption>
+</figure>
 
 ---
 

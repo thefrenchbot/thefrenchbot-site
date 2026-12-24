@@ -4,6 +4,7 @@ description: "Six cas d'usage terrain de l'IA en ressources humaines : fiche de 
 pubDate: 2026-07-14
 author: "Julian Luneau"
 tags: ["RH", "Recrutement", "IA", "Productivité", "Formation"]
+image: "/images/blog/ia-rh-6-cas-usage-recrutement-moins-cher/ia-rh-recrutement.jpg"
 ---
 
 Un manager vous envoie ça : "Je cherche quelqu'un de dynamique, jeune, disponible, sans contrainte, capable de gérer 50 dossiers rapidement."
@@ -22,7 +23,10 @@ Le décalage entre les entreprises qui ont commencé à intégrer l'IA dans leur
 
 Et non, vous n'allez pas être remplacé par l'intelligence artificielle. Mais quelqu'un qui l'utilise correctement va prendre des parts de marché sur vous. C'est aussi simple que ça.
 
-[IMAGE : illustration recruteur débordé entre plusieurs écrans et dossiers]
+<figure>
+  <a href="/images/blog/ia-rh-6-cas-usage-recrutement-moins-cher/fiche-de-poste.webp" target="_blank" rel="noopener"><img src="/images/blog/ia-rh-6-cas-usage-recrutement-moins-cher/fiche-de-poste.webp" alt="Illustration : D&#x27;une demande brouillonne à une fiche claire : Demande du manager → Questions → Fiche de poste" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un brief flou donne un recrutement flou. Illustration.</figcaption>
+</figure>
 
 ## Cas d'usage n°1 : transformer une demande brouillonne en fiche de poste béton
 
@@ -46,7 +50,10 @@ Le jugement final reste humain. Toujours. C'est votre bon sens qui choisit le ca
 
 Vous savez quoi ? C'est exactement le genre de garde-fou qui évite les deux catastrophes classiques : la discrimination algorithmique d'un côté, et le refus paresseux d'utiliser l'outil de l'autre.
 
-[IMAGE : matrice de compétences comparant plusieurs candidats de façon anonymisée]
+<figure>
+  <a href="/images/blog/ia-rh-6-cas-usage-recrutement-moins-cher/matrice-competences.webp" target="_blank" rel="noopener"><img src="/images/blog/ia-rh-6-cas-usage-recrutement-moins-cher/matrice-competences.webp" alt="Illustration : tableau « Matrice anonymisée » (Critère, Candidat A, Candidat B)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Sans nom, sans photo, sans âge. Exemple fictif.</figcaption>
+</figure>
 
 ## Cas d'usage n°3 : préparer un entretien structuré en quelques minutes
 

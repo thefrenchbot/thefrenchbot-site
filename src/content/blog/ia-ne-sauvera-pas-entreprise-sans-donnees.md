@@ -4,6 +4,7 @@ description: "Plus de 100 entreprises accompagnées, et un constat récurrent : 
 pubDate: 2026-11-22
 author: "Julian Luneau"
 tags: ["CRM", "Données", "Productivité", "Formation IA"]
+image: "/images/blog/ia-ne-sauvera-pas-entreprise-sans-donnees/deployer-ia-en-entreprise.jpg"
 ---
 
 **Plus de 100 entreprises accompagnées. Et un constat qui revient presque à chaque fois : le problème n'est pas l'IA. C'est ce qu'il y a dessous.**
@@ -31,6 +32,11 @@ Oui, vous avez bien lu. Une grosse structure, aucune base clients.
 Pour ceux qui se demandent : un CRM, c'est la mémoire commerciale de l'entreprise. Nom, prénom, e-mail, téléphone, société, et surtout l'historique des échanges. Prenons un exemple concret. Je fais un appel de découverte avec un entrepreneur du BTP. Une semaine plus tard, je le relance parce qu'il n'a pas répondu à mon devis. Quand il signe, je lance les sessions de formation. Tout ça vit dans le CRM, étape par étape.
 
 Ce client avait besoin de bien plus que de l'IA. Il lui fallait d'abord un socle.
+
+<figure>
+  <a href="/images/blog/ia-ne-sauvera-pas-entreprise-sans-donnees/venu-pour-ia-il-fallait-plus.webp" target="_blank" rel="noopener"><img src="/images/blog/ia-ne-sauvera-pas-entreprise-sans-donnees/venu-pour-ia-il-fallait-plus.webp" alt="Je venais pour l&#x27;IA, il fallait bien plus" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Je venais pour l'IA. Il fallait bien plus. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ## « Claude peut-il faire mon CRM ? »
 

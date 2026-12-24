@@ -4,6 +4,7 @@ description: "Claude Fable 5, le modèle IA le plus puissant jamais ouvert au pu
 pubDate: 2026-06-13
 author: "Julian Luneau"
 tags: ["Claude", "Anthropic", "IA", "Fable 5", "Souveraineté", "RGPD"]
+image: "/images/blog/fable-5-debranche-gouvernement-americain-trois-jours/fable-5-debranche.jpg"
 ---
 
 Trois jours. C'est le temps qu'aura tenu le modèle d'IA le plus puissant jamais ouvert au public avant que le gouvernement américain ne le débranche.
@@ -77,6 +78,11 @@ Pas de zéro rétention = pas de RGPD propre = amende potentielle. C'est aussi m
 ## Ce que cette histoire révèle : votre dépendance
 
 On y arrive. Au truc qui me travaille vraiment depuis vendredi soir.
+
+<figure>
+  <a href="/images/blog/fable-5-debranche-gouvernement-americain-trois-jours/reduire-dependance.webp" target="_blank" rel="noopener"><img src="/images/blog/fable-5-debranche-gouvernement-americain-trois-jours/reduire-dependance.webp" alt="Illustration : liste « La leçon » : Vérifier le modèle utilisé, Lire la rétention des données, Garder une solution de repli" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Les meilleurs modèles ne seront plus seulement vendus. Ils seront autorisés. Illustration.</figcaption>
+</figure>
 
 Cette affaire n'est pas une anecdote tech. C'est une démonstration grandeur nature de votre dépendance. Un État, à l'autre bout du monde, peut décider du jour au lendemain de vous couper l'accès à un outil que vous utilisiez la veille. Vous n'avez pas votre mot à dire. Vous l'apprenez sur X.
 

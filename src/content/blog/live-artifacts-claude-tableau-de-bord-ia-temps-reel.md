@@ -4,6 +4,7 @@ description: "Un seul prompt. Trois connexions actives. Des données en temps r�
 pubDate: 2026-05-07
 author: "Julian Luneau"
 tags: ["Claude", "Live Artifacts", "Cowork", "MCP", "Productivité", "Dashboard", "IA", "Automatisation"]
+image: "/images/blog/live-artifacts-claude-tableau-de-bord-ia-temps-reel/live-artifact-tableau-de-bord.jpg"
 ---
 
 Un seul prompt. Trois connexions actives. Des données en temps réel. Quand j'ai vu tourner les premiers Live Artifacts dans Cowork, je me suis dit : voilà la vraie rupture. Pas une amélioration. Une rupture.
@@ -54,6 +55,11 @@ J'ai créé ce que j'appelle un "statut du jour". Un seul artefact, connecté à
 - **Calendly** — pour voir les prochains rendez-vous réservés
 
 En un coup d'œil, je sais ce qui mérite mon attention. Pas besoin d'ouvrir quatre onglets. L'information vient à moi.
+
+<figure>
+  <a href="/images/blog/live-artifacts-claude-tableau-de-bord-ia-temps-reel/sources-live-artifact.webp" target="_blank" rel="noopener"><img src="/images/blog/live-artifacts-claude-tableau-de-bord-ia-temps-reel/sources-live-artifact.webp" alt="Illustration : Tableau de bord relié à Gmail, Agenda, Airtable" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Trois sources, une page. Et c'est toujours vous qui travaillez. Illustration.</figcaption>
+</figure>
 
 Et ça, c'est pas de la magie. C'est du bon sens augmenté par la connexion MCP — les connecteurs qui permettent à Claude d'accéder à vos outils avec votre accord.
 

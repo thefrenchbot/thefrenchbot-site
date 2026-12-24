@@ -4,6 +4,7 @@ description: "Comment construire un dashboard de pilotage financier avec l'IA po
 pubDate: 2026-10-10
 author: "Julian Luneau"
 tags: ["Claude", "Finance", "Dashboard", "Expert-comptable", "IA"]
+image: "/images/blog/dashboard-financier-claude-mission-cabinet/cfo-cockpit-entreprise-fictive.jpg"
 ---
 
 **65 000 euros.** C'est ce que Carrefour doit à une PME bourguignonne, à plus de 60 jours. Le dirigeant l'apprend en tapant une question. Pas en fouillant un Excel de quinze onglets. En tapant une question.
@@ -15,6 +16,11 @@ Vous êtes DAF externalisé, expert-comptable, ou dans l'équipe finance d'une P
 ## Le dirigeant a déjà tous ses chiffres. Il ne les voit juste pas.
 
 Parlons vrai. Dans la quasi-totalité des PME que j'accompagne, les données financières existent. Budget, réel N et N-1, ventes au détail, créances clients, trésorerie. Tout est là.
+
+<figure>
+  <a href="/images/blog/dashboard-financier-claude-mission-cabinet/tableau-de-bord-finance.webp" target="_blank" rel="noopener"><img src="/images/blog/dashboard-financier-claude-mission-cabinet/tableau-de-bord-finance.webp" alt="Tableau de bord financier généré avec Claude" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un tableau de bord financier lisible par un dirigeant pressé. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Le problème ? C'est dans un fichier Excel. Et un fichier Excel de pilotage, c'est imbuvable. Personne ne l'ouvre le lundi matin avec plaisir. Le dirigeant le survole, il retient deux chiffres, il referme.
 

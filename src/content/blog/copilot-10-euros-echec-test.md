@@ -4,6 +4,7 @@ description: "Test honnête de Microsoft Copilot dans Office 365 : 10 €, deux 
 pubDate: 2026-06-22
 author: "Julian Luneau"
 tags: ["Microsoft Copilot", "Claude", "IA en entreprise", "Test", "Productivité"]
+image: "/images/blog/copilot-10-euros-echec-test/copilot-10-euros.jpg"
 ---
 
 10 € sur la table. Carte bancaire renseignée. Compte Microsoft 365 flambant neuf. Trois applications ouvertes — Word, Excel, PowerPoint.
@@ -14,7 +15,10 @@ Voilà le résumé honnête de mon test. Je voulais vous faire une démo propre 
 
 Aïe.
 
-[IMAGE : capture d'écran de l'interface Microsoft 365 avec le bouton Copilot grisé ou inaccessible]
+<figure>
+  <a href="/images/blog/copilot-10-euros-echec-test/visuel-copilot-claude.webp" target="_blank" rel="noopener"><img src="/images/blog/copilot-10-euros-echec-test/visuel-copilot-claude.webp" alt="Visuel comparant Microsoft Copilot et Claude" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le match, tel que je l'ai filmé. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ---
 
@@ -52,7 +56,10 @@ Bilan financier prévisionnel d'une boulangerie dans Excel : fait. Contrat de fo
 
 Le concurrent de Microsoft tournait parfaitement dans l'environnement de Microsoft. L'outil maison, lui, faisait la tête.
 
-[IMAGE : split-screen — d'un côté Claude qui génère un document, de l'autre l'icône Copilot bloquée]
+<figure>
+  <a href="/images/blog/copilot-10-euros-echec-test/claude-travaille-copilot-bloque.webp" target="_blank" rel="noopener"><img src="/images/blog/copilot-10-euros-echec-test/claude-travaille-copilot-bloque.webp" alt="Illustration : comparaison entre « Copilot » (Payé, Indisponible) et « Claude » (Présentation en cours, Propre, Structurée)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le concurrent tournait chez Microsoft. L'outil maison boudait. Illustration.</figcaption>
+</figure>
 
 ---
 

@@ -4,6 +4,7 @@ description: "DPA, Cloud Act, forfaits pro : tout ce que vous devez savoir pour 
 pubDate: 2026-06-21
 author: "Julian Luneau"
 tags: ["RGPD", "IA", "Conformité", "Cloud Act", "Entreprise"]
+image: "/images/blog/rgpd-ia-souverainete-cloud-act-conformite/rgpd-cloud-act.jpg"
 ---
 
 20 dollars par mois. C'est le prix d'un abonnement ChatGPT ou Claude. C'est aussi le prix de l'illusion que vous êtes en règle.
@@ -61,6 +62,11 @@ Parce que ça, c'est faux. Entièrement faux. Et voici pourquoi.
 ## Le Cloud Act : la vérité que personne ne veut entendre
 
 Spoiler : la souveraineté totale ? N'existe pas. Pas avec ces outils.
+
+<figure>
+  <a href="/images/blog/rgpd-ia-souverainete-cloud-act-conformite/plan-conformite.webp" target="_blank" rel="noopener"><img src="/images/blog/rgpd-ia-souverainete-cloud-act-conformite/plan-conformite.webp" alt="Illustration : frise « Vos cinq étapes » : Identifier, Limiter, Choisir, Signer, Vérifier" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Dans l'ordre. C'est une affaire de méthode. Illustration.</figcaption>
+</figure>
 
 En 2018, Trump signe le **Cloud Act**. En version courte : toute entreprise soumise au droit américain peut être sommée de livrer les données qu'elle héberge. Et "soumise au droit américain", ça veut dire toute boîte US — peu importe où sont ses serveurs.
 

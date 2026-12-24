@@ -4,6 +4,7 @@ description: "Répondre à un appel d'offres, c'est de la conformité. Et la con
 pubDate: 2026-10-25
 author: "Julian Luneau"
 tags: ["Marchés publics", "Claude", "Automatisation", "TPE-PME"]
+image: "/images/blog/appels-offres-repondre-10-marches-journee-claude/claude-code-appel-offres.jpg"
 ---
 
 Dix appels d'offres dans la même journée.
@@ -11,8 +12,6 @@ Dix appels d'offres dans la même journée.
 C'est ce qu'un professionnel équipé peut sortir. Pendant ce temps, vous, vous êtes sur le troisième depuis lundi, le nez dans le guidon.
 
 Faites le calcul. L'écart ne se creuse pas par talent. Il se creuse par méthode.
-
-[IMAGE : capture d'un PDF d'appel d'offres à côté d'une réponse structurée générée]
 
 ## Répondre à un appel d'offres, c'est de la conformité
 
@@ -35,7 +34,10 @@ Résultat :
 
 Ça, c'est le premier étage. Mais rien ne vous arrête là. Un logo, une sous-partie en plus, un petit fichier Excel pour suivre les relances de chaque marché : tout ça s'ajoute.
 
-[IMAGE : exemple de contrôle de conformité avec points bloquants]
+<figure>
+  <a href="/images/blog/appels-offres-repondre-10-marches-journee-claude/memoire-technique.webp" target="_blank" rel="noopener"><img src="/images/blog/appels-offres-repondre-10-marches-journee-claude/memoire-technique.webp" alt="Illustration : documents (Règlement, Cahier des charges, Ressource métier) transformés en « Mémoire technique »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>L'IA rédige. Les trous, c'est vous qui les remplissez. Illustration.</figcaption>
+</figure>
 
 ## Le travail est en amont. Point.
 
@@ -62,7 +64,10 @@ Une fois le gabarit posé, le champ s'ouvre :
 
 Vous avez aujourd'hui un outil qui répond à tout un tas de demandes sur le marché public. La plupart de vos concurrents n'ont pas encore compris.
 
-[IMAGE : schéma du flux : veille de nouveaux marchés, conformité, mémoire technique, suivi des relances]
+<figure>
+  <a href="/images/blog/appels-offres-repondre-10-marches-journee-claude/flux-appels-offres.webp" target="_blank" rel="noopener"><img src="/images/blog/appels-offres-repondre-10-marches-journee-claude/flux-appels-offres.webp" alt="Illustration : La chaîne complète : Veille → Conformité → Mémoire technique → Relances" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La recherche s'automatise aussi. Pas seulement la rédaction. Illustration.</figcaption>
+</figure>
 
 ## La fenêtre ne restera pas ouverte
 

@@ -4,6 +4,7 @@ description: "Facturation électronique obligatoire, IA dans Excel et analyse de
 pubDate: 2026-06-22
 author: "Julian Luneau"
 tags: ["Claude", "Comptabilité", "Cabinet comptable", "Formation", "Facturation électronique"]
+image: "/images/blog/experts-comptables-ia-rentree-2026-survie/rentree-2026-comptables.jpg"
 ---
 
 **Septembre 2026.** Notez la date. C'est là que la facturation électronique devient obligatoire pour vos clients — et pour vous. Pas dans cinq ans. Demain.
@@ -14,7 +15,10 @@ Aïe.
 
 ---
 
-[IMAGE : illustration sombre, expert-comptable face à un écran avec graphiques, ambiance Tech 3D bleu/magenta]
+<figure>
+  <a href="/images/blog/experts-comptables-ia-rentree-2026-survie/metier-expose.webp" target="_blank" rel="noopener"><img src="/images/blog/experts-comptables-ia-rentree-2026-survie/metier-expose.webp" alt="Illustration : Le métier le plus exposé. Des chiffres, des règles, de la répétition : l&#x27;IA adore." width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>L'exposition, c'est un risque. Ou une avance. Illustration.</figcaption>
+</figure>
 
 ## Le métier le plus exposé que je connaisse
 

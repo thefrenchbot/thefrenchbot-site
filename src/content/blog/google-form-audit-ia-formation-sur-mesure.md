@@ -4,6 +4,7 @@ description: "J'ai transformé un simple Google Form en outil d'audit interactif
 pubDate: 2026-09-27
 author: "Julian Luneau"
 tags: ["Formation IA", "Audit", "Claude", "Google Forms", "Automatisation"]
+image: "/images/blog/google-form-audit-ia-formation-sur-mesure/google-form-audit.jpg"
 ---
 
 69 000.
@@ -29,6 +30,11 @@ Alors j'ai changé de méthode.
 ## De Google Form à Claude : la mécanique complète
 
 Voici le cas concret : un cabinet de géomètre-expert qui veut former son équipe.
+
+<figure>
+  <a href="/images/blog/google-form-audit-ia-formation-sur-mesure/formulaire-audit.webp" target="_blank" rel="noopener"><img src="/images/blog/google-form-audit-ia-formation-sur-mesure/formulaire-audit.webp" alt="Google Form utilisé pour l&#x27;audit avant formation" width="433" height="493" loading="lazy" decoding="async"></a>
+  <figcaption>Un questionnaire créé avec Claude. Extrait de ma vidéo.</figcaption>
+</figure>
 
 **Étape un, le questionnaire.** On l'a fait avec Claude, entièrement. Pas juste rédiger les questions — générer le script Google qui construit le formulaire directement dans Google Forms. Vous collez le code, ça crée le questionnaire de A à Z. Zéro clic manuel dans l'interface Google.
 

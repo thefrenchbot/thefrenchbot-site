@@ -4,13 +4,17 @@ description: "Codex ne répond pas, il construit. Trois cas réels — cabinet c
 pubDate: 2026-10-23
 author: "Julian Luneau"
 tags: ["ChatGPT", "Codex", "Applications métier", "IA", "Automatisation"]
+image: "/images/blog/chatgpt-codex-applications-metier-60000-euros/codex.jpg"
 ---
 
 Un piquet planté au bord de la route. Un appareil au sommet. Ça vaut parfois plus de 60 000 €.
 
 Et ce matériel, bien des géomètres-experts le gèrent encore avec un tableur et de la mémoire. Aïe.
 
-[IMAGE : géomètre sur le terrain avec sa station totale, bord de route]
+<figure>
+  <a href="/images/blog/chatgpt-codex-applications-metier-60000-euros/station-totale.webp" target="_blank" rel="noopener"><img src="/images/blog/chatgpt-codex-applications-metier-60000-euros/station-totale.webp" alt="Illustration : 60 000 € plantés au bord de la route" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Du matériel hors de prix, suivi de mémoire. Aïe. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -36,7 +40,10 @@ Faites le calcul. Un cabinet qui suit 150 dossiers ne peut pas appeler chaque cl
 
 Le cabinet ne subit plus la réforme. Il la pilote.
 
-[IMAGE : capture de l'outil de diagnostic « Facturation électronique ready »]
+<figure>
+  <a href="/images/blog/chatgpt-codex-applications-metier-60000-euros/application-facturation-electronique.webp" target="_blank" rel="noopener"><img src="/images/blog/chatgpt-codex-applications-metier-60000-euros/application-facturation-electronique.webp" alt="Application de diagnostic facturation électronique créée avec Codex" width="1215" height="738" loading="lazy" decoding="async"></a>
+  <figcaption>L'appli de diagnostic facturation électronique, en mode démo. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ---
 
@@ -50,7 +57,10 @@ Et tout ça se conçoit de A à Z, en langage naturel. Sans passer six mois chez
 
 Vous savez quoi ? C'est ce que les prospects retiennent. Un site qui bouge raconte mieux que dix pages de texte.
 
-[IMAGE : capture du défilement animé du site du promoteur]
+<figure>
+  <a href="/images/blog/chatgpt-codex-applications-metier-60000-euros/site-promoteur-anime.webp" target="_blank" rel="noopener"><img src="/images/blog/chatgpt-codex-applications-metier-60000-euros/site-promoteur-anime.webp" alt="Illustration : maquette de site « Le chantier se construit au défilement »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un site qui bouge raconte mieux que dix pages de texte. Illustration.</figcaption>
+</figure>
 
 ---
 

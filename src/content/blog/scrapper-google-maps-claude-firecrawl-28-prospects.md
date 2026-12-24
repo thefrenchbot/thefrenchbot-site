@@ -4,6 +4,7 @@ description: "28 structures d'aide aux seniors extraites de Google Maps en 3 min
 pubDate: 2026-06-06
 author: "Julian Luneau"
 tags: ["scraping", "firecrawl", "claude", "prospection", "boring-business", "google-maps", "automatisation"]
+image: "/images/blog/scrapper-google-maps-claude-firecrawl-28-prospects/boring-businesses.jpg"
 ---
 
 **3 minutes.** C'est le temps qu'il m'a fallu pour extraire 28 structures d'aide aux seniors sur Dijon, avec noms, adresses, téléphones et emails. Pas de logiciel à 200 € par mois. Pas de stagiaire qui copie-colle pendant deux jours. Juste Claude, un connecteur, et une idée claire.
@@ -23,8 +24,6 @@ Les métiers du réel. La conciergerie, la facturation de PME, l'aide aux senior
 On appelle ça les **boring businesses**. Les business ennuyeux.
 
 Et non. Ennuyeux ne veut pas dire condamné. C'est même exactement l'inverse.
-
-[IMAGE : Illustration ou infographie listant 8-10 boring businesses avec icônes simples — conciergerie, aide aux seniors, clim, artisan, bornes électriques, etc.]
 
 Ces business ont trois caractéristiques que les startups IA n'auront jamais : ils nécessitent une présence physique, ils servent une demande qui ne va pas baisser, et ils sont tellement peu digitalisés que le moindre outil intelligent devient un avantage compétitif massif.
 
@@ -54,7 +53,10 @@ J'ai connecté Firecrawl à Claude via un **connecteur MCP local**. Concrètemen
 
 Ça veut dire que Claude peut directement interroger Firecrawl sans que je quitte la conversation.
 
-[IMAGE : Capture d'écran (floutée si besoin) de l'interface Claude montrant la liste des connecteurs MCP, avec Firecrawl visible dans les outils locaux]
+<figure>
+  <a href="/images/blog/scrapper-google-maps-claude-firecrawl-28-prospects/connecteur-firecrawl.webp" target="_blank" rel="noopener"><img src="/images/blog/scrapper-google-maps-claude-firecrawl-28-prospects/connecteur-firecrawl.webp" alt="Illustration : Claude relié à Firecrawl, Pennylane, NotebookLM" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Claude interroge Firecrawl sans quitter la conversation. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -74,7 +76,10 @@ Trois minutes plus tard, Claude me génère un **tableau HTML aux couleurs de ma
 
 C'est énorme.
 
-[IMAGE : Capture du tableau HTML généré par Claude avec les 28 structures, charte graphique TFB visible — données sensibles floutées]
+<figure>
+  <a href="/images/blog/scrapper-google-maps-claude-firecrawl-28-prospects/28-structures.webp" target="_blank" rel="noopener"><img src="/images/blog/scrapper-google-maps-claude-firecrawl-28-prospects/28-structures.webp" alt="Illustration : carte avec 28 structures" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un prompt, des agents, une liste exploitable. Carte fictive. Illustration.</figcaption>
+</figure>
 
 ---
 

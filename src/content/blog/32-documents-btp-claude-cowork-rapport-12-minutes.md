@@ -4,6 +4,7 @@ description: "CCTP, comptes-rendus, factures, planning — un vrai dossier BTP b
 pubDate: 2026-08-13
 author: "Julian Luneau"
 tags: ["BTP", "Claude Cowork", "Productivité", "Formation IA", "Cas client"]
+image: "/images/blog/32-documents-btp-claude-cowork-rapport-12-minutes/32-documents-btp.jpg"
 ---
 
 **32 documents. Aucun ordre. Un CCTP, un planning général, des comptes-rendus de chantier, des factures en vrac, un suivi financier qui part dans tous les sens. Et une réunion de chantier dans deux jours.**
@@ -53,6 +54,11 @@ Le mail, j'aurais même pu l'envoyer directement. Gmail est connecté, Outlook a
 ## Ce que ça change concrètement pour vous
 
 Soyons clairs sur ce qu'on parle ici. Ce n'est pas un gadget d'IA générative qui pond du texte joli. C'est un outil qui traite un volume d'information que vous n'avez matériellement pas le temps de traiter vous-même.
+
+<figure>
+  <a href="/images/blog/32-documents-btp-claude-cowork-rapport-12-minutes/avantage-reunion-chantier.webp" target="_blank" rel="noopener"><img src="/images/blog/32-documents-btp-claude-cowork-rapport-12-minutes/avantage-reunion-chantier.webp" alt="Illustration : comparaison entre « Avant » (Dossier en vrac, Découverte en réunion) et « Après » (Incohérences repérées, Supports prêts, Longueur d&#x27;avance)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Vous arrivez en sachant. Les autres découvrent. Illustration.</figcaption>
+</figure>
 
 Pour un entrepreneur du bâtiment, un bureau d'études, un maître d'œuvre, ça veut dire trois choses :
 

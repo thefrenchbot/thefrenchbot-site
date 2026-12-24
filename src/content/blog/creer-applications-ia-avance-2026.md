@@ -4,6 +4,7 @@ description: "En 2026, l'IA permet de construire ses propres outils métier sans
 pubDate: 2026-10-19
 author: "Julian Luneau"
 tags: ["IA", "Applications", "Autonomie", "Formation IA", "Claude Code"]
+image: "/images/blog/creer-applications-ia-avance-2026/creer-application-ia.jpg"
 ---
 
 100, 200, 300 euros par an. C'est ce que vous coûtent certains logiciels métier dont vous n'utilisez que 20 % des fonctions.
@@ -25,6 +26,11 @@ Je ne vous parle pas de théorie. Voici ce qu'on a déjà fabriqué avec nos cli
 **Pour le BTP et les promoteurs immobiliers.** Une application de suivi d'avancement des travaux, lot par lot : électricité, plomberie, chaque corps d'état. L'IA assiste le suivi, et le chantier ne vit plus dans trois fichiers Excel et une pile de mails.
 
 **Pour les géomètres-experts.** Leur matériel vaut plusieurs milliers d'euros : scanners 3D, drones, récepteurs. Tout ça doit être équipé, mis à jour, maintenu. On a créé un petit outil de maintenance. Il vous dit ce qui est en retard : la batterie, le récepteur, le drone. Et il planifie la prochaine opération.
+
+<figure>
+  <a href="/images/blog/creer-applications-ia-avance-2026/application-suivi-materiel.webp" target="_blank" rel="noopener"><img src="/images/blog/creer-applications-ia-avance-2026/application-suivi-materiel.webp" alt="Application de suivi du matériel d&#x27;un cabinet de géomètre en mode démo" width="1405" height="810" loading="lazy" decoding="async"></a>
+  <figcaption>Le suivi de matériel, avec des données de démo. Les échéances en retard sautent aux yeux. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Un outil simple, taillé pour un métier précis. Rien de plus.
 

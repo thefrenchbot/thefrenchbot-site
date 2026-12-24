@@ -4,6 +4,7 @@ description: "Dominique gère des centaines de logements pour Paris Habitat et f
 pubDate: 2026-04-20
 author: "Julian Luneau"
 tags: ["IA", "Management", "Reporting", "Automatisation", "Immobilier", "TPE", "PME", "Claude"]
+image: "/images/blog/managers-submerges-ia-reporting/maintenance-avant-apres.jpg"
 ---
 
 **Il m'a dit ça avec une sorte de résignation tranquille, comme si c'était normal.** Dominique, responsable de l'entretien et de la maintenance pour Paris Habitat, gère des IGH — des immeubles de grande hauteur — et des sites diffus en banlieue. Chauffage, ascenseurs, remise en état des logements. Des centaines de logements. Des dizaines de prestataires. Des réunions en cascade.
@@ -13,8 +14,6 @@ Et ses reportings, il les fait en dehors de ses heures de travail parce que la j
 Aïe. C'est le syndrome du manager de terrain : trop de données à synthétiser, pas assez de temps pour réfléchir, et l'impression permanente d'être en retard sur le pilotage stratégique de son secteur.
 
 L'IA peut changer ça. Je vais vous expliquer comment, avec l'exemple concret de Dominique.
-
-[IMAGE : Tableau de bord immobilier avec des données de maintenance — avant IA vs après automatisation avec Claude]
 
 ---
 
@@ -37,7 +36,10 @@ Dominique n'est pas un cas isolé. Je rencontre des dizaines de managers de terr
 
 ## Ce Que L'IA Peut Faire (Concrètement, Pas Théoriquement)
 
-[IMAGE : Workflow de traitement d'un compte-rendu de réunion — transcript audio → Claude → email + tâches CRM + calendar]
+<figure>
+  <a href="/images/blog/managers-submerges-ia-reporting/reunion-au-livrable.webp" target="_blank" rel="noopener"><img src="/images/blog/managers-submerges-ia-reporting/reunion-au-livrable.webp" alt="Illustration : De la réunion au livrable : Audio → Transcript → Claude → Mail → Tâches" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Cinq minutes au lieu d'une fin de journée. Illustration.</figcaption>
+</figure>
 
 ### 1. De la Réunion au Livrable en 5 Minutes
 
@@ -82,7 +84,10 @@ Avec un formulaire structuré (Claude peut en créer un en 10 minutes, déployab
 
 Pour un bailleur social qui gère des centaines de logements, ça peut représenter 2-3 heures de tri et de classification par semaine éliminées.
 
-[IMAGE : Exemple de formulaire de demande d'intervention avec classification automatique par Claude]
+<figure>
+  <a href="/images/blog/managers-submerges-ia-reporting/demandes-intervention.webp" target="_blank" rel="noopener"><img src="/images/blog/managers-submerges-ia-reporting/demandes-intervention.webp" alt="Illustration : liste « Demandes d&#x27;intervention » : Fuite d&#x27;eau, Ascenseur bruyant, Ampoule du hall" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Deux à trois heures de tri en moins par semaine. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -108,7 +113,10 @@ Vous savez quoi ? Cette question de sécurité est souvent utilisée comme prét
 
 ## Claude vs Copilot vs ChatGPT : Le Choix Qui Compte
 
-[IMAGE : Tableau comparatif Claude / Microsoft Copilot / ChatGPT sur critères pertinents pour le secteur public/immobilier]
+<figure>
+  <a href="/images/blog/managers-submerges-ia-reporting/claude-copilot-chatgpt.webp" target="_blank" rel="noopener"><img src="/images/blog/managers-submerges-ia-reporting/claude-copilot-chatgpt.webp" alt="Illustration : comparaison entre « Le réflexe » (Prendre l&#x27;outil déjà installé) et « La méthode » (Partir de la tâche, Vérifier la sécurité, Tester sur un vrai cas)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>« C'est intégré » n'est pas un critère de choix. Illustration.</figcaption>
+</figure>
 
 Dominique m'a posé la question directement : "Copilot, c'est intégré à notre suite Microsoft. Pourquoi Claude ?"
 
@@ -136,7 +144,10 @@ C'est exactement pour ça que j'ai conçu des programmes de formation spécifiqu
 
 Le frein principal que j'observe n'est pas technique. C'est la croyance que "l'IA c'est compliqué pour moi". Cette croyance est fausse, et elle coûte cher.
 
-[IMAGE : Session de formation Claude en entreprise — groupe de managers terrain devant des écrans]
+<figure>
+  <a href="/images/blog/managers-submerges-ia-reporting/former-les-equipes.webp" target="_blank" rel="noopener"><img src="/images/blog/managers-submerges-ia-reporting/former-les-equipes.webp" alt="Illustration : frise « Monter en compétence » : Session 1, Pratique, Session 2" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le frein n'est pas technique. C'est la croyance que c'est compliqué. Illustration.</figcaption>
+</figure>
 
 ---
 

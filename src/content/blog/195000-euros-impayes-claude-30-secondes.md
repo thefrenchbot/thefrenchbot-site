@@ -4,6 +4,7 @@ description: "Trésorerie, budgets, relances d'impayés : 3 cas concrets où Cla
 pubDate: 2026-07-31
 author: "Julian Luneau"
 tags: ["Claude", "Finance", "TPE-PME", "Formation", "Automatisation"]
+image: "/images/blog/195000-euros-impayes-claude-30-secondes/impayes-197000-euros.jpg"
 ---
 
 195 000 €. C'est la somme qu'on va retrouver, en 30 secondes, planquée dans une liste de factures impayées, sans lever le petit doigt sur une calculette.
@@ -22,7 +23,10 @@ Résultat : on traite l'urgence, jamais la tendance. On découvre le trou de tr�
 
 Et non, ce n'est pas une fatalité. C'est juste qu'on n'avait pas encore le bon outil pour ça.
 
-[IMAGE : capture d'écran d'un tableau Excel de trésorerie trimestrielle]
+<figure>
+  <a href="/images/blog/195000-euros-impayes-claude-30-secondes/tresorerie-trimestrielle.webp" target="_blank" rel="noopener"><img src="/images/blog/195000-euros-impayes-claude-30-secondes/tresorerie-trimestrielle.webp" alt="Illustration : tableau de bord « Trésorerie trimestrielle » : Encaissements, Décaissements, Impayés 197 000 €" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le creux se voit avant d'arriver. C'est tout l'intérêt. Illustration.</figcaption>
+</figure>
 
 ## Ce que le terrain montre : Claude fait le travail du contrôleur de gestion en 30 secondes
 

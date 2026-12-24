@@ -4,6 +4,7 @@ description: "Cockpit financier, gestion de matériel, prospection Swiss Life, s
 pubDate: 2026-08-27
 author: "Julian Luneau"
 tags: ["Claude Code", "TPE", "Logiciel sur mesure", "IA générative"]
+image: "/images/blog/quatre-logiciels-sur-mesure-sans-coder-une-session/quatre-logiciels-sur-mesure.jpg"
 ---
 
 Un cockpit financier branché sur mon agenda, mon CRM et mes mails. Un outil de gestion de matériel pour géomètres-experts. Une page de prospection calée sur la charte graphique de Swiss Life. Et un suivi de temps vocal pour un cabinet d'expertise comptable.
@@ -90,6 +91,11 @@ C'est énorme comme changement de paradigme business — même si je déteste ce
 ## Passez à l'action, pas à l'admiration
 
 J'ai formé des dizaines de professionnels à ces outils. Le point commun de ceux qui en tirent vraiment de la valeur : ils arrêtent de regarder les démos avec des yeux ébahis et ils se mettent à taper leur première conversation avec l'IA.
+
+<figure>
+  <a href="/images/blog/quatre-logiciels-sur-mesure-sans-coder-une-session/dette-technique.webp" target="_blank" rel="noopener"><img src="/images/blog/quatre-logiciels-sur-mesure-sans-coder-une-session/dette-technique.webp" alt="Illustration : comparaison entre « Le Frankenstein » (Fonctions empilées, Personne ne maîtrise) et « L&#x27;outil sain » (Un besoin, Des tests, Une vigilance humaine)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La dette technique, c'est la facture qui arrive plus tard. Illustration.</figcaption>
+</figure>
 
 Vous avez peut-être aujourd'hui un outil qui vous coûte des centaines, voire des milliers d'euros par an, et qui ne fait qu'une fraction de ce dont vous avez réellement besoin. Il y a de fortes chances qu'on puisse le remplacer par quelque chose de plus simple, de plus rapide, et taillé pour vous.
 

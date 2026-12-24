@@ -4,6 +4,7 @@ description: "Trois sites web déployés en une après-midi pour 10 € chacun, 
 pubDate: 2026-06-08
 author: "Julian Luneau"
 tags: ["Claude Code", "TPE", "SEO local"]
+image: "/images/blog/3-sites-internet-une-apres-midi-sans-coder-tpe/trois-sites-une-apres-midi.jpg"
 ---
 
 Dix euros par an. C'est le coût d'un nom de domaine en .fr.
@@ -35,6 +36,11 @@ Aïe pour les agences.
 ## Comment j'ai fait, concrètement
 
 Je vais être transparent sur la méthode. Pas de magie, pas de bouton secret. Juste des outils que vous pouvez utiliser dès demain.
+
+<figure>
+  <a href="/images/blog/3-sites-internet-une-apres-midi-sans-coder-tpe/parler-questions-construction.webp" target="_blank" rel="noopener"><img src="/images/blog/3-sites-internet-une-apres-midi-sans-coder-tpe/parler-questions-construction.webp" alt="Illustration : Comment ça s&#x27;est passé : Je parle → Il questionne → Il construit → En ligne" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Comme avec un vrai prestataire. Les délais en moins. Illustration.</figcaption>
+</figure>
 
 **Étape 1 — J'ai parlé à mon ordinateur en français.**
 

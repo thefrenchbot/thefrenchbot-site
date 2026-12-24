@@ -4,6 +4,7 @@ description: "Claude Academy, la plateforme gratuite d'Anthropic, regorge de cas
 pubDate: 2026-12-15
 author: "Julian Luneau"
 tags: ["Claude", "Claude Academy", "Cas d'usage", "Prompts", "Formation IA"]
+image: "/images/blog/claude-academy-cas-usage-gratuits/claude-academy.jpg"
 ---
 
 Plus de 140 cas d'usage. Des prompts prêts à copier. Zéro euro.
@@ -36,8 +37,6 @@ Pas besoin de compte pour fouiller. Vous vous connectez avec votre compte Claude
 
 Le classement est bien pensé. Vous filtrez par métier (Marketing, Finance, RH, Juridique, Ventes, Opérations…), par produit ou par profil. Il y a même une entrée dédiée aux petites entreprises.
 
-[IMAGE : capture de la page d'accueil d'academy.claude.com, avec le menu « By type » (Courses, Tutorials, Use cases, Webinars) bien visible]
-
 ## Un cas d'usage n'est pas un prompt : c'est une recette complète
 
 Prenez « Analyze campaign performance », autrement dit : analyser la performance de vos campagnes. Le scénario : vous menez trois campagnes marketing qui ciblent des segments de clientèle différents. Vous avez un fichier Excel avec les impressions, les clics, les conversions et les dépenses, canal par canal.
@@ -60,7 +59,10 @@ Autre exemple : « Create a custom webpage ». L'Académie vous guide pour const
 
 Moi, j'y vois tout de suite autre chose : la page de votre prochain événement. Un séminaire client, une matinée portes ouvertes, une conférence. Même recette, autre plat.
 
-[IMAGE : capture du cas d'usage « Analyze campaign performance », avec les étapes numérotées et le bouton « Copy prompt »]
+<figure>
+  <a href="/images/blog/claude-academy-cas-usage-gratuits/cas-usage-claude-academy.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-academy-cas-usage-gratuits/cas-usage-claude-academy.webp" alt="Page Cas d&#x27;usage de Claude Academy" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Les cas d'usage de Claude Academy, classés par métier. Comptez 15 minutes pièce. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ## Mon take : une recette ne fait pas de vous un chef
 
@@ -78,7 +80,10 @@ Ensuite, demandez simplement : « Trouve-moi dans Claude Academy les cas d'usage
 
 Qui mieux que Claude pour vous trouver des cas d'usage ? Je vous l'avais dit.
 
-[IMAGE : capture d'une conversation Claude avec le connecteur Claude Academy, qui liste des cas d'usage pour un cabinet comptable]
+<figure>
+  <a href="/images/blog/claude-academy-cas-usage-gratuits/demande-cas-usage.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-academy-cas-usage-gratuits/demande-cas-usage.webp" alt="Illustration : demande « Des cas d&#x27;usage pour un cabinet comptable de 10 personnes ? » et résultat : Cas d&#x27;usage triés, Lien vers chaque page, Prompts à copier" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Qui mieux que Claude pour chercher dans Claude ? Illustration.</figcaption>
+</figure>
 
 ## Deux types de professionnels
 
@@ -98,7 +103,10 @@ Et ce temps-là, il le réinvestit. Il répond plus vite, il prospecte plus, il 
 
 Aïe.
 
-[IMAGE : illustration de deux chemins, un professionnel immobile sur le bas-côté, un autre qui avance équipé]
+<figure>
+  <a href="/images/blog/claude-academy-cas-usage-gratuits/deux-chemins.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-academy-cas-usage-gratuits/deux-chemins.webp" alt="Illustration : comparaison entre « Sur le bas-côté » (Attend, Regarde passer) et « Sur la route » (Une heure gagnée par jour, Plus de 200 heures par an)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Cinq semaines de travail d'écart. Chaque année. Illustration.</figcaption>
+</figure>
 
 ## Ce que vous pouvez faire cette semaine
 

@@ -4,6 +4,7 @@ description: "J'ai utilisé l'agent Hermes pendant 3 mois au quotidien. Coûts r
 pubDate: 2026-06-08
 author: "Julian Luneau"
 tags: ["Agent IA", "Hermes", "Claude", "Comparatif", "TPE PME"]
+image: "/images/blog/agent-hermes-vs-claude-verite-3-mois/agent-hermes-verdict.jpg"
 ---
 
 3 mois. C'est le temps qu'il m'a fallu pour vous donner un avis honnête sur l'agent Hermes.
@@ -34,7 +35,10 @@ Derrière, No Research a empilé des outils : mémoire, accès aux services exte
 
 Pour comparaison : j'avais moi-même construit un agent directement via l'API Claude, sans passer par Hermes. Honnêtement ? Hermes est clairement plus puissant à paramétrage équivalent. La communauté open source qui travaille dessus tous les jours, ça compte.
 
-[IMAGE : schéma simplifié architecture agent — sous-agents, outils, mémoire]
+<figure>
+  <a href="/images/blog/agent-hermes-vs-claude-verite-3-mois/architecture-agent.webp" target="_blank" rel="noopener"><img src="/images/blog/agent-hermes-vs-claude-verite-3-mois/architecture-agent.webp" alt="Illustration : Agent relié à Sous-agents, Outils, Mémoire, Vous" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un chef d'orchestre, des exécutants, une mémoire. Illustration.</figcaption>
+</figure>
 
 ## La réalité du quotidien (sans filtre)
 
@@ -64,7 +68,10 @@ Dans ce contexte-là, Hermes n'est plus un gadget — c'est un employé à temps
 
 La leçon à retenir : l'agent Hermes prend tout son sens à partir du moment où vous avez une infrastructure à exploiter — une base de données clients, des historiques d'appels, des workflows répétitifs à industrialiser. Pour une TPE qui démarre, c'est du luxe. Pour une PME avec de la donnée à traiter, c'est une arme.
 
-[IMAGE : illustration flux agent — CRM / transcripts / sous-agents]
+<figure>
+  <a href="/images/blog/agent-hermes-vs-claude-verite-3-mois/flux-agent-crm.webp" target="_blank" rel="noopener"><img src="/images/blog/agent-hermes-vs-claude-verite-3-mois/flux-agent-crm.webp" alt="Illustration : De la donnée à l&#x27;action : CRM → Transcripts → Sous-agents → Actions" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Sans données à traiter, c'est du luxe. Avec, c'est une arme. Illustration.</figcaption>
+</figure>
 
 ## Ce qu'il faut vraiment retenir
 

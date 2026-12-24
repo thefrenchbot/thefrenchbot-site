@@ -4,6 +4,7 @@ description: "Un appel, un transcript, une proposition commerciale prête sans y
 pubDate: 2026-10-08
 author: "Julian Luneau"
 tags: ["Automatisation", "Claude", "Granola", "Proposition commerciale", "Productivité"]
+image: "/images/blog/proposition-commerciale-automatique-ia-workflow-apres-appel/proposition-commerciale-signature.jpg"
 ---
 
 Trois ou quatre appels prospects par jour. Faites le calcul.
@@ -22,7 +23,10 @@ Le discours dominant sur l'IA ? « C'est un chatbot pour rédiger des mails. »
 
 Le terrain montre autre chose. Chez The French Bot, on s'en sert pour industrialiser ce qui bouffe le plus de temps : transformer un échange en livrable.
 
-[IMAGE : capture d'une proposition commerciale générée, à la charte graphique de l'entreprise]
+<figure>
+  <a href="/images/blog/proposition-commerciale-automatique-ia-workflow-apres-appel/propale-generee.webp" target="_blank" rel="noopener"><img src="/images/blog/proposition-commerciale-automatique-ia-workflow-apres-appel/propale-generee.webp" alt="Illustration : De l&#x27;appel à la propale : Échange → Transcript → Claude → Propale à votre charte" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Trois jours d'attente en moins pour votre prospect. Illustration.</figcaption>
+</figure>
 
 ## Comment ça marche, concrètement
 
@@ -44,7 +48,10 @@ Dernier exemple en date : une société basée à Montréal m'a demandé une pro
 
 C'est énorme.
 
-[IMAGE : le site généré, ouvert sur mobile]
+<figure>
+  <a href="/images/blog/proposition-commerciale-automatique-ia-workflow-apres-appel/site-mobile-prospect.webp" target="_blank" rel="noopener"><img src="/images/blog/proposition-commerciale-automatique-ia-workflow-apres-appel/site-mobile-prospect.webp" alt="Illustration : maquette de site « Votre projet, votre cadre fiscal »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un petit site à son nom, prêt en fin d'appel. Reconstitution.</figcaption>
+</figure>
 
 ## Ce que ça change pour une TPE ou une PME
 

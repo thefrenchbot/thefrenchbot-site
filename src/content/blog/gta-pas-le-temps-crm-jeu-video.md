@@ -4,11 +4,10 @@ description: "Sept jours pour transformer le pilotage de mon entreprise en jeu v
 pubDate: 2026-11-29
 author: "Julian Luneau"
 tags: ["CRM", "Gamification", "Productivité", "IA", "Entrepreneuriat"]
+image: "/images/blog/gta-pas-le-temps-crm-jeu-video/crm-ville-jeu-video.jpg"
 ---
 
 **Sept jours. C'est le temps qu'il m'a fallu pour transformer le pilotage de mon entreprise en jeu vidéo.**
-
-<!-- IMAGE : capture plein écran du jeu, avec la carte et ses bâtiments -->
 
 Le 19 novembre, GTA VI est sorti. J'ai vu la vague arriver. Et je n'ai pas acheté de console.
 
@@ -33,7 +32,10 @@ Chaque bâtiment correspond à une partie de mon entreprise :
 - **Le laboratoire** : la recherche et développement.
 - **Le centre des opérations** : les réunions, les messages, les documents. Ma base de données, si vous préférez.
 
-<!-- IMAGE : gros plan sur le QG et ses objectifs -->
+<figure>
+  <a href="/images/blog/gta-pas-le-temps-crm-jeu-video/batiments-crm.webp" target="_blank" rel="noopener"><img src="/images/blog/gta-pas-le-temps-crm-jeu-video/batiments-crm.webp" alt="Illustration : QG relié à Automatisation, Laboratoire, Studio média, Agence commerciale, Opérations" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Chaque bâtiment cache un vrai morceau de l'entreprise. Illustration.</figcaption>
+</figure>
 
 Dans le studio média, je mets les pieds très régulièrement. C'est le contenu qui m'amène des gens. Autant dire qu'il compte.
 
@@ -51,7 +53,10 @@ Le décor est ludique. Ce qu'il y a derrière ne l'est pas.
 
 J'y ai connecté l'outil où se trouvent tous mes clients. Ma banque. Mon adresse mail. Depuis ce petit jeu vidéo, je peux gérer mon entreprise.
 
-<!-- IMAGE : l'agence commerciale ou la banque, données fictives -->
+<figure>
+  <a href="/images/blog/gta-pas-le-temps-crm-jeu-video/connexions-jeu.webp" target="_blank" rel="noopener"><img src="/images/blog/gta-pas-le-temps-crm-jeu-video/connexions-jeu.webp" alt="Illustration : Le jeu relié à Clients, Banque, Mails" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le décor est ludique. Ce qu'il y a derrière, non. Illustration.</figcaption>
+</figure>
 
 Je dois avouer que ce n'est pas mon coup d'essai. Il y a deux mois, j'avais déjà créé un premier jeu, avec ses petits sons et son royaume.
 
@@ -59,7 +64,10 @@ Chaque quête accomplie me rapportait des gains : lingots, pièces d'or, napolé
 
 En y retournant après un moment d'absence, j'ai trouvé un paquet de mises à jour qui m'attendaient. Arf.
 
-<!-- IMAGE : le premier jeu et son écran de quêtes -->
+<figure>
+  <a href="/images/blog/gta-pas-le-temps-crm-jeu-video/quetes.webp" target="_blank" rel="noopener"><img src="/images/blog/gta-pas-le-temps-crm-jeu-video/quetes.webp" alt="Illustration : liste « Quêtes » : Relancer un prospect, Signer un devis, Quête ratée" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Les quêtes échouées, on n'aime pas les montrer. Reconstitution.</figcaption>
+</figure>
 
 J'adore changer de monde et créer ces petits outils. Quand on bosse sept jours sur sept, on a besoin de moments joyeux. Quand j'ai filmé la vidéo de cette visite, on était samedi soir. Et je bossais comme un acharné.
 

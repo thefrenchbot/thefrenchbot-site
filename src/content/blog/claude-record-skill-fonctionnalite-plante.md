@@ -4,6 +4,7 @@ description: "Record Skill de Claude Cowork permet d'automatiser vos tâches en 
 pubDate: 2026-07-22
 author: "Julian Luneau"
 tags: ["Claude", "Cowork", "Record Skill", "Automatisation", "Test terrain"]
+image: "/images/blog/claude-record-skill-fonctionnalite-plante/record-skill.jpg"
 ---
 
 21 juillet 2026. Claude sort "Record Skill" : vous enregistrez votre écran en train de faire une tâche, vous commentez à voix haute, et Claude l'automatise tout seul. Le 22 juillet, je teste en live. Résultat : écran noir pendant toute la démo.
@@ -18,7 +19,10 @@ Concrètement : vous avez une tâche répétitive que vous faites quinze fois pa
 
 Je vous le dis tout net : sur le papier, c'est exactement le genre de saut qui change la manière dont une TPE utilise l'IA au quotidien. On passe du prompt écrit — qui demande du temps, de la rigueur, de la reformulation — à la démonstration filmée. N'importe qui sait montrer comment il travaille. Tout le monde ne sait pas l'expliquer par écrit à une machine.
 
-[IMAGE : capture d'écran de l'interface Claude Cowork avec le bouton "enregistrer une compétence"]
+<figure>
+  <a href="/images/blog/claude-record-skill-fonctionnalite-plante/enregistrer-competence.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-record-skill-fonctionnalite-plante/enregistrer-competence.webp" alt="Illustration : La promesse : Vous filmez → Claude observe → Skill créée → Tâche répétée" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Tout le monde sait montrer. Peu savent expliquer. Illustration.</figcaption>
+</figure>
 
 ## L'écran noir, et ce qu'il révèle
 
@@ -40,7 +44,10 @@ On a bien fait de ne pas la construire. Parce que quand Claude sort une fonction
 
 Le pragmatique se dit : "J'attends que ce soit stable avant d'y toucher." Le stratège, lui, teste maintenant, comprend les limites, et sera prêt le jour où ça marche vraiment. Les deux ont raison à leur façon. Mais un seul des deux aura une longueur d'avance dans six mois.
 
-[IMAGE : schéma comparatif "avant / après" entre prompt écrit et démonstration filmée]
+<figure>
+  <a href="/images/blog/claude-record-skill-fonctionnalite-plante/prompt-ou-demonstration.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-record-skill-fonctionnalite-plante/prompt-ou-demonstration.webp" alt="Illustration : comparaison entre « Prompt écrit » (Du temps, De la rigueur, De la reformulation) et « Démonstration filmée » (Vous montrez, Claude observe, Vous corrigez)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le principe est bon. L'exécution doit encore suivre. Illustration.</figcaption>
+</figure>
 
 ## Ce qu'il faut retenir
 

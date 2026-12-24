@@ -4,6 +4,7 @@ description: "Excel, Word, Outlook : 6 cas d'usage concrets de Claude dans un ca
 pubDate: 2026-07-06
 author: "Julian Luneau"
 tags: ["Claude", "Expertise comptable", "Cabinet comptable", "Formation", "Automatisation"]
+image: "/images/blog/claude-expertise-comptable-6-cas-usage/six-cas-usage-comptables.jpg"
 ---
 
 Un compte de résultat transformé en tableau de bord visuel en 90 secondes. Une question de TVA sourcée sans payer un centime de base juridique. Une réponse client rédigée pendant que vous finissez votre café.
@@ -14,7 +15,10 @@ Je forme des dizaines d'experts-comptables chaque mois. Et la question qui revie
 
 ---
 
-[IMAGE : capture d'écran d'Excel avec le panneau Claude ouvert sur le côté droit]
+<figure>
+  <a href="/images/blog/claude-expertise-comptable-6-cas-usage/excel-a-la-voix.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-expertise-comptable-6-cas-usage/excel-a-la-voix.webp" alt="Illustration : dictée vocale transformée en texte : Excel" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>On parle au tableau. Il répond. Illustration.</figcaption>
+</figure>
 
 ## Cas d'usage n°1 : Claude directement dans Excel, à la voix
 
@@ -44,7 +48,10 @@ Vous voyez le principe : on contourne l'outil payant à la requête, on garde la
 
 ---
 
-[IMAGE : synthèse fiscale générée par Claude avec scoring par type de véhicule]
+<figure>
+  <a href="/images/blog/claude-expertise-comptable-6-cas-usage/synthese-fiscale-vehicules.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-expertise-comptable-6-cas-usage/synthese-fiscale-vehicules.webp" alt="Illustration : tableau « Fiscalité par véhicule » (Véhicule, Lecture, Source)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La source d'abord. L'avis ensuite. Exemple de présentation. Illustration.</figcaption>
+</figure>
 
 ## Cas d'usage n°3 : transformer un compte de résultat en tableau de bord premium
 

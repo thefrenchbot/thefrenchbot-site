@@ -4,6 +4,7 @@ description: "Comment j'ai construit en 15 minutes un workflow N8N + Claude qui 
 pubDate: 2026-05-26
 author: "Julian Luneau"
 tags: ["Automatisation", "N8N", "Claude", "Gmail", "Calendly"]
+image: "/images/blog/automatiser-mails-claude-n8n/workflow-n8n-claude.jpg"
 ---
 
 10 minutes. Un quart d'heure grand maximum. C'est le temps qu'il m'a fallu pour créer une automatisation qui tourne seule, classe mes rendez-vous, prépare mes mails de relance et les glisse directement dans mes brouillons Gmail. Sans toucher une ligne de code. Sans remplir un formulaire interminable.
@@ -11,8 +12,6 @@ tags: ["Automatisation", "N8N", "Claude", "Gmail", "Calendly"]
 Vous voulez qu'on regarde ça ensemble ?
 
 ---
-
-[IMAGE : capture d'écran d'un workflow N8N avec nœuds colorés]
 
 ---
 
@@ -46,7 +45,10 @@ Simple dans l'idée. Moins simple à construire sans outil.
 
 ---
 
-[IMAGE : schéma du workflow Calendly → extraction données → Gmail brouillon]
+<figure>
+  <a href="/images/blog/automatiser-mails-claude-n8n/calendly-vers-gmail.webp" target="_blank" rel="noopener"><img src="/images/blog/automatiser-mails-claude-n8n/calendly-vers-gmail.webp" alt="Illustration : Le workflow : Réservation → Données extraites → Brouillon → Rappel avant l&#x27;appel" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Simple dans l'idée. Et maintenant, simple à construire. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -84,7 +86,10 @@ Faites le calcul de ce que ça représente sur un an.
 
 ---
 
-[IMAGE : brouillon Gmail généré automatiquement avec prénom et heure du call]
+<figure>
+  <a href="/images/blog/automatiser-mails-claude-n8n/brouillon-rappel.webp" target="_blank" rel="noopener"><img src="/images/blog/automatiser-mails-claude-n8n/brouillon-rappel.webp" alt="Illustration : brouillon de mail « Notre appel de demain »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Prénom, heure, porte de sortie. Rédigé sans vous. Illustration.</figcaption>
+</figure>
 
 ---
 

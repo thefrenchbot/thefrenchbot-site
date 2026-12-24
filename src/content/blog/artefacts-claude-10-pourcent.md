@@ -4,6 +4,7 @@ description: "Plaquettes, dashboards, présentations, propositions commerciales 
 pubDate: 2026-10-21
 author: "Julian Luneau"
 tags: ["Claude", "Artefacts", "Productivité", "TPE-PME", "Formation IA"]
+image: "/images/blog/artefacts-claude-10-pourcent/claude-artefacts.jpg"
 ---
 
 Dans mes formations, la question tombe à chaque fois.
@@ -45,6 +46,11 @@ Un agent immobilier qui présente ça à un acquéreur, ce n'est plus le même m
 Voilà ce qui me fait vraiment sourire en formation.
 
 J'accompagne un cabinet d'experts-comptables. Je donne à Claude des chiffres de rentabilité (fictifs pour la démo, rassurez-vous). Il me construit un poste de pilotage ultra détaillé, avec la rentabilité de l'entreprise lisible d'un coup d'œil.
+
+<figure>
+  <a href="/images/blog/artefacts-claude-10-pourcent/tableau-de-bord-artefact.webp" target="_blank" rel="noopener"><img src="/images/blog/artefacts-claude-10-pourcent/tableau-de-bord-artefact.webp" alt="Tableau de bord de rentabilité d&#x27;une entreprise fictive dans un artefact Claude" width="960" height="604" loading="lazy" decoding="async"></a>
+  <figcaption>Un tableau de bord complet dans un artefact. Jeu de données fictif, construit pour la démo. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Faites le calcul. La majorité des TPE pilotent encore au doigt mouillé, avec un bilan qui arrive des mois après la bataille. Un dashboard qui parle d'aujourd'hui, c'est une autre planète.
 

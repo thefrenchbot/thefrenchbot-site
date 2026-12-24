@@ -4,6 +4,7 @@ description: "Un appel de 30 minutes, et le prospect reçoit un site personnalis
 pubDate: 2026-11-13
 author: "Julian Luneau"
 tags: ["Automatisation", "IA", "Proposition commerciale", "Productivité", "CRM"]
+image: "/images/blog/site-sur-mesure-prospect-apres-appel-ia/site-prospect.jpg"
 ---
 
 Un appel de 30 minutes avec un prospect. Je raccroche. Dans la foulée, il reçoit un petit site web à son nom : son contexte, ses problèmes, mon offre d'accompagnement. Le devis est prêt. Sa fiche est créée dans mon CRM.
@@ -12,7 +13,10 @@ Je n'ai rien tapé.
 
 Brutal, mais libérateur. Et surtout : c'est ce que vos futurs concurrents vont faire à vos dépens.
 
-[IMAGE : capture d'un site de proposition commerciale personnalisé, flouté]
+<figure>
+  <a href="/images/blog/site-sur-mesure-prospect-apres-appel-ia/proposition-client-sur-mesure.webp" target="_blank" rel="noopener"><img src="/images/blog/site-sur-mesure-prospect-apres-appel-ia/proposition-client-sur-mesure.webp" alt="Haut de page d&#x27;une proposition commerciale mise en ligne pour un prospect" width="1054" height="245" loading="lazy" decoding="async"></a>
+  <figcaption>Le haut de page d'une vraie proposition envoyée à un cabinet. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ## Ce qui se passe, concrètement, après mon appel
 
@@ -47,7 +51,10 @@ C'est ce qu'on fait chez nous. Un site entièrement personnalisé pour un prospe
 
 Et c'est exactement ce que vous pouvez faire dans votre métier. Quel que soit votre métier.
 
-[IMAGE : schéma simple « appel → transcript → site + devis + CRM »]
+<figure>
+  <a href="/images/blog/site-sur-mesure-prospect-apres-appel-ia/appel-vers-site.webp" target="_blank" rel="noopener"><img src="/images/blog/site-sur-mesure-prospect-apres-appel-ia/appel-vers-site.webp" alt="Illustration : Un appel, quatre livrables : Appel → Transcript → Site → Devis → CRM" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Je n'ai rien tapé. Vos concurrents non plus, bientôt. Illustration.</figcaption>
+</figure>
 
 ## « Oui mais mes données sont confidentielles »
 

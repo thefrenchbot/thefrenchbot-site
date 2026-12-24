@@ -4,6 +4,7 @@ description: "15 minutes de prompt, zéro développeur : comment construire un l
 pubDate: 2026-06-18
 author: "Julian Luneau"
 tags: ["Claude Code", "Lead magnet", "Prospection", "No-code", "IA"]
+image: "/images/blog/outil-ia-emails-prospects-sans-coder/application-emails-prospects.jpg"
 ---
 
 15 minutes de prompt. Zéro développeur. Une application web complète qui score vos prospects et leur envoie un rapport personnalisé.
@@ -20,7 +21,10 @@ Le principe du lead magnet reste simple : vous apportez de la valeur — un outi
 
 La différence ? Avant, ça coûtait plusieurs milliers d'euros et trois mois de développement. Aujourd'hui, ça prend une conversation avec une IA.
 
-[IMAGE : capture d'écran du formulaire radar patrimoine avec son score en quatre dimensions]
+<figure>
+  <a href="/images/blog/outil-ia-emails-prospects-sans-coder/radar-patrimoine.webp" target="_blank" rel="noopener"><img src="/images/blog/outil-ia-emails-prospects-sans-coder/radar-patrimoine.webp" alt="Illustration : graphique « Radar patrimoine » : Épargne, Fiscalité, Retraite, Transmission" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Quatre dimensions, un score, une conversation. Valeurs fictives.</figcaption>
+</figure>
 
 ## La démonstration : un radar patrimoine pour courtier en gestion de patrimoine
 
@@ -46,7 +50,10 @@ Quinze à vingt minutes plus tard, j'avais une application fonctionnelle. Pas un
 
 Est-ce qu'il a respecté ma charte graphique au pixel près ? Non. Il est parti sur du noir, or et blanc plutôt que sur mes couleurs habituelles. **Et c'est génial quand même.** Parce que la question n'est pas "est-ce que l'IA exécute à la perfection", c'est "est-ce que ce résultat, obtenu en 20 minutes et zéro euro de développeur, est utilisable en production". La réponse était oui.
 
-[IMAGE : interface de Claude Code en train de générer l'application, avec le prompt initial visible]
+<figure>
+  <a href="/images/blog/outil-ia-emails-prospects-sans-coder/prompt-application.webp" target="_blank" rel="noopener"><img src="/images/blog/outil-ia-emails-prospects-sans-coder/prompt-application.webp" alt="Illustration : terminal Claude Code en action" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Vingt minutes, zéro développeur. Utilisable, pas parfait. Illustration.</figcaption>
+</figure>
 
 ## Ce que ça change concrètement pour votre métier
 

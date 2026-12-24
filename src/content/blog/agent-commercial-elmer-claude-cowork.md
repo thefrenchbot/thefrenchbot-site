@@ -4,6 +4,7 @@ description: "Comment j'ai créé Elmer, un agent Claude Cowork connecté à Gra
 pubDate: 2026-07-02
 author: "Julian Luneau"
 tags: ["Claude", "Agents IA", "Commercial", "Automatisation", "TPE"]
+image: "/images/blog/agent-commercial-elmer-claude-cowork/elmer-agent-commercial.jpg"
 ---
 
 Un deal qui traîne. Un devis qu'on a oublié d'envoyer. Une relance qui devait partir à J+3 et qui part à J+15, quand le client a déjà signé ailleurs.
@@ -25,6 +26,11 @@ Ce qu'on ne vous dit pas assez dans le discours ambiant sur l'IA, c'est qu'elle 
 ## Comment j'ai construit Elmer, étape par étape
 
 J'utilise Claude Cowork. Pour ceux qui ne connaissent pas encore, il y a trois briques dans l'univers Claude aujourd'hui. Le chat classique, pour discuter, rédiger un article de blog, une description YouTube — la version simple. Puis il y a Cowork, qui permet de construire des **plugins**. Et c'est avec ces plugins qu'on fabrique un véritable agent métier.
+
+<figure>
+  <a href="/images/blog/agent-commercial-elmer-claude-cowork/elmer-chaque-soir.webp" target="_blank" rel="noopener"><img src="/images/blog/agent-commercial-elmer-claude-cowork/elmer-chaque-soir.webp" alt="Illustration : Chaque soir, sans moi : Réunions scannées → Contacts à jour → Tâches posées → Matin clair" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Pendant que je dors, le pipeline se range. Illustration.</figcaption>
+</figure>
 
 Voici l'image que je donne à mes clients en formation, parce qu'elle marche à tous les coups : imaginez que le plugin est un individu. Elmer, c'est cet individu. Et tous les outils qu'on lui connecte — Gmail, Granola, HubSpot — c'est l'immeuble dans lequel il habite et travaille. Le contexte, c'est son terrain de jeu. Sans lui donner les clés de l'immeuble, il ne peut rien faire.
 

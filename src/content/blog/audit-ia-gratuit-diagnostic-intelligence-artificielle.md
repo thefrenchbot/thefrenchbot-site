@@ -4,6 +4,7 @@ description: "Les audits IA coûtent des milliers d'euros pour un PDF que person
 pubDate: 2026-10-25
 author: "Julian Luneau"
 tags: ["Audit IA", "Diagnostic", "Formation IA", "Productivité"]
+image: "/images/blog/audit-ia-gratuit-diagnostic-intelligence-artificielle/audit-ia-the-french-bot.jpg"
 ---
 
 Plusieurs centaines d'euros. Parfois plusieurs milliers. C'est le prix qu'on vous demande aujourd'hui pour un audit IA.
@@ -32,6 +33,11 @@ Le fonctionnement est simple. Vous répondez à un questionnaire qui cartographi
 Autant jouer le jeu. J'ai fait mon propre bilan.
 
 Résultat : **82 sur 100**. Une dynamique solide à faire grandir.
+
+<figure>
+  <a href="/images/blog/audit-ia-gratuit-diagnostic-intelligence-artificielle/score-maturite-ia.webp" target="_blank" rel="noopener"><img src="/images/blog/audit-ia-gratuit-diagnostic-intelligence-artificielle/score-maturite-ia.webp" alt="Résultat de l&#x27;audit avec un score de maturité IA de 82 sur 100" width="1418" height="798" loading="lazy" decoding="async"></a>
+  <figcaption>Le résultat : un score, six dimensions, une priorité. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Sur l'usage et l'impact, je suis très performant. Aucune surprise. En revanche, sur les compétences et l'acculturation, j'ai du chemin à faire.
 

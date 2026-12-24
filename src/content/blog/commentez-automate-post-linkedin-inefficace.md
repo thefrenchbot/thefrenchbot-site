@@ -4,6 +4,7 @@ description: "Les posts LinkedIn \"commentez pour recevoir mon guide IA\" ne son
 pubDate: 2026-07-11
 author: "Julian Luneau"
 tags: ["LinkedIn", "Automatisation", "TPE-PME", "Productivité IA", "Growth Hacking"]
+image: "/images/blog/commentez-automate-post-linkedin-inefficace/commentez-automate.jpg"
 ---
 
 Un post LinkedIn qui promet de vous automatiser la vie en cinq points, un lien planqué derrière un commentaire, et une urgence artificielle de 24 heures. Vous l'avez déjà vu passer cent fois.
@@ -42,6 +43,11 @@ Pendant ce temps, votre concurrent qui a pris deux heures pour cartographier UN 
 ## Scénario diffusion vs scénario exécution
 
 **Le scénario diffusion** : vous accumulez les guides gratuits, les templates, les captures d'écran de dashboards impressionnants. Vous avez un dossier "IA à tester" qui grossit et une productivité qui stagne.
+
+<figure>
+  <a href="/images/blog/commentez-automate-post-linkedin-inefficace/diffusion-ou-execution.webp" target="_blank" rel="noopener"><img src="/images/blog/commentez-automate-post-linkedin-inefficace/diffusion-ou-execution.webp" alt="Illustration : comparaison entre « Diffusion » (Guides empilés, Captures, Zéro action) et « Exécution » (Une tâche, Un outil réglé, Du temps gagné)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Ce n'est pas un guide. C'est un tunnel de vente. Illustration.</figcaption>
+</figure>
 
 **Le scénario exécution** : vous choisissez UN processus. Vous le documentez tel qu'il se déroule aujourd'hui, avec ses irritants. Vous construisez l'automatisation avec quelqu'un qui a déjà fait l'erreur à votre place. Vous mesurez le gain réel au bout de trente jours. Puis vous passez au processus suivant.
 

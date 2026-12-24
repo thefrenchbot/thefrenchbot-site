@@ -4,6 +4,7 @@ description: "Comment créer un agent IA sur Telegram en quelques minutes. Vous 
 pubDate: 2026-05-04
 author: "Julian Luneau"
 tags: ["Telegram", "Bot", "Automatisation", "Guide", "No-code"]
+image: "/images/blog/creer-bot-telegram-ia-botfather/bot-telegram-botfather.jpg"
 ---
 
 **TL;DR** — Ce guide vous montre comment créer un agent IA avec Telegram personnalisé. Vous créerez un bot avec le BotFather, obtiendrez un jeton sécurisé et gérerez toutes vos conversations Telegram directement.
@@ -19,6 +20,11 @@ Regardez le tutoriel complet étape par étape sur YouTube sur notre chaîne [@t
 ## Étape 1 : Récupérer votre Telegram Token
 
 Ouvrez l'application Telegram et recherchez **BotFather** — c'est le compte vérifié avec une coche bleue et plus de 3 millions d'utilisateurs mensuels.
+
+<figure>
+  <a href="/images/blog/creer-bot-telegram-ia-botfather/etapes-bot-telegram.webp" target="_blank" rel="noopener"><img src="/images/blog/creer-bot-telegram-ia-botfather/etapes-bot-telegram.webp" alt="Illustration : Trois étapes : BotFather → Token secret → Agent connecté → Test" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le token, c'est la clé de la maison. Ne la partagez jamais. Illustration.</figcaption>
+</figure>
 
 1. Envoyez la commande `/newbot`.
 2. BotFather vous demandera d'abord le **nom d'affichage** de votre bot ; vous pouvez saisir le nom de votre choix.

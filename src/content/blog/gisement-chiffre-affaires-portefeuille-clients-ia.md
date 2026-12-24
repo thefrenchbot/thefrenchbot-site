@@ -4,6 +4,7 @@ description: "80 dirigeants dans un Excel, des missions patrimoniales cachées. 
 pubDate: 2026-08-09
 author: "Julian Luneau"
 tags: ["Experts-comptables", "Claude", "Scoring", "Patrimoine", "Formation IA"]
+image: "/images/blog/gisement-chiffre-affaires-portefeuille-clients-ia/gisement-portefeuille.jpg"
 ---
 
 80 dirigeants dans un tableau Excel. Parmi eux, une poignée qui vont partir à la retraite dans les cinq prochaines années, transmettre leur entreprise, ou chercher à protéger leur patrimoine. Ces missions-là existent déjà chez vous. Vous ne les voyez juste pas.
@@ -21,6 +22,11 @@ Vous savez quoi ? C'est exactement le genre de tâche que l'intelligence artific
 ## Le cas concret : scorer un portefeuille en trois étapes
 
 Voici comment ça se passe sur le terrain, avec un cabinet qui a 80 clients dans un fichier Excel classique : nom, prénom, fonction, date de naissance, ancienneté relation cabinet, chiffre d'affaires.
+
+<figure>
+  <a href="/images/blog/gisement-chiffre-affaires-portefeuille-clients-ia/scorer-portefeuille.webp" target="_blank" rel="noopener"><img src="/images/blog/gisement-chiffre-affaires-portefeuille-clients-ia/scorer-portefeuille.webp" alt="Illustration : Trois étapes : Scoring → Mail personnalisé → Mission" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Testez sur dix dossiers. Pas sur trois cents. Illustration.</figcaption>
+</figure>
 
 **Étape 1 : le scoring du portefeuille.**
 

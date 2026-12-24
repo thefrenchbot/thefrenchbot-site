@@ -4,6 +4,7 @@ description: "Dicter à l'oral, donner du contexte, connecter Claude à vos logi
 pubDate: 2026-10-30
 author: "Julian Luneau"
 tags: ["IA", "Vocal", "Productivité", "Claude", "Entreprise"]
+image: "/images/blog/ia-2027-vocal-va-tout-changer/ia-ne-se-prompte-pas.jpg"
 ---
 
 Quatre fois plus vite.
@@ -29,6 +30,11 @@ Où en est-on aujourd'hui, fin 2026 ? L'humain parle, et l'IA répond en texte. 
 Voilà le point que personne ne vous explique. Le vocal ne sert pas qu'à aller plus vite. Il change **la qualité de ce que vous donnez à l'IA**.
 
 À l'écrit, vous vous bridez. Vous raccourcissez, vous coupez, vous allez à l'essentiel. À l'oral, les langues se délient. L'expression est spontanée, et le contexte s'enrichit sans effort.
+
+<figure>
+  <a href="/images/blog/ia-2027-vocal-va-tout-changer/dicter-quatre-fois-plus.webp" target="_blank" rel="noopener"><img src="/images/blog/ia-2027-vocal-va-tout-changer/dicter-quatre-fois-plus.webp" alt="Slide « On dicte 4 fois plus qu&#x27;on n&#x27;écrit »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Clavier contre voix. L'écart, c'est du contexte en plus pour l'IA. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Prenons un exemple. Vous êtes expert-comptable. Vous dictez, tranquillement :
 

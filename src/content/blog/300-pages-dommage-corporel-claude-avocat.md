@@ -4,6 +4,7 @@ description: "Démo réelle avec un cabinet spécialisé : chronologie sourcée,
 pubDate: 2026-08-04
 author: "Julian Luneau"
 tags: ["Avocats", "Claude", "Dommage corporel", "Légifrance", "Formation IA"]
+image: "/images/blog/300-pages-dommage-corporel-claude-avocat/dossier-dommage-corporel.jpg"
 ---
 
 300 pages. Un dossier de dommage corporel, un traumatisme crânien, un an de procédure. Et Claude qui digère tout ça en quelques minutes.
@@ -17,8 +18,6 @@ Cas fictif, dossier bien réel dans sa structure. Véronique Honfleur circule à
 Dix pièces au dossier : PV de l'accident, compte-rendu des urgences, compte-rendu opératoire, imagerie, suivi neurologique, arrêts de travail, bilan kiné, bilan neuropsychologique, éléments assurance, rapport d'expertise. Vous connaissez la musique. Des dizaines et des dizaines de pages par pièce, un vocabulaire médical technique, des dates éparpillées partout.
 
 Un avocat qui ouvre ça seul, c'est plusieurs heures de lecture avant même de commencer à réfléchir stratégie. Et c'est là que l'histoire devient intéressante.
-
-[IMAGE : capture d'écran de la liste des 10 pièces du dossier dans l'interface Claude]
 
 ## Première étape : la chronologie, brute et sourcée
 
@@ -34,7 +33,10 @@ Un : le dossier est fictif. Anonymiser un cas réel avant de le donner à une IA
 
 Deux : une licence conforme RGPD est un prérequis, pas un détail technique. Si vous traitez des données de santé de vos clients, c'est non négociable.
 
-[IMAGE : capture d'écran de la chronologie générée par Claude, avec les dates et les pièces sources]
+<figure>
+  <a href="/images/blog/300-pages-dommage-corporel-claude-avocat/chronologie-sourcee.webp" target="_blank" rel="noopener"><img src="/images/blog/300-pages-dommage-corporel-claude-avocat/chronologie-sourcee.webp" alt="Illustration : frise « La chronologie sourcée » : Accident, Soins, Expertise, Aujourd&#x27;hui" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Chaque date renvoie à sa pièce. Sinon, elle ne compte pas. Illustration.</figcaption>
+</figure>
 
 ## Deuxième étape : chasser les zones d'ombre
 
@@ -57,7 +59,10 @@ Arf. Ce genre de trous, un avocat expérimenté finit par les trouver. Mais apr�
 
 C'est là que je veux être clair sur un point : Claude ne remplace pas 20 ans d'expertise en dommage corporel. L'empathie, la finesse du regard sur un dossier humain, la capacité à sentir ce qui ne se dit pas en entretien — ça, c'est vous, et ça le restera. En revanche, sur du factuel, sur du croisement de dates et de pièces, l'outil va vous mâcher 70 à 80 % du travail de première lecture. Et ça change tout sur ce que vous pouvez faire du temps qu'il vous reste.
 
-[IMAGE : capture d'écran des 18 points de vigilance identifiés par Claude]
+<figure>
+  <a href="/images/blog/300-pages-dommage-corporel-claude-avocat/points-de-vigilance.webp" target="_blank" rel="noopener"><img src="/images/blog/300-pages-dommage-corporel-claude-avocat/points-de-vigilance.webp" alt="Illustration : 18 points de vigilance repérés dans le dossier" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>70 à 80 % de la première lecture, mâchée. Illustration.</figcaption>
+</figure>
 
 ## Troisième étape : préparer l'entretien client, pas juste le dossier
 
@@ -77,7 +82,10 @@ Résultat : un tableau structuré, exploitable immédiatement, et un mémo synth
 
 C'est ce dernier détail qui compte le plus pour un usage quotidien. Vous ne récupérez pas un bloc de texte figé que vous devez recopier ailleurs. Vous récupérez un fichier que vous ouvrez, que vous corrigez, où vous ajoutez votre patte. L'outil produit la base, vous gardez la signature.
 
-[IMAGE : capture d'écran de la note de préparation à l'expertise générée par Claude]
+<figure>
+  <a href="/images/blog/300-pages-dommage-corporel-claude-avocat/note-expertise.webp" target="_blank" rel="noopener"><img src="/images/blog/300-pages-dommage-corporel-claude-avocat/note-expertise.webp" alt="Illustration : documents (Chronologie, Vigilance, Questions) transformés en « Note de préparation »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>L'outil produit la base. Vous gardez la signature. Illustration.</figcaption>
+</figure>
 
 ## Ce qu'il faut retenir, sans détour
 

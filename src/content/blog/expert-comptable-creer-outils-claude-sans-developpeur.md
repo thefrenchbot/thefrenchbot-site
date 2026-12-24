@@ -4,6 +4,7 @@ description: "Simulateurs, calculateurs, mini-apps : comment les cabinets d'expe
 pubDate: 2026-10-06
 author: "Julian Luneau"
 tags: ["Expert-comptable", "Claude", "Outils IA", "Formation"]
+image: "/images/blog/expert-comptable-creer-outils-claude-sans-developpeur/simulateur-impot-claude.jpg"
 ---
 
 60 cabinets d'expertise comptable accompagnés. Et pas un seul qui travaille comme le voisin.
@@ -49,6 +50,11 @@ J'adore.
 ## Cas n°2 : le démembrement de propriété, barème fiscal contre valeur économique
 
 Deuxième exemple, un cran au-dessus. Un outil qui compare, pour un bien démembré, la valeur fiscale de l'usufruit et de la nue-propriété avec leur valeur économique.
+
+<figure>
+  <a href="/images/blog/expert-comptable-creer-outils-claude-sans-developpeur/simulateur-demembrement.webp" target="_blank" rel="noopener"><img src="/images/blog/expert-comptable-creer-outils-claude-sans-developpeur/simulateur-demembrement.webp" alt="Simulateur de démembrement de propriété comparant barème fiscal et valeur économique" width="888" height="550" loading="lazy" decoding="async"></a>
+  <figcaption>Un simulateur de démembrement, barème fiscal contre valeur économique. À vérifier par un pro avant usage client, évidemment. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Concrètement, l'outil permet de :
 

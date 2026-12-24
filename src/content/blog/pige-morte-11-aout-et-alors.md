@@ -4,6 +4,7 @@ description: "Le démarchage téléphonique immobilier sans consentement est ill
 pubDate: 2026-08-22
 author: "Julian Luneau"
 tags: ["Immobilier", "Prospection", "IA"]
+image: "/images/blog/pige-morte-11-aout-et-alors/pige-11-aout.jpg"
 ---
 
 11 août 2026. Retenez cette date. Le démarchage téléphonique immobilier sans consentement préalable devient illégal. Fini le fichier Excel, la liste d'appels à froid, l'agent qui compose 80 numéros pour décrocher trois rendez-vous.
@@ -42,6 +43,11 @@ C'est tout. Pas de martingale magique. De la méthode, appliquée avec constance
 ## Le lead magnet : transformer un visiteur en adresse email consentie
 
 Voilà où ça devient intéressant pour votre problème de fond, qui est le consentement.
+
+<figure>
+  <a href="/images/blog/pige-morte-11-aout-et-alors/calendrier-editorial.webp" target="_blank" rel="noopener"><img src="/images/blog/pige-morte-11-aout-et-alors/calendrier-editorial.webp" alt="Illustration : frise « Une semaine de contenus » : Lundi, Mardi, Mercredi, Vendredi" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Ce n'est pas du contournement. C'est de l'anticipation. Illustration.</figcaption>
+</figure>
 
 Un lead magnet, pour ceux qui découvrent le terme, c'est un outil qu'on offre gratuitement en échange d'une information — ici, une adresse email et un consentement explicite. Exemple concret : un simulateur d'estimation de bien. Le visiteur renseigne le type de bien, le quartier, la surface. En échange, il vous laisse ses coordonnées.
 

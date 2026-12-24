@@ -4,6 +4,7 @@ description: "Trop d'outils, trop de bruit. Julian Luneau partage son stack IA r
 pubDate: 2026-05-09
 author: "Julian Luneau"
 tags: ["Outils IA", "Claude", "Productivité", "Stack IA", "TPE"]
+image: "/images/blog/outils-ia-que-jutilise-vraiment/outils-ia-quotidien.jpg"
 ---
 
 Il y a trop de bruit. Trop d'outils. Trop de "révolutions" annoncées chaque matin.
@@ -11,8 +12,6 @@ Il y a trop de bruit. Trop d'outils. Trop de "révolutions" annoncées chaque ma
 Et vous, dans tout ça, vous ne savez plus où donner de la tête. C'est normal. Je fais moi-même partie de ce cirque — je sors des vidéos sur les nouveaux outils, je teste, je décortique, je commente. Alors permettez-moi de vous rendre un vrai service pour une fois : vous dire ce que j'utilise VRAIMENT, au quotidien, dans ma boîte. Pas ce que les influenceurs IA vous recommandent. Ce que moi, Julian, j'ai ouvert ce matin en me levant.
 
 Parce que la réalité du terrain, c'est que vous n'avez pas besoin de 47 outils. Vous en avez besoin de 3 à 5. Bien choisis. Bien maîtrisés.
-
-[IMAGE : capture d'écran d'un dashboard d'outils IA avec des catégories "quotidien / régulier / expérimentation"]
 
 ## La méthode que j'applique (et que personne ne vous explique)
 
@@ -40,7 +39,10 @@ Moi, Claude connaît mes formations par cœur. Il connaît ma charte graphique. 
 
 C'est ça la vraie puissance — pas l'outil, mais la relation que vous construisez avec lui.
 
-[IMAGE : exemple d'un livrable artefact Claude avec charte graphique The French Bot]
+<figure>
+  <a href="/images/blog/outils-ia-que-jutilise-vraiment/livrable-artefact.webp" target="_blank" rel="noopener"><img src="/images/blog/outils-ia-que-jutilise-vraiment/livrable-artefact.webp" alt="Illustration : pile de diapositives « Aux couleurs de la marque »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La puissance, c'est la relation que vous construisez avec l'outil. Illustration.</figcaption>
+</figure>
 
 ### Whisper Flow — La dictée qui a changé ma vie de rédacteur
 
@@ -82,7 +84,10 @@ Oui, j'utilise Canva. Non, je n'ai pas honte.
 
 Canva, c'est là où je fabrique mes miniatures YouTube. Et avec les outils IA intégrés — détourage, modification d'images, génération de visuels — c'est devenu une plateforme sérieuse. Ce n'est plus "juste" un outil de design pour non-designers. C'est un outil de production visuelle avec une couche IA qui tient la route.
 
-[IMAGE : exemple d'une miniature YouTube créée dans Canva]
+<figure>
+  <a href="/images/blog/outils-ia-que-jutilise-vraiment/miniature-canva.webp" target="_blank" rel="noopener"><img src="/images/blog/outils-ia-que-jutilise-vraiment/miniature-canva.webp" alt="Illustration : La miniature : Idée → Visuel → Canva → Miniature" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Canva n'est plus « juste » un outil pour non-designers. Illustration.</figcaption>
+</figure>
 
 ### Perplexity — L'honnête bilan d'un outil que j'adorais
 

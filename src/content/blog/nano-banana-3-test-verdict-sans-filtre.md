@@ -4,6 +4,7 @@ description: "Nano Banana 3, le nouveau modèle d'image de Google, testé en ava
 pubDate: 2026-12-08
 author: "Julian Luneau"
 tags: ["Nano Banana 3", "Google Gemini", "Génération d'image IA", "ChatGPT Images", "Visuels réseaux sociaux"]
+image: "/images/blog/nano-banana-3-test-verdict-sans-filtre/google-nano-banana-3.jpg"
 ---
 
 **Plus de 24 heures.** C'est le temps que j'ai passé sur Nano Banana 3 avant même qu'il sorte officiellement.
@@ -29,6 +30,11 @@ Et pour vous, dirigeant de TPE ou de PME, ce match n'est pas un feuilleton de ge
 ### La bibliothèque de styles : le vrai gain de temps
 
 Première bonne surprise : l'onglet Explorer. Une bibliothèque entière de templates, classés par style et par thème.
+
+<figure>
+  <a href="/images/blog/nano-banana-3-test-verdict-sans-filtre/styles-nano-banana-3.webp" target="_blank" rel="noopener"><img src="/images/blog/nano-banana-3-test-verdict-sans-filtre/styles-nano-banana-3.webp" alt="Galerie de styles d&#x27;images Nano Banana 3, dont un blason Art déco" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La galerie de styles. Regardez le texte : il est lisible, et droit. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Le principe est simple. Vous choisissez un style (par exemple un rendu "nuit"), vous ajoutez votre propre image, et le modèle applique l'ambiance du template à votre photo.
 

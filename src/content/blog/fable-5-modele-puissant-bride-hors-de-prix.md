@@ -4,6 +4,7 @@ description: "10 $ en input, 50 $ en output — Fable 5 reste le meilleur LLM du
 pubDate: 2026-07-01
 author: "Julian Luneau"
 tags: ["Fable 5", "Claude", "IA", "TPE PME", "Claude Code", "Claude Design"]
+image: "/images/blog/fable-5-modele-puissant-bride-hors-de-prix/fable-5-prix.jpg"
 ---
 
 10 dollars le million de tokens en entrée. 50 dollars en sortie.
@@ -42,7 +43,10 @@ Et pendant ce temps, les modèles open source progressent et arrivent presque à
 
 Mon conseil est simple : **profitez de Fable 5 tant qu'il est dans votre forfait**. Après le 7 juillet, ce sera un outil de niche pour les cas où la performance justifie vraiment le coût, pas votre modèle du quotidien.
 
-[IMAGE : capture d'écran comparative des tarifs Fable 5 vs Sonnet]
+<figure>
+  <a href="/images/blog/fable-5-modele-puissant-bride-hors-de-prix/prix-fable-5.webp" target="_blank" rel="noopener"><img src="/images/blog/fable-5-modele-puissant-bride-hors-de-prix/prix-fable-5.webp" alt="Illustration : graphique « Fable 5, par million de tokens » : Entrée 10 $, Sortie 50 $" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>C'est ce que le modèle écrit qui coûte. Pas ce qu'il lit. Illustration.</figcaption>
+</figure>
 
 ## Démo 1 — Claude Design : la fin annoncée du graphiste low-cost
 

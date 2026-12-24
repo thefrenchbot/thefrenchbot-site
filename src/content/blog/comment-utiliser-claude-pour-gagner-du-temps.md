@@ -4,6 +4,7 @@ description: "Stop aux prompts génériques. Voici comment structurer Claude pou
 pubDate: 2026-04-10
 author: "Julian Luneau"
 tags: ["Claude", "Automatisation", "Productivité", "Prompts"]
+image: "/images/blog/comment-utiliser-claude-pour-gagner-du-temps/structure-du-prompt.jpg"
 ---
 
 Il y a six mois, Sébastien Sebach passait ses dimanche soirs à rédiger des devis. Aujourd'hui, il ne le fait plus. Claude le fait à sa place — en 3 minutes, contre 45 avant.
@@ -54,6 +55,11 @@ Synthétise cette réunion en :
 2. Actions à faire (avec responsable et deadline)
 3. Points en suspens
 ```
+
+<figure>
+  <a href="/images/blog/comment-utiliser-claude-pour-gagner-du-temps/compte-rendu-structure.webp" target="_blank" rel="noopener"><img src="/images/blog/comment-utiliser-claude-pour-gagner-du-temps/compte-rendu-structure.webp" alt="Illustration : documents (Notes, Transcript, Mails) transformés en « Compte-rendu »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un format imposé, un résultat exploitable. Illustration.</figcaption>
+</figure>
 
 10 minutes de travail en moins à chaque réunion. Multiplié par 5 réunions par semaine : 50 minutes récupérées.
 

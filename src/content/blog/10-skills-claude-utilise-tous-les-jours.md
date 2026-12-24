@@ -4,6 +4,7 @@ description: "10 à 20 appels par semaine, zéro assistante. Voici les 10 skills
 pubDate: 2026-07-26
 author: "Julian Luneau"
 tags: ["Claude", "Skills", "Automatisation", "Productivité", "Solo-entrepreneur"]
+image: "/images/blog/10-skills-claude-utilise-tous-les-jours/skills-du-quotidien.jpg"
 ---
 
 Entre 10 et 20 appels de prospection par semaine. Des propositions commerciales, des relances, des contrats, des articles, des guides à envoyer à des centaines de personnes qui commentent mes posts.
@@ -13,8 +14,6 @@ Et je suis tout seul.
 Pas d'assistante, pas de community manager, pas de commercial. Juste une caméra, un ordinateur et une vingtaine de skills dans Claude.
 
 Voilà comment ça tient debout.
-
-[IMAGE : capture d'écran du panneau "Compétences" dans Claude, avec la liste des skills]
 
 ## D'abord : c'est quoi une skill, concrètement ?
 
@@ -42,7 +41,10 @@ Aujourd'hui, Claude va chercher les réponses, résume qui est la personne, dres
 
 J'arrive en appel avec le terrain déjà défriché. Zéro minute de préparation manuelle.
 
-[IMAGE : formulaire Calendly avec les questions de qualification]
+<figure>
+  <a href="/images/blog/10-skills-claude-utilise-tous-les-jours/qualification-calendly.webp" target="_blank" rel="noopener"><img src="/images/blog/10-skills-claude-utilise-tous-les-jours/qualification-calendly.webp" alt="Illustration : Zéro minute de préparation : Réponses au formulaire → Recherche → Profil type → Attentes" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le formulaire rempli, le profil est déjà prêt quand vous décrochez. Illustration.</figcaption>
+</figure>
 
 ## 2. Une visio, quatre livrables
 
@@ -74,7 +76,10 @@ Si on ne vous a pas dit non franchement, c'est qu'il y a un intérêt. Alors rel
 
 Les gens vous ont contacté, vous. Relancez-les.
 
-[IMAGE : capture d'un fil de relance LinkedIn ou d'un mail de suivi]
+<figure>
+  <a href="/images/blog/10-skills-claude-utilise-tous-les-jours/mail-de-relance.webp" target="_blank" rel="noopener"><img src="/images/blog/10-skills-claude-utilise-tous-les-jours/mail-de-relance.webp" alt="Illustration : brouillon de mail « On en reparle ? »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Pas de « non » franc ? Alors on relance. Illustration.</figcaption>
+</figure>
 
 ## 4. Ma charte graphique
 
@@ -104,7 +109,10 @@ Et il me sort ma journée en revue.
 
 Je démarre en sachant exactement où j'en suis. Pas en ouvrant ma boîte mail et en me laissant piloter par le dernier qui a écrit.
 
-[IMAGE : exemple de brief du matin généré, format carte récap]
+<figure>
+  <a href="/images/blog/10-skills-claude-utilise-tous-les-jours/brief-du-matin.webp" target="_blank" rel="noopener"><img src="/images/blog/10-skills-claude-utilise-tous-les-jours/brief-du-matin.webp" alt="Illustration : liste « Ma journée en revue » : Appel découverte, Prospect à relancer, Devis en attente, Tâches du jour" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La journée tient sur une carte. Vous pilotez, pas votre boîte mail. Illustration.</figcaption>
+</figure>
 
 ## 7. Contrats et lettres de mission
 
@@ -148,7 +156,10 @@ Le dernier étage. Génération des contenus réseaux, dans ma voix, avec mes fo
 
 Vous n'avez plus aucune excuse.
 
-[IMAGE : mosaïque de posts LinkedIn / Instagram générés]
+<figure>
+  <a href="/images/blog/10-skills-claude-utilise-tous-les-jours/contenus-reseaux.webp" target="_blank" rel="noopener"><img src="/images/blog/10-skills-claude-utilise-tous-les-jours/contenus-reseaux.webp" alt="Illustration : Une idée, trois formats : Idée ou vidéo → Skill Claude → LinkedIn → Instagram → YouTube" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Même voix, trois canaux. Illustration.</figcaption>
+</figure>
 
 ## Le débat RGPD, réglons-le une fois pour toutes
 

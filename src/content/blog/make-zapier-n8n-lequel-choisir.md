@@ -4,6 +4,7 @@ description: "Make, Zapier, n8n — trois outils d'automatisation no-code, trois
 pubDate: 2026-04-18
 author: "Julian Luneau"
 tags: ["Automatisation", "Make", "Zapier", "n8n", "No-Code", "TPE"]
+image: "/images/blog/make-zapier-n8n-lequel-choisir/make-zapier-n8n.jpg"
 ---
 
 "Julian, je devrais utiliser Make ou Zapier ?"
@@ -13,8 +14,6 @@ C'est la question que je reçois le plus souvent après "par où je commence ave
 Ça dépend, oui. Mais ça dépend de quoi exactement ? C'est là que la plupart des comparatifs s'arrêtent — sur des tableaux de features et des grilles tarifaires — sans jamais vous dire ce qui compte vraiment pour choisir.
 
 Je forme des TPE et PME à l'automatisation no-code chaque semaine. J'utilise ces trois outils. Je vois ce qui coince, ce qui cartonne, ce qui fait perdre du temps. Voilà mon verdict de terrain.
-
-[IMAGE : logos Make, Zapier, n8n côte à côte]
 
 ## D'abord, de quoi parle-t-on ?
 
@@ -39,7 +38,10 @@ Aïe. Le prix. Zapier est l'outil le plus cher des trois pour une utilisation s�
 **Pour qui :**
 Le dirigeant qui veut des résultats rapides sur des cas d'usage simples, sans vouloir apprendre un nouvel outil. Le consultant qui connecte son Calendly à son CRM et son CRM à ses emails. L'indépendant qui automatise 3-4 tâches précises et qui n'a pas envie de se prendre la tête.
 
-[IMAGE : capture d'écran interface Zapier — flux simple]
+<figure>
+  <a href="/images/blog/make-zapier-n8n-lequel-choisir/flux-zapier.webp" target="_blank" rel="noopener"><img src="/images/blog/make-zapier-n8n-lequel-choisir/flux-zapier.webp" alt="Illustration : Zapier : simple et direct : Calendly → CRM → Mail" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Trois ou quatre tâches précises, sans prise de tête. Illustration.</figcaption>
+</figure>
 
 ## Make : la puissance accessible
 
@@ -60,7 +62,10 @@ Le dirigeant ou l'indépendant qui veut automatiser sérieusement sans se ruiner
 
 C'est énorme comme levier quand on le maîtrise.
 
-[IMAGE : capture d'écran Make — scénario visuel avec modules connectés]
+<figure>
+  <a href="/images/blog/make-zapier-n8n-lequel-choisir/scenario-make-conditions.webp" target="_blank" rel="noopener"><img src="/images/blog/make-zapier-n8n-lequel-choisir/scenario-make-conditions.webp" alt="Illustration : Make : des conditions, des étapes : Entrée → Condition → Transformation → Données → Sortie" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le vrai levier quand on construit pour durer. Illustration.</figcaption>
+</figure>
 
 ## n8n : pour ceux qui veulent tout contrôler
 
@@ -105,7 +110,10 @@ Oui → n8n mérite d'être évalué sérieusement.
 
 Brutal, mais libérateur : pour 80% des TPE que j'accompagne, la réponse est Make. Et pour les 15% restants qui veulent démarrer vite sur des cas simples, c'est Zapier. n8n, c'est pour les 5% qui ont les ressources pour aller plus loin.
 
-[IMAGE : arbre de décision simplifié — quel outil selon votre profil]
+<figure>
+  <a href="/images/blog/make-zapier-n8n-lequel-choisir/quel-outil-choisir.webp" target="_blank" rel="noopener"><img src="/images/blog/make-zapier-n8n-lequel-choisir/quel-outil-choisir.webp" alt="Illustration : graphique « Mon verdict de terrain » : n8n 5 %, Zapier 15 %, Make 80 %" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Pour les TPE que j'accompagne. Vous êtes probablement dans les 80 %. Illustration.</figcaption>
+</figure>
 
 ## Ce que ça donne vraiment sur le terrain
 

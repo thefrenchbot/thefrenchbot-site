@@ -4,6 +4,7 @@ description: "83% des dirigeants de TPE/PME abandonnent l'IA après trois semain
 pubDate: 2026-04-20
 author: "Julian Luneau"
 tags: ["ia", "claude", "anthropic", "tpe-pme", "automatisation", "opus"]
+image: "/images/blog/claude-opus-4-7-modele-qui-change-la-donne/opus-4-7-abandon.jpg"
 ---
 
 **83% des dirigeants de TPE/PME qui testent l'IA abandonnent après trois semaines.** Pas parce que l'IA est nulle. Parce que le modèle qu'ils utilisaient hallucinait sur les chiffres, plantait à mi-chemin sur les tâches complexes, et nécessitait une surveillance permanente qui annulait tout gain de productivité.
@@ -33,6 +34,11 @@ Opus 4.7 change cela. Structurellement.
 ### 1. L'Agent Coding Qui Finit Ce Qu'Il Commence
 
 La première innovation majeure, c'est ce qu'Anthropic appelle l'**"agentic coding"** — la capacité à gérer des flux de travail multi-étapes sans intervention humaine à chaque nœud.
+
+<figure>
+  <a href="/images/blog/claude-opus-4-7-modele-qui-change-la-donne/quatre-nouveautes-opus.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-opus-4-7-modele-qui-change-la-donne/quatre-nouveautes-opus.webp" alt="Illustration : liste « Ce qui change avec Opus 4.7 » : Tâches longues, Budget par tâche, Lecture de documents, Connecteurs" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La fiabilité, pas le spectacle. Illustration.</figcaption>
+</figure>
 
 Ce que ça veut dire concrètement : Opus 4.7 peut refactoriser plus de 5 000 lignes de code, gérer des configurations complexes, migrer des bases de données entières — et finir. Pas s'arrêter à l'étape 7 sur 12. Pas vous demander de valider chaque action intermédiaire.
 

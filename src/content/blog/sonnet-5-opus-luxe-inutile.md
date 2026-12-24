@@ -4,6 +4,7 @@ description: "Claude Sonnet 5 offre 98 % de la puissance d'Opus 4.8 pour 40 % du
 pubDate: 2026-07-01
 author: "Julian Luneau"
 tags: ["Claude", "Sonnet 5", "IA", "Anthropic", "Modèles"]
+image: "/images/blog/sonnet-5-opus-luxe-inutile/sonnet-5-ou-opus.jpg"
 ---
 
 40 % du prix. 98 % de la puissance. Prenez un instant pour laisser ce chiffre faire son chemin.
@@ -23,6 +24,11 @@ Aïe. Pour Anthropic, ça veut dire une chose : leur propre modèle premium vien
 ## Le prix, parlons-en franchement
 
 Voici les chiffres qui font mal — dans le bon sens, pour vous.
+
+<figure>
+  <a href="/images/blog/sonnet-5-opus-luxe-inutile/quand-choisir-sonnet.webp" target="_blank" rel="noopener"><img src="/images/blog/sonnet-5-opus-luxe-inutile/quand-choisir-sonnet.webp" alt="Illustration : liste « Votre règle simple » : Un mail, une synthèse, Du volume, Plusieurs heures de recherche" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Payer le luxe tous les jours, c'est un choix. Pas une nécessité. Illustration.</figcaption>
+</figure>
 
 En entrée (input), Opus 4.8 tourne autour de 5 dollars par million de tokens. Sonnet 5, lui, descend à 2 dollars. Faites le calcul sur un usage quotidien intensif : ce sont des dizaines d'euros économisés chaque mois, sans perte de qualité perceptible sur 90 % de vos tâches.
 

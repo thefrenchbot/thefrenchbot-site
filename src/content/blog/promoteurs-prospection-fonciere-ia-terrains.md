@@ -4,6 +4,7 @@ description: "Comment utiliser Claude et les connecteurs IGN pour trouver du fon
 pubDate: 2026-12-13
 author: "Julian Luneau"
 tags: ["Immobilier", "Claude", "IGN", "Prospection foncière", "Urbanisme"]
+image: "/images/blog/promoteurs-prospection-fonciere-ia-terrains/terrain-a-batir-ville.jpg"
 ---
 
 **1 000 m². Moins de 20 % d'emprise bâtie. Moins de 10 minutes à pied du tramway.**
@@ -31,6 +32,11 @@ Précision honnête : l'outil est encore présenté comme expérimental. Très p
 Première recherche : Quetigny, aux portes de Dijon. Claude ressort un terrain de deux parcelles, à 425 mètres du tramway. Critère respecté.
 
 Il produit la carte avec les données IGN, en vue photo, photo plus cadastre ou cadastre seul. J'adore.
+
+<figure>
+  <a href="/images/blog/promoteurs-prospection-fonciere-ia-terrains/parcelles-photo-aerienne.webp" target="_blank" rel="noopener"><img src="/images/blog/promoteurs-prospection-fonciere-ia-terrains/parcelles-photo-aerienne.webp" alt="Parcelles cadastrales sur fond de photo aérienne IGN" width="924" height="698" loading="lazy" decoding="async"></a>
+  <figcaption>Deux parcelles, leurs contours, leurs surfaces. Données publiques IGN. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Puis je regarde la photo. Et là, un bâtiment. Une crèche.
 

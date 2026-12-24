@@ -4,6 +4,7 @@ description: "Pendant que les cabinets comptables paniquent sur la facturation �
 pubDate: 2026-06-30
 author: "Julian Luneau"
 tags: ["Claude", "Comptabilité", "Cabinet comptable", "Formation", "Facturation électronique"]
+image: "/images/blog/expert-comptable-facturation-electronique-ia/audit-balance-dashboard.jpg"
 ---
 
 Septembre 2026. Notez la date. C'est là que la facturation électronique devient obligatoire pour toutes les entreprises françaises. Et la majorité des cabinets d'expertise comptable en parlent comme si c'était LE séisme de la décennie.
@@ -13,8 +14,6 @@ Faux.
 C'est la deuxième vague. La première, celle qui va vraiment redessiner le métier, c'est l'intelligence artificielle. Et elle ne va pas attendre septembre 2026 pour frapper.
 
 ---
-
-[IMAGE : visuel split-screen — d'un côté une balance générale Excel classique, de l'autre un dashboard d'audit coloré rouge/orange/jaune]
 
 ## Deux vagues, un seul métier qui doit choisir son camp
 
@@ -43,7 +42,10 @@ C'est tout. Pas de magie. De la lecture méthodique, rapide, et sans fatigue de 
 
 ---
 
-[IMAGE : capture du tableau d'anomalies avec code couleur rouge/orange/jaune]
+<figure>
+  <a href="/images/blog/expert-comptable-facturation-electronique-ia/anomalies-code-couleur.webp" target="_blank" rel="noopener"><img src="/images/blog/expert-comptable-facturation-electronique-ia/anomalies-code-couleur.webp" alt="Illustration : tableau « Anomalies relevées » (Point, Niveau, Suite)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La cinquième balance de la journée, vous fatiguez. Lui, non. Exemple fictif.</figcaption>
+</figure>
 
 ## Le dashboard de conformité : transformer une contrainte en argument commercial
 
@@ -67,7 +69,10 @@ Et non, ce n'est pas un gadget de démo. C'est une réduction concrète du temps
 
 ---
 
-[IMAGE : capture Claude intégré dans Outlook, panneau latéral ouvert sur une réponse client]
+<figure>
+  <a href="/images/blog/expert-comptable-facturation-electronique-ia/reponse-client-outlook.webp" target="_blank" rel="noopener"><img src="/images/blog/expert-comptable-facturation-electronique-ia/reponse-client-outlook.webp" alt="Illustration : brouillon de mail « Facturation électronique »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Prêt avant la fin de votre café. Illustration.</figcaption>
+</figure>
 
 ## Claude branché sur Qonto : croiser les données sans ouvrir dix onglets
 

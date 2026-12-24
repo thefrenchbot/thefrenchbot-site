@@ -4,6 +4,7 @@ description: "Balance générale, rapprochement bancaire, présentations clients
 pubDate: 2026-06-08
 author: "Julian Luneau"
 tags: ["Claude", "Comptabilité", "Cabinet comptable", "Automatisation", "Formation"]
+image: "/images/blog/claude-cabinet-comptable-gain-de-temps/claude-cabinet-comptable.jpg"
 ---
 
 Il y a quelques semaines, j'assistais à une démo dans un cabinet d'expertise comptable. Le formateur ouvre Excel, colle une balance commerciale d'une menuiserie, dicte quelques secondes à Claude — et deux minutes plus tard, un tableau de détection d'anomalies apparaît. Classement par criticité, surlignage rouge/orange/jaune, numéros de comptes incohérents identifiés.
@@ -15,8 +16,6 @@ Arf.
 Bienvenue dans 2025. Où Claude s'est glissé dans Excel, PowerPoint, Outlook et Word. Et où les cabinets qui l'ignorent vont avoir un problème très concret dans les prochains mois.
 
 ---
-
-[IMAGE : expert-comptable au bureau, deux écrans, interface Claude visible sur l'un d'eux]
 
 ## "Claude, c'est pas RGPD" — La première excuse à balayer
 
@@ -57,7 +56,10 @@ Il ouvre un nouvel onglet. Il surligne. Il structure.
 
 Vous intervenez uniquement là où ça coince vraiment. Plus pour recopier, comparer ligne par ligne, chercher l'erreur à la loupe.
 
-[IMAGE : comparaison visuelle "avant/après" rapprochement bancaire, deux onglets Excel]
+<figure>
+  <a href="/images/blog/claude-cabinet-comptable-gain-de-temps/rapprochement-bancaire.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-cabinet-comptable-gain-de-temps/rapprochement-bancaire.webp" alt="Illustration : comparaison entre « À la main » (Ligne par ligne, À la loupe) et « Avec Claude » (Écarts surlignés, Pièces manquantes, Nouvel onglet)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Vous n'intervenez que là où ça coince. Illustration.</figcaption>
+</figure>
 
 ### Dans PowerPoint — et c'est là que ça devient intéressant
 
@@ -79,7 +81,10 @@ Vous avez gardé la maîtrise. Vous n'avez pas perdu 15 minutes à tourner en ro
 
 ---
 
-[IMAGE : capture d'interface Claude dans Outlook, colonne latérale visible]
+<figure>
+  <a href="/images/blog/claude-cabinet-comptable-gain-de-temps/reponse-outlook.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-cabinet-comptable-gain-de-temps/reponse-outlook.webp" alt="Illustration : brouillon de mail « Votre question sur la TVA »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Il rédige. Vous relisez. Vous envoyez. Illustration.</figcaption>
+</figure>
 
 ## "Je vais être remplacé ?" — La vraie réponse
 
@@ -109,7 +114,10 @@ C'est pas de la prospective. Des cabinets le font déjà.
 
 Idem sur le conseil fiscal proactif, sur l'accompagnement à la levée de fonds, sur l'analyse de performance. Des choses que vous savez faire mais que vous n'avez jamais le temps de proposer vraiment.
 
-[IMAGE : schéma simple "temps récupéré → nouvelles missions → CA additionnel"]
+<figure>
+  <a href="/images/blog/claude-cabinet-comptable-gain-de-temps/temps-recupere.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-cabinet-comptable-gain-de-temps/temps-recupere.webp" alt="Illustration : Du temps au chiffre d&#x27;affaires : Temps récupéré → Nouvelles missions → CA en plus" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le temps gagné ne vaut rien s'il ne sert à rien. Illustration.</figcaption>
+</figure>
 
 ---
 

@@ -4,13 +4,12 @@ description: "Claude Slides crée des présentations interactives à la voix, av
 pubDate: 2026-10-29
 author: "Julian Luneau"
 tags: ["Claude", "Présentation", "Productivité", "IA en entreprise", "COMEX"]
+image: "/images/blog/claude-slides-presentation-comex-sans-toucher-ecran/presentation-concue-par-ia.jpg"
 ---
 
 Trois jours. C'est ce que m'aurait pris cette présentation pour mon comité de direction. Et encore, avec un résultat moins bon.
 
 Là, je n'ai rien touché. J'ai parlé. Claude a construit.
-
-[IMAGE : capture d'écran de la présentation Claude Slides en cours de génération, conversation à gauche, slides à droite]
 
 ## Le concurrent de PowerPoint, c'est lui
 
@@ -30,7 +29,10 @@ Claude transforme ça en slides. Il met aussi en perspective : Mistral a levé 3
 
 Vous voyez le principe ? Votre expertise, sa puissance d'exécution.
 
-[IMAGE : slide comparant les levées de fonds Mistral et OpenAI]
+<figure>
+  <a href="/images/blog/claude-slides-presentation-comex-sans-toucher-ecran/slide-comparaison.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-slides-presentation-comex-sans-toucher-ecran/slide-comparaison.webp" alt="Illustration : pile de diapositives « Deux échelles, un choix »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Votre expertise. Sa puissance d'exécution. Illustration.</figcaption>
+</figure>
 
 ## Les vidéos, je ne les avais pas
 
@@ -44,7 +46,10 @@ C'est là que j'ai poussé le curseur. J'ai un agent IA qui tourne sur WhatsApp,
 
 Il m'a fallu le verbaliser devant un COMEX. Claude l'a fait à ma place : un smartphone animé à droite de la slide, la conversation qui se déroule toute seule, le rendez-vous dans 30 minutes, les questions préparées, les mails urgents. Du motion design, sans que je lève le petit doigt.
 
-[IMAGE : slide avec le smartphone animé simulant la conversation WhatsApp]
+<figure>
+  <a href="/images/blog/claude-slides-presentation-comex-sans-toucher-ecran/smartphone-anime.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-slides-presentation-comex-sans-toucher-ecran/smartphone-anime.webp" alt="Illustration : conversation avec Assistant sur téléphone" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La scène se joue toute seule dans la slide. Reconstitution.</figcaption>
+</figure>
 
 ## Le piège : vous n'utilisez que 10 %
 

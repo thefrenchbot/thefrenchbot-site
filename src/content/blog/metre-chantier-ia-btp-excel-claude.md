@@ -4,13 +4,12 @@ description: "Un plan d'archi. Un fichier Excel complet avec métrés, quantité
 pubDate: 2026-05-16
 author: "Julian Luneau"
 tags: ["IA", "BTP", "Bâtiment", "Claude", "Excel", "Automatisation", "Métré", "TPE", "PME", "Productivité"]
+image: "/images/blog/metre-chantier-ia-btp-excel-claude/metre-excel.jpg"
 ---
 
 Un plan d'archi. Un fichier Excel complet avec métrés, quantités de matériaux et plan de financement bancaire. Généré en quelques minutes, sans saisie manuelle.
 
 Si vous êtes dans le bâtiment, cette phrase devrait vous faire soit siffler d'admiration, soit transpirer d'inquiétude. Parce que pendant que vous quantifiez vos matériaux à la main après une journée de chantier, quelqu'un d'autre le fait déjà automatiquement.
-
-[IMAGE : capture d'écran d'un fichier Excel de métré généré par Claude, avec 4 onglets structurés]
 
 ---
 
@@ -44,7 +43,10 @@ Arf. Et ce n'est pas tout.
 **Étape 4 — Il intègre les quantités de matériaux.**
 Peinture, carrelage, placo. Par pièce. Avec les bonnes unités. Pas une estimation vague — une quantification réelle basée sur les surfaces calculées.
 
-[IMAGE : onglet "quantités de matériaux" du fichier Excel, avec colonnes par pièce et type de matériau]
+<figure>
+  <a href="/images/blog/metre-chantier-ia-btp-excel-claude/quantites-materiaux.webp" target="_blank" rel="noopener"><img src="/images/blog/metre-chantier-ia-btp-excel-claude/quantites-materiaux.webp" alt="Illustration : tableau « Quantités de matériaux » (Pièce, Matériau, Unité)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Par pièce, avec les bonnes unités. Illustration.</figcaption>
+</figure>
 
 **Étape 5 — Il crée un plan de financement pour les banques.**
 On lui a demandé un 5e onglet. En quelques minutes : détail des coûts du chantier, tableau d'amortissement, ratios financiers, présentation bancaire. Avec des vraies formules derrière.
@@ -63,7 +65,10 @@ Permettez-moi de rire doucement. Parce que ça, c'est le genre de fonctionnalit�
 
 Sauf que moi, je dis jamais "paradigme". Donc je vais dire autrement : **les règles du jeu ont changé, et le BTP ne l'a pas encore réalisé collectivement.**
 
-[IMAGE : interface Claude dans le panneau latéral Excel, avec un chantier de rénovation ouvert]
+<figure>
+  <a href="/images/blog/metre-chantier-ia-btp-excel-claude/chantier-renovation-excel.webp" target="_blank" rel="noopener"><img src="/images/blog/metre-chantier-ia-btp-excel-claude/chantier-renovation-excel.webp" alt="Illustration : documents (Plan, Métrés, Matériaux, Budget) transformés en « Dossier chantier »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Pendant que vous comptez, d'autres envoient leur devis. Illustration.</figcaption>
+</figure>
 
 ---
 

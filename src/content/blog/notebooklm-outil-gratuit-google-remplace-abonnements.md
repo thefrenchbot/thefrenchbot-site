@@ -4,6 +4,7 @@ description: "NotebookLM de Google est gratuit et remplace plusieurs outils IA p
 pubDate: 2026-06-05
 author: "Julian Luneau"
 tags: ["NotebookLM", "Google", "IA", "Productivité", "Outils gratuits"]
+image: "/images/blog/notebooklm-outil-gratuit-google-remplace-abonnements/notebooklm-remplace-consultants.jpg"
 ---
 
 Vous payez un outil IA depuis 6 mois. Vous utilisez 20% de ses fonctionnalités. Et pendant ce temps, Google propose gratuitement quelque chose qui pourrait remplacer trois de vos outils en un seul.
@@ -15,8 +16,6 @@ Voilà ce qu'on appelle un problème d'information, pas un problème de budget.
 Parlons de **NotebookLM**. Pas pour vous vendre du rêve — pour vous dire exactement ce que ça fait, comment je l'utilise, et pourquoi vous avez probablement tort de ne pas encore l'avoir ouvert.
 
 ---
-
-[IMAGE : Capture d'écran de l'interface NotebookLM avec plusieurs notebooks ouverts]
 
 ---
 
@@ -48,7 +47,10 @@ Vous avez une vidéo de 2 heures sur l'investissement immobilier et pas le temps
 
 ---
 
-[IMAGE : Interface de chat NotebookLM avec des échanges visibles sur un sujet de vente]
+<figure>
+  <a href="/images/blog/notebooklm-outil-gratuit-google-remplace-abonnements/chat-notebooklm-vente.webp" target="_blank" rel="noopener"><img src="/images/blog/notebooklm-outil-gratuit-google-remplace-abonnements/chat-notebooklm-vente.webp" alt="Illustration : conversation avec NotebookLM sur téléphone" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Une formation enfin utilisée. Et sans appuyer sur lecture. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -88,7 +90,10 @@ C'est ce que j'appelle une pipeline de contenu. Pas de la magie — de la métho
 
 ---
 
-[IMAGE : Schéma du pipeline vidéo → audio → transcript → article de blog / post LinkedIn]
+<figure>
+  <a href="/images/blog/notebooklm-outil-gratuit-google-remplace-abonnements/pipeline-contenu.webp" target="_blank" rel="noopener"><img src="/images/blog/notebooklm-outil-gratuit-google-remplace-abonnements/pipeline-contenu.webp" alt="Illustration : Une vidéo, plusieurs contenus : Vidéo → Audio → Transcript → Article → Post" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Pas de la magie. De la méthode. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -122,7 +127,10 @@ Mon take personnel : pour la majorité des usages professionnels courants — mo
 
 ---
 
-[IMAGE : Exemple de podcast audio généré par NotebookLM avec visualisation des deux locuteurs]
+<figure>
+  <a href="/images/blog/notebooklm-outil-gratuit-google-remplace-abonnements/podcast-notebooklm.webp" target="_blank" rel="noopener"><img src="/images/blog/notebooklm-outil-gratuit-google-remplace-abonnements/podcast-notebooklm.webp" alt="Illustration : dictée vocale transformée en texte : Podcast audio" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Votre dossier devient une émission. Illustration.</figcaption>
+</figure>
 
 ---
 

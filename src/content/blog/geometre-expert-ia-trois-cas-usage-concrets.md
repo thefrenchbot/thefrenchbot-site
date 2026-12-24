@@ -4,6 +4,7 @@ description: "Division de terrain, retour terrain, bornage contradictoire : troi
 pubDate: 2026-07-07
 author: "Julian Luneau"
 tags: ["Géomètre expert", "Claude", "Automatisation", "Cas d'usage", "IA"]
+image: "/images/blog/geometre-expert-ia-trois-cas-usage-concrets/geometre-trois-cas.jpg"
 ---
 
 4 minutes. C'est le temps qu'il a fallu à un cabinet d'experts-comptables pour classer plus de 1000 fichiers qui traînaient depuis des mois. Pas 4 heures. 4 minutes.
@@ -20,7 +21,10 @@ Claude, c'est autre chose. **C'est un outil orienté professionnel**, pensé pou
 
 Vous savez quoi ? Le contexte compte bien plus que le prompt. Je ne me suis jamais inventé géomètre expert. Ce que je fais, c'est accompagner des géomètres qui, eux, connaissent leur métier par cœur, et je transforme leur expérience terrain en processus qu'une IA peut exécuter. C'est cette collaboration-là qui produit des résultats, pas un prompt magique trouvé sur Internet.
 
-[IMAGE : capture d'écran d'une interface Claude avec un dossier professionnel ouvert]
+<figure>
+  <a href="/images/blog/geometre-expert-ia-trois-cas-usage-concrets/division-de-terrain.webp" target="_blank" rel="noopener"><img src="/images/blog/geometre-expert-ia-trois-cas-usage-concrets/division-de-terrain.webp" alt="Illustration : documents (Demande client, Plan cadastral, Adresse) transformés en « Demande cadrée »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Bien cadrer dès la première minute, c'est éviter le second déplacement. Illustration.</figcaption>
+</figure>
 
 ## Cas d'usage n°1 : la division de terrain, ou comment cadrer une demande client dès la première minute
 
@@ -49,7 +53,10 @@ On lui donne le rôle d'assistant technique du cabinet et la consigne suivante :
 
 **Aujourd'hui, vous avez un outil qui vous permet de travailler en direct avec vos fichiers.** Ça change tout pour un métier où la donnée de terrain est reine. On avait déjà vu ce type de gain avec un client dans la finance : plus de 350 dossiers à renommer, traités en quelques minutes au lieu d'y passer une journée entière. Même logique ici, appliquée à un compte-rendu de relevé.
 
-[IMAGE : schéma illustrant le flux notes de terrain → compte-rendu structuré]
+<figure>
+  <a href="/images/blog/geometre-expert-ia-trois-cas-usage-concrets/notes-vers-compte-rendu.webp" target="_blank" rel="noopener"><img src="/images/blog/geometre-expert-ia-trois-cas-usage-concrets/notes-vers-compte-rendu.webp" alt="Illustration : Du terrain au bureau : Notes vocales → Claude → Compte-rendu → Relecture" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Les notes sont prises une fois. Pas deux. Illustration.</figcaption>
+</figure>
 
 ## Cas d'usage n°3 : le bornage contradictoire, ou transformer une corvée administrative en processus reproductible
 

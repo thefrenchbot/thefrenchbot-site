@@ -4,6 +4,7 @@ description: "La commande /goal de Claude Code change la donne : l'IA travaille 
 pubDate: 2026-06-02
 author: "Julian Luneau"
 tags: ["Claude Code", "Agents IA", "Productivité", "Automatisation"]
+image: "/images/blog/fin-baby-sitting-ia-goal-claude-code/goal-claude-code.jpg"
 ---
 
 Vous avez déjà demandé à Claude de faire une liste de 50 contacts, et récupéré... 20 noms avec un grand sourire ?
@@ -17,8 +18,6 @@ C'est ce que j'appelle le **baby-sitting IA** : cette obligation permanente de s
 Jusqu'à ce que quelqu'un chez Anthropic décide que c'était assez.
 
 ---
-
-[IMAGE : capture d'écran de Claude Code avec la commande /goal visible, fond sombre terminal]
 
 ---
 
@@ -67,7 +66,10 @@ Autant ne pas la claquer en 40 minutes.
 
 ---
 
-[IMAGE : schéma illustrant l'architecture agent exécutant / agent évaluateur avec boucle d'itération]
+<figure>
+  <a href="/images/blog/fin-baby-sitting-ia-goal-claude-code/executant-evaluateur.webp" target="_blank" rel="noopener"><img src="/images/blog/fin-baby-sitting-ia-goal-claude-code/executant-evaluateur.webp" alt="Illustration : La boucle : Agent exécutant → Résultat → Agent évaluateur → Encore un tour → Terminé" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Sans limite d'itérations, c'est la roulette russe avec vos crédits. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -111,7 +113,10 @@ Et ça, contrairement à Sonnet ou Opus, ça ne s'achète pas au crédit.
 
 ---
 
-[IMAGE : capture du dossier téléchargements avec les fichiers .md générés, style finder macOS]
+<figure>
+  <a href="/images/blog/fin-baby-sitting-ia-goal-claude-code/fichiers-generes.webp" target="_blank" rel="noopener"><img src="/images/blog/fin-baby-sitting-ia-goal-claude-code/fichiers-generes.webp" alt="Illustration : liste « Téléchargements » : prospects.md, scoring.md, synthese.md" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Je répondais à mes clients. Les fiches se faisaient toutes seules. Illustration.</figcaption>
+</figure>
 
 ---
 

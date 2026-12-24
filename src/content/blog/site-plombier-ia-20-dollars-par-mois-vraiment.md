@@ -4,6 +4,7 @@ description: "Un site de plombier créé avec Claude en 10 minutes, c'est possib
 pubDate: 2026-11-25
 author: "Julian Luneau"
 tags: ["Claude Code", "Site internet", "Artisan", "BTP", "Création web"]
+image: "/images/blog/site-plombier-ia-20-dollars-par-mois-vraiment/creation-site-web-ia.jpg"
 ---
 
 2 000, 3 000 euros, parfois beaucoup plus. C'est ce que peut vous coûter un site réalisé par un développeur.
@@ -16,7 +17,10 @@ Attendez. Une première version n'est pas un site en ligne, conforme et trouvé 
 
 Un site, pour un artisan, c'est une assurance contre le creux d'activité. Le bouche-à-oreille, c'est formidable. Jusqu'au jour où le téléphone se tait.
 
-[IMAGE : capture de la première version du site BTP plomberie chauffagiste]
+<figure>
+  <a href="/images/blog/site-plombier-ia-20-dollars-par-mois-vraiment/maquette-site-plombier.webp" target="_blank" rel="noopener"><img src="/images/blog/site-plombier-ia-20-dollars-par-mois-vraiment/maquette-site-plombier.webp" alt="Maquette de site de plombier en cours de construction" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La maquette du site de plombier en train de se construire. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ## La méthode : du dossier vide au premier design
 
@@ -52,7 +56,10 @@ Ensuite, laissez-le travailler. Pendant la démo, je répondais à mes mails.
 
 Notre première version n'avait ni nom commercial, ni téléphone, ni ville, ni photos de chantiers. Normal : je ne les avais pas fournis. Demandez les corrections, ajoutez vos vraies photos, puis testez chaque page et chaque bouton sur votre téléphone.
 
-[IMAGE : le prompt de création et le fichier CLAUDE.md dans Claude Code]
+<figure>
+  <a href="/images/blog/site-plombier-ia-20-dollars-par-mois-vraiment/completer-le-site.webp" target="_blank" rel="noopener"><img src="/images/blog/site-plombier-ia-20-dollars-par-mois-vraiment/completer-le-site.webp" alt="Illustration : liste « Ce que l&#x27;IA ne peut pas deviner » : Nom commercial, Téléphone, Ville, Photos de chantiers" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le trou n'est pas dans l'outil. Il est dans le brief. Illustration.</figcaption>
+</figure>
 
 ## 20 dollars, vraiment ? Les frais et les pièges
 
@@ -89,7 +96,10 @@ Surtout, occupez-vous de votre fiche d'établissement Google. Pour le classement
 
 Mon take : le site et la fiche Google forment un duo. L'un sans l'autre, vous vous privez d'une partie du travail.
 
-[IMAGE : exemple de fiche d'établissement complète pour un artisan, avec des données fictives signalées comme telles]
+<figure>
+  <a href="/images/blog/site-plombier-ia-20-dollars-par-mois-vraiment/fiche-etablissement.webp" target="_blank" rel="noopener"><img src="/images/blog/site-plombier-ia-20-dollars-par-mois-vraiment/fiche-etablissement.webp" alt="Illustration : liste « Fiche d&#x27;établissement » : Nom, adresse, téléphone, Horaires, Photos de chantiers, Avis clients" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le site et la fiche Google forment un duo. Exemple fictif.</figcaption>
+</figure>
 
 ## Apprendre à pêcher, puis aller plus loin
 

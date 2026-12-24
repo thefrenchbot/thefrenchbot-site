@@ -4,6 +4,7 @@ description: "Un notaire perd en moyenne 12h/semaine en administratif pur. Fiche
 pubDate: 2026-08-22
 author: "Julian Luneau"
 tags: ["Notaires", "IA", "Productivité"]
+image: "/images/blog/notaires-12-heures-perdues-administratif-ia/notaires-12-heures.jpg"
 ---
 
 12 heures. Par semaine. C'est le temps qu'un notaire perd en moyenne sur de l'administratif pur — fiches de renseignement à ressaisir, comptes-rendus à rédiger, dossiers à checker pièce par pièce. Zéro valeur ajoutée juridique là-dedans.
@@ -23,6 +24,11 @@ Le discours dominant dit : "Il faut embaucher plus de collaborateurs." Faites le
 ## Trois cas d'usage concrets, testés sur le terrain
 
 Pas de théorie ici. Voici ce qui fonctionne déjà, aujourd'hui, dans des études notariales.
+
+<figure>
+  <a href="/images/blog/notaires-12-heures-perdues-administratif-ia/taches-notaire.webp" target="_blank" rel="noopener"><img src="/images/blog/notaires-12-heures-perdues-administratif-ia/taches-notaire.webp" alt="Illustration : liste « Par où commencer » : Fiche client, Compte-rendu, Contrôle des pièces, Validation" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le brouillon n'est jamais la version finale. Illustration.</figcaption>
+</figure>
 
 ### 1. La fiche de renseignement automatisée
 

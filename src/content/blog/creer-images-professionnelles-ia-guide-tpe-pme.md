@@ -4,6 +4,7 @@ description: "ChatGPT, Higgsfield, Claude Designs : découvrez quel outil IA cho
 pubDate: 2025-07-20
 author: "Julian Luneau"
 tags: ["IA", "Design", "TPE/PME", "ChatGPT", "Claude"]
+image: "/images/blog/creer-images-professionnelles-ia-guide-tpe-pme/images-pro-trois-outils.jpg"
 ---
 
 **Zéro compétence en design. Zéro budget graphiste. Et pourtant, des visuels qui claquent.**
@@ -57,6 +58,11 @@ Et ça ne s'arrête pas aux plaquettes. J'ai également créé des prototypes de
 Faites le calcul. Voici comment je répartis les choses :
 
 **ChatGPT** → Vous avez besoin d'une image, vite, seule, percutante. Post LinkedIn, visuel réseaux sociaux, illustration pour un article. C'est votre générateur d'images principal.
+
+<figure>
+  <a href="/images/blog/creer-images-professionnelles-ia-guide-tpe-pme/quel-outil-image.webp" target="_blank" rel="noopener"><img src="/images/blog/creer-images-professionnelles-ia-guide-tpe-pme/quel-outil-image.webp" alt="Illustration : liste « Quel outil, quel usage » : Une image vite faite, Un visuel sans quitter Claude, Un livrable structuré" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Trois outils, trois besoins. Pas un gagnant. Illustration.</figcaption>
+</figure>
 
 **Higgsfield via Claude** → Vous bossez déjà dans Claude et vous voulez générer un visuel sans changer d'outil. Pratique, mais payant en crédits. Pour un usage ponctuel.
 

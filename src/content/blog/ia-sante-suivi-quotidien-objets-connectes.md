@@ -4,6 +4,7 @@ description: "Montre, bague, bracelet, assistant IA : ce qui marche vraiment pou
 pubDate: 2026-11-22
 author: "Julian Luneau"
 tags: ["IA", "Santé", "Objets connectés", "Claude", "Productivité"]
+image: "/images/blog/ia-sante-suivi-quotidien-objets-connectes/ameliorer-sa-sante-ia.jpg"
 ---
 
 Un Américain de plus de 50 ans avec le cœur d'un jeune de 25 ans. Voilà l'histoire qu'on nous vend.
@@ -29,6 +30,11 @@ C'est un arbitrage bénéfice-risque. Rien d'autre. Je le pose pareil quand un d
 Trois familles. Mon avis tranché : **la montre ou la bague, pas le bracelet.**
 
 **Le bracelet Whoop.** Il suit le sommeil, la récupération, le stress, et vous dit "tu n'es pas assez reposé, lève le pied". Ça marche très bien, d'ailleurs. Regardez les influenceurs : ils en portent tous un. Mais il fonctionne par abonnement, autour de 199 € par an. Les abonnements, j'en peux plus. Vraiment.
+
+<figure>
+  <a href="/images/blog/ia-sante-suivi-quotidien-objets-connectes/abonnements-whoop.webp" target="_blank" rel="noopener"><img src="/images/blog/ia-sante-suivi-quotidien-objets-connectes/abonnements-whoop.webp" alt="Les abonnements Whoop à 199, 219 et 329 euros" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Les formules Whoop affichées au moment du tournage : 199, 219 ou 329 €. Extrait de ma vidéo.</figcaption>
+</figure>
 
 **La bague Oura.** Activité, cœur, sommeil, repos, stress, oxygène. C'est performant, et discret au doigt. Comptez environ 329 € à l'achat. Attention, point à vérifier avant de dégainer la carte : le modèle économique d'Oura inclut lui aussi une formule d'abonnement pour accéder à l'ensemble des données. Lisez les conditions du moment, pas mon souvenir.
 

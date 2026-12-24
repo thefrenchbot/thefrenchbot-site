@@ -4,6 +4,7 @@ description: "Claude connecté à Légifrance pour auditer un dossier Prud'homme
 pubDate: 2026-08-07
 author: "Julian Luneau"
 tags: ["Avocats", "Légifrance", "Claude", "Cas d'usage", "Droit du travail"]
+image: "/images/blog/claude-legifrance-audit-jurisprudence-avocat/audit-prudhommes.jpg"
 ---
 
 Un avocat en droit du travail passe en moyenne des heures à éplucher les conclusions adverses. À vérifier chaque texte cité, chaque décision invoquée, chaque affirmation qui sonne juste mais qui ne l'est peut-être pas. Et non, ce travail-là, personne ne l'aime.
@@ -20,7 +21,10 @@ Sur le papier, ça a l'air solide côté employeur. **Dans les faits, ça tient 
 
 C'est littéralement ce que Claude nous a répondu après avoir lu les huit pièces. Pas une opinion en l'air — une lecture pièce par pièce, sourcée à chaque ligne.
 
-[IMAGE : capture des huit pièces du dossier listées dans Claude]
+<figure>
+  <a href="/images/blog/claude-legifrance-audit-jurisprudence-avocat/huit-pieces.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-legifrance-audit-jurisprudence-avocat/huit-pieces.webp" alt="Illustration : 8 pièces lues une par une, chaque ligne sourcée" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Pas une opinion en l'air. Une lecture pièce par pièce. Illustration.</figcaption>
+</figure>
 
 ## Étape 1 : la chronologie, sans invention, sans raccourci
 
@@ -44,7 +48,10 @@ Si l'employeur avait pu démontrer une volonté délibérée de ne pas travaille
 
 C'est exactement le genre de distinction qu'un avocat identifie en quelques minutes de lecture attentive. Sauf que là, c'est fait en amont, structuré, sourcé, prêt à être challengé.
 
-[IMAGE : schéma faute disciplinaire vs insuffisance professionnelle]
+<figure>
+  <a href="/images/blog/claude-legifrance-audit-jurisprudence-avocat/faute-ou-insuffisance.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-legifrance-audit-jurisprudence-avocat/faute-ou-insuffisance.webp" alt="Illustration : comparaison entre « Insuffisance professionnelle » (Ne sait pas faire, Sans intention) et « Faute disciplinaire » (Ne veut pas faire, Volontaire, Sanction possible)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Toute l'affaire tient dans cette distinction. Illustration.</figcaption>
+</figure>
 
 ## Étape 3 : Légifrance entre en jeu
 

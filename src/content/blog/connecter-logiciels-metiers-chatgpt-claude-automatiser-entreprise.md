@@ -4,6 +4,7 @@ description: "Connecteurs IA, MCP, automatisation : découvrez comment relier Gm
 pubDate: 2026-10-26
 author: "Julian Luneau"
 tags: ["Automatisation", "Connecteurs IA", "MCP", "ChatGPT", "Claude"]
+image: "/images/blog/connecter-logiciels-metiers-chatgpt-claude-automatiser-entreprise/liste-connecteurs-claude.jpg"
 ---
 
 **Et si votre intelligence artificielle pouvait consulter vos emails, préparer vos rendez-vous, créer vos devis et mettre à jour votre CRM sans que vous ayez à jongler entre dix logiciels ?**
@@ -147,6 +148,11 @@ Il reste indispensable de contrôler les montants, les coordonnées et les docum
 ## 4. Autre exemple : automatiser les relances de factures impayées
 
 Prenons maintenant le cas d'une entreprise qui utilise Pennylane pour sa facturation.
+
+<figure>
+  <a href="/images/blog/connecter-logiciels-metiers-chatgpt-claude-automatiser-entreprise/relance-factures.webp" target="_blank" rel="noopener"><img src="/images/blog/connecter-logiciels-metiers-chatgpt-claude-automatiser-entreprise/relance-factures.webp" alt="Illustration : La relance d&#x27;impayés : Banque → Facture en retard → Claude → Mail à valider" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un seul processus pour commencer. Celui-ci paie tout de suite. Illustration.</figcaption>
+</figure>
 
 Chaque mois, le dirigeant doit vérifier les règlements, identifier les retards de paiement et contacter les clients concernés.
 

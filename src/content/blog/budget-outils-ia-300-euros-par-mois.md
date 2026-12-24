@@ -4,6 +4,7 @@ description: "Je dévoile mes vrais chiffres d'abonnements IA — ChatGPT, Claud
 pubDate: 2026-09-13
 author: "Julian Luneau"
 tags: ["Outils IA", "Budget", "TPE-PME"]
+image: "/images/blog/budget-outils-ia-300-euros-par-mois/budget-outils-ia.jpg"
 ---
 
 300 €. Minimum. Rien qu'en abonnements fixes, sans compter les crédits que je recharge à la volée sur ChatGPT ou Claude.
@@ -20,7 +21,10 @@ Pourquoi je reste sur l'abonnement standard au lieu de passer sur une offre plus
 
 Petite nuance entre les deux, au passage : pour un usage comparable, ChatGPT me demande moins d'argent en crédits que Claude sur les mêmes types de requêtes. C'est un fait, pas une préférence de marque.
 
-[IMAGE : capture d'écran d'un tableau de bord d'abonnements type Qonto, floutée]
+<figure>
+  <a href="/images/blog/budget-outils-ia-300-euros-par-mois/abonnements-dashboard.webp" target="_blank" rel="noopener"><img src="/images/blog/budget-outils-ia-300-euros-par-mois/abonnements-dashboard.webp" alt="Illustration : tableau de bord « Abonnements » : Outils IA, Bureautique, Hébergement" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>L'IA branchée sur la banque. Les abonnements oubliés n'ont plus où se cacher. Illustration.</figcaption>
+</figure>
 
 ## L'astuce qui m'a fait économiser 200 € par mois
 
@@ -68,7 +72,10 @@ Je vous donne la liste complète. Pas de langue de bois sur les prix.
 - Hostinger : 20 €/mois pour l'hébergement du site
 - Google One : 2 €/mois pour le stockage
 
-[IMAGE : tableau récapitulatif des outils avec pastilles gratuit/payant]
+<figure>
+  <a href="/images/blog/budget-outils-ia-300-euros-par-mois/tableau-abonnements.webp" target="_blank" rel="noopener"><img src="/images/blog/budget-outils-ia-300-euros-par-mois/tableau-abonnements.webp" alt="Illustration : tableau « Quelques lignes du budget » (Outil, Prix, Usage)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Les petites lignes comptent aussi. Illustration.</figcaption>
+</figure>
 
 ## Ce qu'il faut en retenir si vous démarrez
 

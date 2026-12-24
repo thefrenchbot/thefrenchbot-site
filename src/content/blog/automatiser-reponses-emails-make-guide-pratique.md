@@ -4,6 +4,7 @@ description: "Comment créer un scénario Make qui rédige vos réponses emails 
 pubDate: 2026-06-20
 author: "Julian Luneau"
 tags: ["Automatisation", "Make", "Email", "IA", "Productivité"]
+image: "/images/blog/automatiser-reponses-emails-make-guide-pratique/make-reponses-emails.jpg"
 ---
 
 **50 mails non lus. Zéro réponse envoyée. Et une boîte de réception qui ressemble à un cimetière de bonnes intentions.**
@@ -17,8 +18,6 @@ Les mails.
 Pas la prospection. Pas les factures. Les mails de réponse basiques qui traînent en bas de la pile.
 
 Alors j'ai décidé de vous montrer comment automatiser ça. Concrètement. Et comme je suis honnête avec vous, vous allez aussi voir mes plantages en direct. Parce que oui, même quand on fait ça tous les jours, ça ne marche pas du premier coup.
-
-[IMAGE : Infographie Make vs n8n — deux logos côte à côte avec flèche vers Gmail/Outlook]
 
 ---
 
@@ -50,7 +49,10 @@ Attendez. Relisez ce troisième point.
 
 On automatise tout en gardant l'humain dans la boucle. Faut arrêter avec les fantasmes de robots qui envoient des mails en fermant les yeux. On crée un brouillon, on vérifie que la réponse est correcte, et ensuite on envoie. Si 50 % du boulot est déjà fait, c'est énorme. Vous passez de « rédiger une réponse à partir de rien » à « valider un texte déjà écrit ». La différence en temps ? Colossale.
 
-[IMAGE : Capture d'écran du scénario Make avec les 3 modules connectés : Gmail Watch → OpenAI → Gmail Create Draft]
+<figure>
+  <a href="/images/blog/automatiser-reponses-emails-make-guide-pratique/scenario-make.webp" target="_blank" rel="noopener"><img src="/images/blog/automatiser-reponses-emails-make-guide-pratique/scenario-make.webp" alt="Illustration : Le scénario Make : Gmail Watch → OpenAI → Create a Draft" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Trois modules. Pas un de plus. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -92,7 +94,10 @@ Dans les variables du prompt, on injecte :
 
 L'IA voit tout le contexte et rédige en conséquence.
 
-[IMAGE : Capture du prompt dans le module OpenAI sur Make]
+<figure>
+  <a href="/images/blog/automatiser-reponses-emails-make-guide-pratique/prompt-module-ia.webp" target="_blank" rel="noopener"><img src="/images/blog/automatiser-reponses-emails-make-guide-pratique/prompt-module-ia.webp" alt="Illustration : demande « Rédige une réponse courte et polie à ce mail. » et résultat : From  :  l&#x27;expéditeur, Subject  :  l&#x27;objet, Body  :  le message" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>L'IA voit tout le contexte. C'est vous qui le lui donnez. Illustration.</figcaption>
+</figure>
 
 ### Module 3 : Créer le brouillon
 
@@ -159,7 +164,10 @@ Trois choses à garder en tête :
 
 Aujourd'hui, si vous ne travaillez pas avec l'intelligence artificielle, c'est comme si vous entriez dans une entreprise en disant « moi, j'utilise pas l'ordinateur ». Vous voyez le problème.
 
-[IMAGE : Capture des brouillons générés dans Gmail avec les réponses IA]
+<figure>
+  <a href="/images/blog/automatiser-reponses-emails-make-guide-pratique/brouillons-a-valider.webp" target="_blank" rel="noopener"><img src="/images/blog/automatiser-reponses-emails-make-guide-pratique/brouillons-a-valider.webp" alt="Illustration : liste « Brouillons Gmail » : Demande de devis, Question client, Demande d&#x27;infos" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La moitié du boulot est faite. Il reste à valider. Illustration.</figcaption>
+</figure>
 
 ---
 

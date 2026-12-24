@@ -4,6 +4,7 @@ description: "Carte interactive, cadastre, PLU, repérage foncier : comment Clau
 pubDate: 2026-12-17
 author: "Julian Luneau"
 tags: ["IA", "IGN", "Immobilier", "Géomètres", "Promoteurs"]
+image: "/images/blog/geometres-promoteurs-concurrent-ia-donnees-ign/claude-ign-geocontext-carto.jpg"
 ---
 
 Un point sur une carte. Quelques secondes plus tard : vue aérienne, parcelles cadastrales, emprises des bâtiments en couleur, zonage du PLU, rayon de 500 mètres autour du terrain.
@@ -30,6 +31,11 @@ Résultat, en quelques minutes de travail :
 - un rayon de 500 mètres autour du point étudié.
 
 Pour un promoteur qui cherche du foncier ou pour un géomètre-expert, c'est du concret. Pas une démo pour faire joli.
+
+<figure>
+  <a href="/images/blog/geometres-promoteurs-concurrent-ia-donnees-ign/carte-parcelles-ign.webp" target="_blank" rel="noopener"><img src="/images/blog/geometres-promoteurs-concurrent-ia-donnees-ign/carte-parcelles-ign.webp" alt="Carte IGN avec parcelles cadastrales, bâti et zonage" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Parcelles, bâti, zonage : tout sur la même carte. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Et la suite a déjà eu lieu. Nous avons accompagné un promoteur immobilier qui a trouvé des terrains grâce à Claude et au connecteur IGN. Pas en théorie. Sur des dossiers réels.
 

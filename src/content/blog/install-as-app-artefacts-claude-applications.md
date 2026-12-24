@@ -4,6 +4,7 @@ description: "Anthropic lance Install as App en bêta. Vos artefacts Claude s'in
 pubDate: 2026-11-27
 author: "Julian Luneau"
 tags: ["Claude", "Anthropic", "Productivité", "IA"]
+image: "/images/blog/install-as-app-artefacts-claude-applications/galerie-applications-claude.jpg"
 ---
 
 **Un outil fabriqué avec Claude peut désormais avoir sa propre icône sur votre ordinateur. Sa propre fenêtre. Comme un vrai logiciel.**
@@ -19,6 +20,11 @@ Attendez, avant de vous emballer. Il y a des limites, et certaines comptent beau
 ## Comment installer votre artefact en application
 
 Oubliez Claude ouvert dans Google Chrome. Il vous faut l'application Claude installée sur votre ordinateur.
+
+<figure>
+  <a href="/images/blog/install-as-app-artefacts-claude-applications/etapes-install-as-app.webp" target="_blank" rel="noopener"><img src="/images/blog/install-as-app-artefacts-claude-applications/etapes-install-as-app.webp" alt="Étapes d&#x27;installation d&#x27;un artefact en application" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Les étapes d'installation. Source : BDM (Blog du Modérateur). Extrait de ma vidéo.</figcaption>
+</figure>
 
 1. **Mettez à jour Claude pour Mac ou Windows.** Il faut la version 6.28899.0 ou une plus récente.
 2. **Décrivez à Claude l'outil dont vous avez besoin**, puis testez l'artefact.

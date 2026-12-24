@@ -4,6 +4,7 @@ description: "Anthropic propose une académie gratuite sur Claude. Je vis de la 
 pubDate: 2026-11-07
 author: "Julian Luneau"
 tags: ["Formation IA", "Claude", "Anthropic", "TPE PME"]
+image: "/images/blog/consultant-ia-formation-gratuite-anthropic-academy/claude-application-mobile.jpg"
 ---
 
 Anthropic, l'éditeur de Claude, propose une académie en ligne gratuite. Des cas d'usage prêts à l'emploi, des prompts à tester, et une douzaine de leçons sur Claude Code.
@@ -23,6 +24,11 @@ Du concret. Rien d'autre.
 ## L'académie d'Anthropic : la source, pas un intermédiaire
 
 Qui connaît mieux Claude que la société qui l'a créé ? Personne. Et c'est précisément pour ça que je m'inspire de ses cas d'usage dans mes propres vidéos : ces prompts, c'est Anthropic qui les donne.
+
+<figure>
+  <a href="/images/blog/consultant-ia-formation-gratuite-anthropic-academy/claude-academy-cas-usage.webp" target="_blank" rel="noopener"><img src="/images/blog/consultant-ia-formation-gratuite-anthropic-academy/claude-academy-cas-usage.webp" alt="Page des cas d&#x27;usage de Claude Academy" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Les cas d'usage de Claude Academy, classés par métier. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Voici comment ça marche. Vous choisissez un cas d'usage, par exemple créer une page web personnalisée. Vous cliquez, et le prompt s'ouvre **directement dans votre Claude**. Pas de copier-coller, pas de bricolage. Il est déjà là.
 

@@ -4,6 +4,7 @@ description: "Voici comment des artisans, consultants et prestataires de service
 pubDate: 2026-04-16
 author: "Julian Luneau"
 tags: ["Automatisation", "TPE", "Claude", "Devis", "IA"]
+image: "/images/blog/automatiser-ses-devis-avec-claude/devis-3-minutes.jpg"
 ---
 
 Un devis. 45 minutes. Multiplié par 6 par semaine. Faites le calcul.
@@ -13,8 +14,6 @@ C'est 4h30 par semaine passées à mettre en forme des informations que vous ave
 L'automatisation IA a résolu ce problème pour des dizaines de professionnels que je forme chaque mois. Artisans, consultants, agents immobiliers, courtiers en crédit. Le devis, c'est systématiquement l'une des premières choses qu'on automatise. Et c'est souvent là que les gens réalisent, pour la première fois, ce que l'IA peut vraiment faire pour eux.
 
 Pas de la théorie. Du concret. Voilà comment ça marche.
-
-[IMAGE : artisan ou consultant à son bureau, tablette ou ordinateur ouvert]
 
 ## Pourquoi le devis est la cible idéale pour l'automatisation IA
 
@@ -40,7 +39,10 @@ Claude est aussi précis que l'information que vous lui donnez. Si vous lui donn
 
 La différence entre un devis générique et un devis professionnel prêt à envoyer, c'est la qualité du prompt. C'est tout.
 
-[IMAGE : exemple de devis générique vs devis personnalisé côte à côte]
+<figure>
+  <a href="/images/blog/automatiser-ses-devis-avec-claude/devis-generique-vs-personnalise.webp" target="_blank" rel="noopener"><img src="/images/blog/automatiser-ses-devis-avec-claude/devis-generique-vs-personnalise.webp" alt="Illustration : comparaison entre « Devis générique » (Aucun contexte, Prix inventés, Texte creux) et « Devis personnalisé » (Vos tarifs, Votre client, Prêt à envoyer)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La différence ne vient pas de l'outil. Elle vient du prompt. Illustration.</figcaption>
+</figure>
 
 ## Le prompt qui change tout
 
@@ -94,7 +96,10 @@ La consigne d'ouverture : *"Voici mes informations métier. Mémorise-les pour t
 
 Résultat : Claude vous connaît. Il ne produit plus du générique — il produit du vous.
 
-[IMAGE : capture d'écran d'une "bible métier" dans un éditeur de texte]
+<figure>
+  <a href="/images/blog/automatiser-ses-devis-avec-claude/bible-metier.webp" target="_blank" rel="noopener"><img src="/images/blog/automatiser-ses-devis-avec-claude/bible-metier.webp" alt="Illustration : documents (Tarifs, Services, Conditions, Ton) transformés en « Bible métier »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Vos informations métier, données une fois pour toutes. Illustration.</figcaption>
+</figure>
 
 ## Ce que ça change vraiment sur le terrain
 
@@ -118,7 +123,10 @@ Je vais être cash, parce que je les vois trop souvent.
 
 **Erreur n°3 : attendre le prompt parfait pour commencer.** Il n'existe pas. Commencez avec le template ci-dessus, ajustez à chaque utilisation. En deux semaines, vous avez un prompt sur-mesure pour votre métier. La perfection est l'ennemie du concret — et dans l'automatisation IA, le concret, c'est ce qui paye.
 
-[IMAGE : checklist ou schéma des 3 erreurs]
+<figure>
+  <a href="/images/blog/automatiser-ses-devis-avec-claude/trois-erreurs-devis.webp" target="_blank" rel="noopener"><img src="/images/blog/automatiser-ses-devis-avec-claude/trois-erreurs-devis.webp" alt="Illustration : liste « Les 3 erreurs » : Laisser Claude décider des prix, Envoyer sans relire, Attendre le prompt parfait" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Collez ça à côté de l'écran. Illustration.</figcaption>
+</figure>
 
 ## Ce que ça révèle sur votre rapport au temps
 

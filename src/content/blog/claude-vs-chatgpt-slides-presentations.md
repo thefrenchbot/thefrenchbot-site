@@ -4,6 +4,7 @@ description: "5 à 10 minutes pour créer des slides animées aux couleurs de vo
 pubDate: 2026-11-29
 author: "Julian Luneau"
 tags: ["Claude", "ChatGPT", "Présentations", "Productivité", "Comparatif"]
+image: "/images/blog/claude-vs-chatgpt-slides-presentations/chatgpt-contre-claude.jpg"
 ---
 
 5 à 10 minutes. C'est le temps qu'il me faut pour créer des slides animées, aux couleurs de ma société.
@@ -25,6 +26,11 @@ Le statique devient vivant.
 ## Claude contre ChatGPT : même prompt, pas même rendu
 
 J'ai donné le même prompt aux deux.
+
+<figure>
+  <a href="/images/blog/claude-vs-chatgpt-slides-presentations/slide-divise-par-286.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-vs-chatgpt-slides-presentations/slide-divise-par-286.webp" alt="Slide comparant les deux outils avec un écart divisé par 286" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Une slide sortie du test. Un chiffre, une idée. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Soyons honnêtes : ChatGPT s'en sort bien. Ses slides sont propres, et même belles. Il y a peu de temps, des slides pareilles m'auraient demandé des jours de travail.
 

@@ -4,6 +4,7 @@ description: "Démonstration chrono en main : comment Claude analyse un dossier 
 pubDate: 2026-06-12
 author: "Julian Luneau"
 tags: ["Claude", "Crédit immobilier", "Courtier", "Automatisation", "Formation"]
+image: "/images/blog/courtier-credit-immobilier-ia-gain-temps/credit-3-minutes.jpg"
 ---
 
 Pas d'hypothèse. Pas de projection. C'est ce que j'ai chronométré, en live, lors d'une démonstration avec un professionnel du crédit à Dijon.
@@ -41,6 +42,11 @@ Multipliez par 5 à 10 dossiers entrants par semaine. Faites le calcul.
 ## Ce que Claude fait à la place — en 3 minutes chrono
 
 On va être très concrets. Voici le workflow exact.
+
+<figure>
+  <a href="/images/blog/courtier-credit-immobilier-ia-gain-temps/dossier-analyse.webp" target="_blank" rel="noopener"><img src="/images/blog/courtier-credit-immobilier-ia-gain-temps/dossier-analyse.webp" alt="Illustration : tableau « Lecture du dossier » (Élément, Constat, Niveau)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Revenus, taux, alertes : tout sort du mail du client. Illustration.</figcaption>
+</figure>
 
 **Étape 1 : l'email entre dans Claude**
 

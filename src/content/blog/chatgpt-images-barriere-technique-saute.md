@@ -4,6 +4,7 @@ description: "Plan en 3D, photo de plombier sublimée, infographie produit. J'ai
 pubDate: 2026-11-06
 author: "Julian Luneau"
 tags: ["ChatGPT", "Images IA", "TPE", "Productivité", "Communication visuelle"]
+image: "/images/blog/chatgpt-images-barriere-technique-saute/chatgpt-images.jpg"
 ---
 
 **Un plombier. Une photo prise à la va-vite, floue, mal cadrée. Quelques secondes plus tard : un visuel net, travaillé, qu'on croirait sorti d'un studio.**
@@ -27,6 +28,11 @@ Je n'ai pas cherché le "wow". J'ai pris des situations de vrais métiers.
 Je partage un plan de maison. Je demande un rendu 3D. Résultat : la maison, la piscine, le jardin en demi-cercle derrière. Tout y est.
 
 Pour un architecte, un promoteur ou un constructeur, l'intérêt est immédiat : montrer au client le résultat final avant de poser la première pierre. Plus besoin d'attendre une maquette.
+
+<figure>
+  <a href="/images/blog/chatgpt-images-barriere-technique-saute/plan-maison-rendu-3d.webp" target="_blank" rel="noopener"><img src="/images/blog/chatgpt-images-barriere-technique-saute/plan-maison-rendu-3d.webp" alt="Rendu 3D d&#x27;un plan de maison avec piscine généré par ChatGPT" width="1161" height="653" loading="lazy" decoding="async"></a>
+  <figcaption>Un plan transformé en rendu. De quoi vendre un projet avant le premier coup de pelle. Extrait de ma vidéo.</figcaption>
+</figure>
 
 **Petit conseil de praticien** : les mots comptent. Si vous demandez une "photo réaliste", vous obtenez une photo réaliste de la maison. Si vous demandez un rendu 3D, vous obtenez autre chose. Le vocabulaire pilote le résultat.
 

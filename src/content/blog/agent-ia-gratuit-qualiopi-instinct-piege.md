@@ -4,6 +4,7 @@ description: "Instinct, l'agent IA sur WhatsApp, m'a construit un dossier Qualio
 pubDate: 2026-10-21
 author: "Julian Luneau"
 tags: ["Agents IA", "Qualiopi", "Instinct", "Productivité", "Formation IA"]
+image: "/images/blog/agent-ia-gratuit-qualiopi-instinct-piege/il-ne-repond-pas-il-agit.jpg"
 ---
 
 Des milliers de personnes sur liste d'attente. Un outil sur invitation uniquement. Et zéro euro à payer.
@@ -28,6 +29,11 @@ Je vous donne du concret, pas des promesses.
 
 **Mon dossier Qualiopi.** Je forme à l'IA, et ce dossier est complexe, étoffé, chronophage. Je n'arrivais pas à y consacrer mon temps de cerveau. Il l'a construit de A à Z, en s'appuyant sur mes formations passées et sur des cas d'usage réels. Puis il a envoyé le mail avec le programme à mon certificateur.
 
+<figure>
+  <a href="/images/blog/agent-ia-gratuit-qualiopi-instinct-piege/cas-reel-qualiopi.webp" target="_blank" rel="noopener"><img src="/images/blog/agent-ia-gratuit-qualiopi-instinct-piege/cas-reel-qualiopi.webp" alt="Slide présentant le cas réel Qualiopi" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Premier cas réel : le dossier Qualiopi. Extrait de ma vidéo.</figcaption>
+</figure>
+
 J'ai tout vérifié, évidemment. C'était propre.
 
 **Un programme pour des géomètres experts.** Un organisme m'a envoyé son document à remplir. L'agent est allé le chercher dans ma boîte mail, l'a complété, y compris l'annexe 3 avec la matrice de tous les programmes. Le client m'a répondu que c'était génial.
@@ -43,6 +49,11 @@ Aïe. Ce n'est plus un gadget.
 ## Gratuit, vraiment ?
 
 Parlons vrai : non.
+
+<figure>
+  <a href="/images/blog/agent-ia-gratuit-qualiopi-instinct-piege/zero-euro-beta.webp" target="_blank" rel="noopener"><img src="/images/blog/agent-ia-gratuit-qualiopi-instinct-piege/zero-euro-beta.webp" alt="Slide « 0 € », gratuit pendant la bêta" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Zéro euro. Pendant la bêta. La nuance compte. Extrait de ma vidéo.</figcaption>
+</figure>
 
 L'éditeur paie des modèles, des crédits, des tokens. Personne ne finance ça par charité. Il capture le marché, puis il facturera. J'en suis certain.
 

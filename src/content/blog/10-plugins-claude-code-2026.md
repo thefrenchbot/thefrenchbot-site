@@ -4,6 +4,7 @@ description: "Claude Code sans plugins, c'est un couteau suisse dont il manque l
 pubDate: 2026-05-10
 author: "Julian Luneau"
 tags: ["Claude Code", "Plugins", "GitHub", "Outils IA", "Automatisation"]
+image: "/images/blog/10-plugins-claude-code-2026/plugins-claude-code.jpg"
 ---
 
 Un adolescent de 15 ans. Un après-midi. Et l'Agence nationale des titres sécurisés — la maison de vos passeports et cartes d'identité — cracquée comme une noix.
@@ -11,8 +12,6 @@ Un adolescent de 15 ans. Un après-midi. Et l'Agence nationale des titres sécur
 Vous développez des outils avec Claude Code. Vous pensez que c'est sécurisé parce que c'est Claude qui a écrit le code. Vous avez tort.
 
 C'est exactement le problème avec Claude Code "vanilla" : puissant, oui — mais borgne. Sans les bons plugins, vous construisez sur du sable. Voici les 10 dépôts GitHub qui changent tout. J'aurais aimé avoir cette liste quand j'ai commencé.
-
-[IMAGE : capture d'écran d'un terminal Claude Code avec plusieurs plugins actifs]
 
 ## Pourquoi Claude Code seul ne suffit pas
 
@@ -46,7 +45,10 @@ La logique est simple : ne mettez pas tous vos œufs dans le même panier. Et si
 
 Vous copiez les deux lignes d'installation dans votre terminal et Claude Code s'en occupe. Il lit les instructions et installe à votre place.
 
-[IMAGE : interface Obsidian avec un graphe de connexions entre différentes notes]
+<figure>
+  <a href="/images/blog/10-plugins-claude-code-2026/obsidian-notes-reliees.webp" target="_blank" rel="noopener"><img src="/images/blog/10-plugins-claude-code-2026/obsidian-notes-reliees.webp" alt="Illustration : Obsidian relié à Notes, Clients, Projets, Idées, Versions" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Vos notes se parlent. Claude lit l'ensemble, pas une page isolée. Illustration.</figcaption>
+</figure>
 
 ## 3. Auto Research — L'autocritique permanente
 
@@ -78,7 +80,10 @@ Exemple concret : aller scraper nike.com pour analyser leur structure de contenu
 
 Une ligne de commande à copier-coller. Puissant.
 
-[IMAGE : exemple de terminal Firecrawl en action avec des données scrappées]
+<figure>
+  <a href="/images/blog/10-plugins-claude-code-2026/firecrawl-terminal.webp" target="_blank" rel="noopener"><img src="/images/blog/10-plugins-claude-code-2026/firecrawl-terminal.webp" alt="Illustration : terminal Firecrawl en action" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Une ligne de commande. Le site du concurrent devient un tableau. Illustration.</figcaption>
+</figure>
 
 ## 6. Playwright — Le pilote automatique de votre navigateur
 
@@ -112,7 +117,10 @@ Le Skill Creator — intégré nativement dans Claude Code car développé par A
 
 Téléchargez les packs de 50 comme inspiration. Mais personnalisez. Toujours.
 
-[IMAGE : comparaison visuelle entre un skill générique et un skill personnalisé — résultats côte à côte]
+<figure>
+  <a href="/images/blog/10-plugins-claude-code-2026/skill-generique-vs-personnalisee.webp" target="_blank" rel="noopener"><img src="/images/blog/10-plugins-claude-code-2026/skill-generique-vs-personnalisee.webp" alt="Illustration : comparaison entre « Skill générique » (Ton passe-partout, Format standard, À reprendre) et « Skill personnalisée » (Votre ton, Votre format, Prête à livrer)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Téléchargez pour l'inspiration. Personnalisez pour le résultat. Illustration.</figcaption>
+</figure>
 
 ## 9. RAG Anything — La mémoire d'entreprise
 

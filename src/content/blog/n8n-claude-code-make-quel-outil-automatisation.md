@@ -4,6 +4,7 @@ description: "Claude Code, N8N, Make : trois outils, trois métiers. Découvrez 
 pubDate: 2026-08-14
 author: "Julian Luneau"
 tags: ["Automatisation", "N8N", "Claude Code", "Make", "Productivité"]
+image: "/images/blog/n8n-claude-code-make-quel-outil-automatisation/claude-claude-code-n8n.jpg"
 ---
 
 Une automatisation qui marche en démo, ça ne veut rien dire.
@@ -43,6 +44,11 @@ Vous savez quoi ? C'est exactement la différence entre du bricolage et une auto
 ## Claude ou Claude Code ou N8N : ce n'est pas une question de "meilleur outil"
 
 Voilà où beaucoup de dirigeants se trompent de question. Ils demandent "lequel est le meilleur ?".
+
+<figure>
+  <a href="/images/blog/n8n-claude-code-make-quel-outil-automatisation/parcours-reservation.webp" target="_blank" rel="noopener"><img src="/images/blog/n8n-claude-code-make-quel-outil-automatisation/parcours-reservation.webp" alt="Illustration : frise « Après une réservation » : Tout de suite, Dans la foulée, J-1 à 9 h" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Trois messages. Aucun écrit à la main. Illustration.</figcaption>
+</figure>
 
 Attendez. C'est comme demander si un tournevis est meilleur qu'une perceuse. Ça n'a aucun sens.
 

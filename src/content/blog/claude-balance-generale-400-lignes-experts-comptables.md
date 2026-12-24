@@ -4,6 +4,7 @@ description: "Balance générale, plaquette comptable, compte-rendu de réunion 
 pubDate: 2026-08-15
 author: "Julian Luneau"
 tags: ["Claude", "Experts-comptables", "Formation", "Automatisation", "Comptabilité"]
+image: "/images/blog/claude-balance-generale-400-lignes-experts-comptables/balance-400-lignes.jpg"
 ---
 
 400 lignes. Une balance générale brute, sans mise en forme, sortie telle quelle de mon logiciel compta. Je la colle dans Claude. Une demande simple : "Tu es directeur financier d'une PME française, dis-moi où je vais manquer de cash." Trois minutes plus tard, j'ai un prévisionnel à 12 mois avec trois scénarios. Et non, ce n'est pas de la magie. C'est du travail bien cadré.
@@ -18,7 +19,10 @@ Résultat : on produit des documents comptables corrects, conformes, propres. Ma
 
 C'est exactement l'écart que ces trois usages viennent combler.
 
-[IMAGE : capture d'écran de la balance générale Excel avant traitement]
+<figure>
+  <a href="/images/blog/claude-balance-generale-400-lignes-experts-comptables/radar-tresorerie.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-balance-generale-400-lignes-experts-comptables/radar-tresorerie.webp" alt="Illustration : tableau de bord « Radar de trésorerie » : Banque, Créances, Dettes" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Votre client ne veut pas un bilan. Il veut une réponse. Illustration.</figcaption>
+</figure>
 
 ## Démo 1 : la balance générale devient un radar de trésorerie
 
@@ -42,7 +46,10 @@ Résultat concret sur un exemple fictif que j'utilise en formation : une entrepr
 
 **Arf.** Vous imaginez la différence de perception pour votre client ? Entre un tableau Excel qu'il ne comprend pas et une présentation visuelle qui traduit ses chiffres en enjeux business, il y a un monde. Et ce monde, c'est celui où votre cabinet monte en gamme sur ses services sans augmenter ses honoraires du jour au lendemain.
 
-[IMAGE : exemple de plaquette comptable transformée en slide de présentation]
+<figure>
+  <a href="/images/blog/claude-balance-generale-400-lignes-experts-comptables/plaquette-en-slides.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-balance-generale-400-lignes-experts-comptables/plaquette-en-slides.webp" alt="Illustration : pile de diapositives « Vos chiffres, en clair »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Mêmes chiffres. Autre conversation. Illustration.</figcaption>
+</figure>
 
 ## Démo 3 : Granola, l'outil gratuit qui capture vos réunions
 

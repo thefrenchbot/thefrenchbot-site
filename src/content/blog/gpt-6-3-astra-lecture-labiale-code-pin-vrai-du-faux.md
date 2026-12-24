@@ -4,6 +4,7 @@ description: "Les vidéos virales sur GPT-6.3 Astra font peur. Julian Luneau a t
 pubDate: 2026-12-20
 author: "Julian Luneau"
 tags: ["GPT-6.3 Astra", "OpenAI", "Sécurité", "Vie privée", "IA"]
+image: "/images/blog/gpt-6-3-astra-lecture-labiale-code-pin-vrai-du-faux/code-pin-devine-video.jpg"
 ---
 
 Une IA qui devine le code de votre téléphone en regardant votre pouce. Qui lit sur les lèvres d'un couple au match de basket. Qui reconstitue un document passé à la déchiqueteuse.
@@ -12,7 +13,10 @@ Regardez ces vidéos, et vous avez envie de scotcher votre webcam et de ne plus 
 
 On se calme. Et on regarde ce qu'il y a derrière.
 
-[IMAGE : capture de plusieurs vidéos virales sur X avec un tampon « à vérifier »]
+<figure>
+  <a href="/images/blog/gpt-6-3-astra-lecture-labiale-code-pin-vrai-du-faux/4-sur-5-codes-devines.webp" target="_blank" rel="noopener"><img src="/images/blog/gpt-6-3-astra-lecture-labiale-code-pin-vrai-du-faux/4-sur-5-codes-devines.webp" alt="Publication de DesignArena : 4 mots de passe sur 5 devinés" width="568" height="735" loading="lazy" decoding="async"></a>
+  <figcaption>La publication d'origine : 4 codes sur 5 dans les dix premières tentatives. Source : Intelligence (DesignArena) sur X. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ## Ce qui s'est passé depuis le 11 décembre
 
@@ -50,7 +54,10 @@ Un youtubeur passe des documents à la déchiqueteuse, filme les confettis, et d
 
 Aïe. Parce qu'il a lui-même reconnu environ une heure et demie de préparation des fragments, pour une reconstitution partielle. Des bribes, pas des documents entiers. Et The Verge n'a pas réussi à reproduire l'expérience.
 
-[IMAGE : déchiqueteuse et petits morceaux de papier, vue de dessus]
+<figure>
+  <a href="/images/blog/gpt-6-3-astra-lecture-labiale-code-pin-vrai-du-faux/document-dechiquete.webp" target="_blank" rel="noopener"><img src="/images/blog/gpt-6-3-astra-lecture-labiale-code-pin-vrai-du-faux/document-dechiquete.webp" alt="Illustration : Des bribes, pas des documents. Une heure et demie de préparation. Résultat partiel." width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>51 millions de vues pour une reconstitution partielle.</figcaption>
+</figure>
 
 Soyons honnêtes : c'est exactement le même piège que celui des « agents IA qui font tourner votre business sans vous ». Certains y arrivent, probablement. À quel coût, en combien d'heures de préparation, avec quel taux d'échec ? On ne vous le dit jamais.
 
@@ -78,7 +85,10 @@ Personne ne sait combien d'essais ont échoué avant les réussites. Pas de repr
 
 Mais la méthode est plausible, et la recherche académique montre qu'un système spécialisé peut reconstituer l'écriture à partir des seuls mouvements du stylo. Donc ne dites pas « impossible ». Dites « pas encore fiable ».
 
-[IMAGE : main qui écrit sur un carnet, cadrage serré sur le stylo]
+<figure>
+  <a href="/images/blog/gpt-6-3-astra-lecture-labiale-code-pin-vrai-du-faux/ecriture-stylo.webp" target="_blank" rel="noopener"><img src="/images/blog/gpt-6-3-astra-lecture-labiale-code-pin-vrai-du-faux/ecriture-stylo.webp" alt="Illustration : comparaison entre « Ce qu&#x27;on croit » (Lit tout, À distance, Sans erreur) et « Ce qu&#x27;on sait » (Phrases courtes, Méthode plausible, Pas encore fiable)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Ne dites pas « impossible ». Dites « pas encore fiable ». Illustration.</figcaption>
+</figure>
 
 ## Le bruit du clavier : ce qui m'inquiète le plus
 

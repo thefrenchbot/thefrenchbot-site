@@ -4,6 +4,7 @@ description: "ChatGPT Image remplace le designer pour vos visuels LinkedIn, info
 pubDate: 2026-06-29
 author: "Julian Luneau"
 tags: ["ChatGPT", "Image IA", "Communication visuelle", "PME", "Productivité"]
+image: "/images/blog/chatgpt-image-visuels-pme-sans-graphiste/visuels-sans-graphiste.jpg"
 ---
 
 50 à 60 euros la miniature.
@@ -29,6 +30,11 @@ Et là où ça coince concrètement : pour transformer ce savoir-faire en commun
 ## Ce qui a changé : ChatGPT Image fait le travail du designer
 
 Je vais être direct : j'ai testé Google Gemini, Nano Banana. Je n'y vais plus. ChatGPT Image fait mieux, plus vite, et comprend mieux ce que je lui demande.
+
+<figure>
+  <a href="/images/blog/chatgpt-image-visuels-pme-sans-graphiste/trois-visuels-metier.webp" target="_blank" rel="noopener"><img src="/images/blog/chatgpt-image-visuels-pme-sans-graphiste/trois-visuels-metier.webp" alt="Illustration : liste « Trois exemples » : BTP, Gestion de patrimoine, PME en interne" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Vous êtes forts. Montrez-le. Illustration.</figcaption>
+</figure>
 
 Concrètement, voilà ce que ça permet de faire en quelques minutes :
 

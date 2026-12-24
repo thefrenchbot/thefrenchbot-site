@@ -4,6 +4,7 @@ description: "Mon site allait tomber et je n'en savais rien. Depuis deux mois, u
 pubDate: 2026-12-12
 author: "Julian Luneau"
 tags: ["Agents IA", "Productivité", "Retour d'expérience"]
+image: "/images/blog/deux-mois-agent-ia-alerte-quand-ca-brule/les-agents-ia.jpg"
 ---
 
 Mon site allait tomber. Et je n'en savais rien.
@@ -35,6 +36,11 @@ Il suit aussi ce que j'oublierais. Cette cliente à qui il reste deux heures de 
 ## Il ne prévient pas. Il prépare.
 
 Voilà la vraie bascule.
+
+<figure>
+  <a href="/images/blog/deux-mois-agent-ia-alerte-quand-ca-brule/preparation-rendez-vous-agent.webp" target="_blank" rel="noopener"><img src="/images/blog/deux-mois-agent-ia-alerte-quand-ca-brule/preparation-rendez-vous-agent.webp" alt="Préparation d&#x27;un rendez-vous : agenda, Granola, dossiers, puis brief client prêt à relire" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Agenda, notes de réunion, dossiers. Et un brief prêt à relire avant le rendez-vous. Extrait de ma vidéo.</figcaption>
+</figure>
 
 J'avais promis à un client des mails tout prêts pour ses propres clients. L'agent ne m'a pas dit « pensez à les écrire ». Il les avait écrits.
 

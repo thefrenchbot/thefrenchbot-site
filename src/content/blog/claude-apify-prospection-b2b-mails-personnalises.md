@@ -4,6 +4,7 @@ description: "10 cabinets scrapés, 3 mails personnalisés rédigés et envoyés
 pubDate: 2026-06-16
 author: "Julian Luneau"
 tags: ["prospection", "apify", "claude", "automatisation", "b2b", "gmail", "crm", "tpe-pme"]
+image: "/images/blog/claude-apify-prospection-b2b-mails-personnalises/prospection-claude-apify.jpg"
 ---
 
 10 cabinets d'avocats scrapés. 3 mails personnalisés rédigés. 1 envoyé directement depuis le chat. Temps total : moins de 5 minutes.
@@ -22,7 +23,10 @@ Il y a un outil que les pros du scraping connaissent bien : **Apify**. Un scrape
 
 C'est exactement ce que permet de connecter Claude à Apify. Pas une recherche basique dans un chatbot. Une vraie chaîne de production automatisée.
 
-[IMAGE : capture d'écran de l'interface Claude avec connecteurs Apify, HubSpot, Gmail visibles]
+<figure>
+  <a href="/images/blog/claude-apify-prospection-b2b-mails-personnalises/connecteurs-prospection.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-apify-prospection-b2b-mails-personnalises/connecteurs-prospection.webp" alt="Illustration : Claude relié à Apify, HubSpot, Gmail" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Trois connecteurs, zéro aller-retour. Illustration.</figcaption>
+</figure>
 
 ## Comment ça marche concrètement
 
@@ -46,7 +50,10 @@ Résultat : un cabinet sort à 9/10 — "cabinet structuré avec volume de clien
 
 **C'est ça la vraie valeur.** Pas la liste. Le tri intelligent qui vous dit où concentrer votre énergie.
 
-[IMAGE : tableau de scoring des prospects avec justifications]
+<figure>
+  <a href="/images/blog/claude-apify-prospection-b2b-mails-personnalises/scoring-prospects.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-apify-prospection-b2b-mails-personnalises/scoring-prospects.webp" alt="Illustration : tableau « Scoring des cabinets » (Prospect, Priorité, Raison)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La valeur n'est pas dans la liste. Elle est dans le tri. Illustration.</figcaption>
+</figure>
 
 ### Étape 3 : la rédaction de mails personnalisés, en masse
 
