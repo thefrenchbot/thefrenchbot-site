@@ -31,7 +31,9 @@ J'ai pris le vrai dossier de démo : 32 pièces, mélange de PDF, de factures sc
 
 Un seul prompt :
 
-*« Analyse tout le dossier, reconstruis la chronologie, repère s'il y a des incohérences, évalue la liste des pièces manquantes, prépare un rapport exécutif. »*
+> **Le rapport de chantier**
+>
+> Analyse tout le dossier, reconstruis la chronologie, repère s'il y a des incohérences, évalue la liste des pièces manquantes, prépare un rapport exécutif.
 
 Et c'est tout. Claude Cowork a ouvert son plan de progression, listé les étapes, extrait les 32 pièces une par une, reconstruit la chronologie complète du chantier, identifié les incohérences entre les documents, évalué les risques, listé ce qui manquait.
 
@@ -45,7 +47,9 @@ Avoir un bon rapport, c'est bien. Mais un rapport de neuf pages, personne ne le 
 
 Alors j'ai redemandé, en vocal cette fois, directement dans l'outil :
 
-*« Prépare-moi trois slides qui présentent ce rapport de manière très concise. J'ai un rendez-vous dans quelques minutes. Génère aussi un mail pour le maître d'œuvre qui explique où on en est, informe des étapes à suivre, et de l'avancement à l'instant où je parle. »*
+> **Les slides et le mail**
+>
+> Prépare-moi trois slides qui présentent ce rapport de manière très concise. J'ai un rendez-vous dans quelques minutes. Génère aussi un mail pour le maître d'œuvre qui explique où on en est, informe des étapes à suivre, et de l'avancement à l'instant où je parle.
 
 Résultat : trois slides synthétiques, prêtes pour la réunion. Et un mail complet pour le maître d'œuvre, qui le met au parfum sur l'avancement réel du chantier.
 

@@ -104,7 +104,9 @@ C'est là que beaucoup de gens compliquent inutilement les choses. C'est simple.
 
 Littéralement. Voici le prompt que j'utilise :
 
-> *"Bonjour Claude. Je souhaite créer un système de second cerveau. Je veux que tu me fasses un fichier Markdown qui agrège tout ce que tu sais de moi sur le plan professionnel. Commence par me proposer un plan. Je valide, et ensuite tu produis le document."*
+> **Le second cerveau**
+>
+> Bonjour Claude. Je souhaite créer un système de second cerveau. Je veux que tu me fasses un fichier Markdown qui agrège tout ce que tu sais de moi sur le plan professionnel. Commence par me proposer un plan. Je valide, et ensuite tu produis le document.
 
 Claude va fouiller vos conversations, votre Google Drive si connecté, vos skills, vos fichiers passés. Et il va vous pondre un fichier .md complet.
 

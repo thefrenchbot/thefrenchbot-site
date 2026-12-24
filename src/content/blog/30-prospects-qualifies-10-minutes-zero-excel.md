@@ -30,7 +30,9 @@ Prenons un cas réel de mission : un cabinet veut plus de pharmacies dans son po
 
 J'ouvre Claude. Je lui donne un connecteur — Apify, un outil de scraping qui va chercher l'information à ma place sur Google Maps, LinkedIn, et d'autres sources publiques. Puis je lui donne un ordre simple, à l'oral :
 
-*"Trouve 15 pharmacies dans un rayon de 10 km autour de Dijon. Pour chacune : nom, adresse, ville, site internet."*
+> **La liste de prospects**
+>
+> Trouve 15 pharmacies dans un rayon de 10 km autour de Dijon. Pour chacune : nom, adresse, ville, site internet.
 
 Autorisation donnée au connecteur, et en quelques minutes, Claude sort un tableau propre. Nom de la pharmacie, coordonnées, lien Google Maps direct, note et nombre d'avis. La Pharmacie de la Colombière ? 4,7 étoiles, 52 avis. Cette information, je ne suis pas allé la chercher — Claude l'a fait tout seul.
 

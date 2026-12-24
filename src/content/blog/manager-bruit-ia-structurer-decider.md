@@ -21,7 +21,9 @@ Point de départ tout bête : un export CRM. Nom du vendeur, nombre d'appels, op
 
 Le prompt qu'on utilise :
 
-**"Tu es mon copilote de management commercial et à partir de ce fichier, analyse mon équipe commerciale."**
+> **L'équipe commerciale**
+>
+> Tu es mon copilote de management commercial et à partir de ce fichier, analyse mon équipe commerciale.
 
 On glisse le fichier Excel dans Claude. Et là, ça devient intéressant : deux deals bloqués remontent immédiatement, avec le contexte qui va avec.
 
@@ -49,7 +51,9 @@ Deuxième terrain : les retours clients après formation, les enquêtes de satis
 
 Le prompt :
 
-**"Tu es mon assistant de conception d'offre et de formation. À partir de ce document, aide-moi à améliorer mon offre."**
+> **L'offre de formation**
+>
+> Tu es mon assistant de conception d'offre et de formation. À partir de ce document, aide-moi à améliorer mon offre.
 
 On lui donne tout : questionnaires de satisfaction, mails de prospects, anciennes offres. L'objectif, c'est d'identifier les besoins récurrents et les frustrations avant qu'elles ne deviennent des résiliations.
 

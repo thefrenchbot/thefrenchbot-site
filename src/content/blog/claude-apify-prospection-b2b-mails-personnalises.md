@@ -34,7 +34,9 @@ C'est exactement ce que permet de connecter Claude à Apify. Pas une recherche b
 
 Fini l'aller-retour entre l'interface Apify et votre tableur. Vous écrivez votre demande en langage naturel, directement dans Claude :
 
-*"Je veux prospecter des cabinets d'avocats autour de Dijon. Utilise Apify pour trouver une liste de cabinets : nom de l'entreprise, ville, adresse, site web."*
+> **La liste de cabinets**
+>
+> Je veux prospecter des cabinets d'avocats autour de Dijon. Utilise Apify pour trouver une liste de cabinets : nom de l'entreprise, ville, adresse, site web.
 
 Claude se connecte au connecteur Apify, lance la requête sur Google Maps, et revient avec un tableau structuré : nom, ville, site web, téléphone, **note Google**. Dix cabinets en quelques secondes, données propres, prêtes à exploiter.
 

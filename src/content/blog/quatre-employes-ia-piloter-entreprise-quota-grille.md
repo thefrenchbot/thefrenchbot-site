@@ -42,7 +42,9 @@ Et voici le vrai constat de terrain, celui que personne ne vous donne clairement
 
 Voici le prompt de départ, celui qui déclenche tout :
 
-"Tu prépares le brief d'un dirigeant à partir du dossier fictif joint. Organise le travail entre exactement quatre spécialités : commercial, RH, opération et marketing. Si ton environnement dispose d'un outil permettant réellement de déléguer à des sous-agents, crée ces quatre sous-agents."
+> **Les quatre agents**
+>
+> Tu prépares le brief d'un dirigeant à partir du dossier fictif joint. Organise le travail entre exactement quatre spécialités : commercial, RH, opération et marketing. Si ton environnement dispose d'un outil permettant réellement de déléguer à des sous-agents, crée ces quatre sous-agents.
 
 Regardez bien la mécanique. On ne demande pas juste une réponse. On demande à l'IA de créer sa propre équipe. Un agent au sommet de la pyramide, qui va lui-même générer quatre sous-agents spécialisés, chacun avec sa mission propre.
 

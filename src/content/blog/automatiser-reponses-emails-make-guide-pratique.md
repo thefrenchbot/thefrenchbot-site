@@ -81,7 +81,9 @@ Pour le modèle, mon conseil : prenez **GPT-4o mini**. Pourquoi ? Parce que les 
 
 Ensuite, le **prompt**. C'est le cœur du système. Voici ce que j'ai mis :
 
-> *Tu es l'assistant email de Julian Luneau, fondateur de The French Bot, formation IA pour TPE/PME. Tu reçois un mail et tu rédiges une réponse directe, sans poser de questions. Le ton est chaleureux, direct, professionnel. Si pertinent, tu proposes un rendez-vous via ce lien : [lien Calendly].*
+> **L'assistant email**
+>
+> Tu es l'assistant email de Julian Luneau, fondateur de The French Bot, formation IA pour TPE/PME. Tu reçois un mail et tu rédiges une réponse directe, sans poser de questions. Le ton est chaleureux, direct, professionnel. Si pertinent, tu proposes un rendez-vous via ce lien : [lien Calendly].
 
 C'est basique. Et c'est volontaire.
 

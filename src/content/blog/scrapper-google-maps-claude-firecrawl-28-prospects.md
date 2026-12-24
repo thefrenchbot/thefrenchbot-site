@@ -66,7 +66,9 @@ Voici exactement ce que j'ai fait.
 
 J'ouvre un nouveau chat Claude. Je colle ce prompt :
 
-> "Recherche toutes les structures de Dijon et alentours qui proposent des aides aux seniors : aide aux courses, assistante numérique, soutien administratif, accompagnement à domicile."
+> **Les aides aux seniors**
+>
+> Recherche toutes les structures de Dijon et alentours qui proposent des aides aux seniors : aide aux courses, assistante numérique, soutien administratif, accompagnement à domicile.
 
 Claude me demande l'autorisation d'utiliser Firecrawl. J'accepte. Et là, il déploie ses **sub-agents** — plusieurs agents qui cherchent en parallèle sur différentes sources pendant qu'un agent orchestrateur compile les résultats.
 

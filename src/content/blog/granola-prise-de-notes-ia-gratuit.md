@@ -63,7 +63,9 @@ Granola dispose d'un connecteur MCP. Traduction : vous le branchez à Claude (ou
 
 Concrètement, voici le type de demande que je peux faire :
 
-> « Regarde les échanges que j'ai eus avec ce client, regarde mon calendrier, et dis-moi si tu peux programmer un rendez-vous mercredi à 14 h. Rappelle toutes les étapes évoquées dans le transcript, et sors-moi les pièces jointes échangées. »
+> **Le prochain rendez-vous**
+>
+> Regarde les échanges que j'ai eus avec ce client, regarde mon calendrier, et dis-moi si tu peux programmer un rendez-vous mercredi à 14 h. Rappelle toutes les étapes évoquées dans le transcript, et sors-moi les pièces jointes échangées.
 
 Une seule phrase. Et Claude croise trois sources : mes mails, mon calendrier et le transcript Granola.
 

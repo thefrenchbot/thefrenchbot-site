@@ -21,6 +21,8 @@ ChatGPT Work permet de transformer une demande formulée en langage naturel en u
 
 Vous pouvez, par exemple, demander :
 
+> **Le tableau de bord**
+>
 > Crée-moi un tableau de bord qui affiche mes clients, les derniers échanges, les paiements reçus, les formations réalisées et les prochaines actions à effectuer.
 
 À partir de cette instruction, ChatGPT peut générer une interface personnalisée avec :
@@ -234,6 +236,8 @@ La dictée vocale peut être particulièrement intéressante pour les personnes 
 
 Vous pouvez expliquer votre besoin comme vous le feriez auprès d'un développeur ou d'un collaborateur :
 
+> **Les relances de la semaine**
+>
 > Je veux un tableau de bord avec mes clients, mes derniers e-mails, les affaires en cours et les personnes que je dois relancer cette semaine.
 
 L'intelligence artificielle peut ensuite transformer cette demande orale en une première version de l'application.
