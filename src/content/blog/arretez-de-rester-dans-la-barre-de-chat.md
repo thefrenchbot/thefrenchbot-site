@@ -4,6 +4,7 @@ description: "Le chat, c'est le hall d'entrée de l'IA. Le vrai travail se fait 
 pubDate: 2026-09-29
 author: "Julian Luneau"
 tags: ["IA", "Productivité", "MCP", "Claude", "ChatGPT"]
+image: "/images/blog/arretez-de-rester-dans-la-barre-de-chat/sortir-de-la-barre-de-chat.jpg"
 ---
 
 Ce qui me choque le plus quand j'accompagne des professionnels ? Vous restez dans la barre de chat.
@@ -17,6 +18,11 @@ Vous n'avez pas saisi la puissance de ces outils. Le chat, c'est le hall d'entr�
 ## Le chat, c'est le hall d'entrée
 
 Le discours dominant est simple : l'IA, c'est un assistant à qui on pose des questions. Résultat : des réponses correctes, génériques, interchangeables. Les mêmes que celles de votre concurrent.
+
+<figure>
+  <a href="/images/blog/arretez-de-rester-dans-la-barre-de-chat/claude-dans-powerpoint.webp" target="_blank" rel="noopener"><img src="/images/blog/arretez-de-rester-dans-la-barre-de-chat/claude-dans-powerpoint.webp" alt="PowerPoint avec le panneau Claude ouvert à droite" width="1252" height="785" loading="lazy" decoding="async"></a>
+  <figcaption>Claude dans PowerPoint. Plus dans un onglet à part. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Le terrain montre autre chose. Ces outils se branchent sur ceux que vous utilisez déjà : Gmail, votre agenda, Outlook et le calendrier Microsoft, SharePoint, votre outil de prise de notes, votre banque en ligne, votre outil de facturation, votre CRM, Google Forms. On appelle ça des MCP. Oubliez le sigle. Retenez l'image : **des prises qui branchent l'IA sur votre quotidien**.
 

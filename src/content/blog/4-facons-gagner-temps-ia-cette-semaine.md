@@ -4,6 +4,7 @@ description: "Tri des mails, Excel, slides, prospection. 4 usages de l'IA qui fo
 pubDate: 2026-11-04
 author: "Julian Luneau"
 tags: ["IA", "Productivité", "TPE PME", "Formation IA", "Automatisation"]
+image: "/images/blog/4-facons-gagner-temps-ia-cette-semaine/quatre-facons-gagner-du-temps.jpg"
 ---
 
 110 entreprises accompagnées. Et à chaque fois, la même question : "Par où je commence ?"
@@ -12,7 +13,10 @@ Ma réponse n'a pas changé. On ne commence pas par un grand projet de transform
 
 Voici les quatre usages qui rapportent le plus vite. Pas de théorie. Du terrain.
 
-[IMAGE : capture d'une boîte mail avec Claude ouvert dans le panneau latéral]
+<figure>
+  <a href="/images/blog/4-facons-gagner-temps-ia-cette-semaine/boite-mail-triee.webp" target="_blank" rel="noopener"><img src="/images/blog/4-facons-gagner-temps-ia-cette-semaine/boite-mail-triee.webp" alt="Illustration : liste « Boîte mail » : Client à rappeler, Devis à valider, Publicité" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>On commence par ce qui pourrit la journée. Illustration.</figcaption>
+</figure>
 
 ## 1. Votre boîte mail, triée avant que vous arriviez
 
@@ -34,7 +38,10 @@ Brutal, mais libérateur.
 
 On peut pousser plus loin avec une deuxième tâche planifiée : préparer des brouillons de réponse pour chaque mail qui en demande une. Les newsletters, notifications et spams, on les ignore. Pour que les brouillons sonnent comme vous et pas comme un robot, il faut l'entraîner. Ça passe par ce qu'on appelle une **skill** : une consigne durable qui lui apprend votre façon d'écrire. J'en ai tout un tas, qui automatisent mes processus du quotidien.
 
-[IMAGE : écran de création d'une tâche planifiée avec les catégories Urgence / Modéré / Bruit]
+<figure>
+  <a href="/images/blog/4-facons-gagner-temps-ia-cette-semaine/tache-planifiee-tri.webp" target="_blank" rel="noopener"><img src="/images/blog/4-facons-gagner-temps-ia-cette-semaine/tache-planifiee-tri.webp" alt="Illustration : liste « Tâche planifiée » : Client bloqué, Demande d&#x27;infos, Newsletter" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Trois tiroirs. Le reste attendra. Illustration.</figcaption>
+</figure>
 
 ## 2. Parlez-lui. Arrêtez de taper.
 
@@ -60,7 +67,10 @@ Vous lâchez la consigne à l'oral, vous le laissez travailler, et pendant ce te
 
 Résultat : une analyse fine des ventes de l'entreprise, là où vous auriez passé un après-midi à bricoler des tableaux croisés dynamiques.
 
-[IMAGE : onglet Excel généré avec tableau de saisonnalité et graphique]
+<figure>
+  <a href="/images/blog/4-facons-gagner-temps-ia-cette-semaine/tableau-excel-ventes.webp" target="_blank" rel="noopener"><img src="/images/blog/4-facons-gagner-temps-ia-cette-semaine/tableau-excel-ventes.webp" alt="Tableau Excel de ventes utilisé pour la démonstration" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le tableau de la démo. Données d'exemple. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ## 4. Des slides de niveau senior, sans graphiste
 

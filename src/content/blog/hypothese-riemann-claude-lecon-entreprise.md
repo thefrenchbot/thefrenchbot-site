@@ -4,6 +4,7 @@ description: "Claude a aidé à démontrer l'hypothèse de Riemann, vieille de 1
 pubDate: 2026-11-22
 author: "Julian Luneau"
 tags: ["ia", "claude", "anthropic", "mathématiques", "tpe-pme", "formation"]
+image: "/images/blog/hypothese-riemann-claude-lecon-entreprise/hypothese-riemann-claude.jpg"
 ---
 
 167 ans.
@@ -19,6 +20,11 @@ Mais entre « l'IA a tout trouvé toute seule » et « on ne sait pas si c'est v
 ## L'hypothèse de Riemann, sans mal de crâne
 
 Un nombre premier ne se divise que par 1 et par lui-même : 2, 3, 5, 7, 11. Le 1 n'en fait pas partie. Ce sont les briques de base de tous les nombres entiers supérieurs à 1.
+
+<figure>
+  <a href="/images/blog/hypothese-riemann-claude-lecon-entreprise/nombres-premiers.webp" target="_blank" rel="noopener"><img src="/images/blog/hypothese-riemann-claude-lecon-entreprise/nombres-premiers.webp" alt="Explication des nombres premiers" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Les nombres premiers, le point de départ de toute l'histoire. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Leur apparition semble capricieuse. On sait estimer combien il y en a jusqu'à une limite donnée. La vraie question : de combien cette estimation peut-elle se tromper ?
 

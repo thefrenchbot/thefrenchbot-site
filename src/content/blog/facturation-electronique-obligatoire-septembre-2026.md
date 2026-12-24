@@ -4,6 +4,7 @@ description: "30 000 € d'amende si vos factures ne sont pas conformes. Voici c
 pubDate: 2026-05-31
 author: "Julian Luneau"
 tags: ["Facturation", "Conformité", "Pappers", "Automatisation"]
+image: "/images/blog/facturation-electronique-obligatoire-septembre-2026/facturation-electronique-amende.jpg"
 ---
 
 **30 000 €.**
@@ -39,6 +40,11 @@ Des détails, sur le papier. 30 000 € d'amendes, dans les faits.
 ## On a connecté Claude à Pappers. Voilà ce que ça change.
 
 Pappers, c'est la base de données publique française sur les entreprises. Numéro de SIREN, dirigeants, statut juridique, numéro de TVA, si une société est en liquidation judiciaire ou pas — tout est là. Et c'est gratuit d'accès.
+
+<figure>
+  <a href="/images/blog/facturation-electronique-obligatoire-septembre-2026/claude-pappers.webp" target="_blank" rel="noopener"><img src="/images/blog/facturation-electronique-obligatoire-septembre-2026/claude-pappers.webp" alt="Illustration : Le contrôle automatisé : Votre client → Pappers → Claude → Mentions vérifiées" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Statut, SIREN, adresse : vérifiés avant la facture, pas après. Illustration.</figcaption>
+</figure>
 
 On a connecté Claude directement à Pappers via un **connecteur MCP** — 30 fonctions disponibles. Ce que ça veut dire concrètement : vous tapez le nom d'une entreprise dans Claude, et en quelques secondes, vous avez toutes les informations légales à jour, prêtes à être intégrées à vos factures.
 

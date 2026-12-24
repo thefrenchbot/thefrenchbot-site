@@ -4,6 +4,7 @@ description: "Trois quarts de mes clients indépendants sont passés de ChatGPT 
 pubDate: 2026-07-23
 author: "Julian Luneau"
 tags: ["Claude", "ChatGPT", "Indépendants", "Productivité"]
+image: "/images/blog/pourquoi-clients-chatgpt-vers-claude/de-chatgpt-a-claude.jpg"
 ---
 
 Trois quarts. C'est la proportion d'indépendants que j'accompagne et qui étaient sur ChatGPT avant de venir me voir. Aujourd'hui, ils sont tous sur Claude. Aucun n'est revenu en arrière.
@@ -23,6 +24,11 @@ Claude, lui, mène la danse depuis un moment. Les "skills" — ces automatisatio
 ## Ce que ça change concrètement pour vous
 
 Si vous êtes indépendant, votre problème n'est jamais "je manque d'idées". Votre problème, c'est le temps. Vous êtes seul, ou presque seul, à devoir gérer votre comptabilité, votre communication, votre relation client, votre veille métier.
+
+<figure>
+  <a href="/images/blog/pourquoi-clients-chatgpt-vers-claude/premier-livrable.webp" target="_blank" rel="noopener"><img src="/images/blog/pourquoi-clients-chatgpt-vers-claude/premier-livrable.webp" alt="Illustration : liste « Commencez petit » : Un dashboard, Une analyse de ventes, Un lot de posts" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Priorisez ce qui vous pèse. Pas ce qui paraît simple. Illustration.</figcaption>
+</figure>
 
 Claude s'intègre dans toute la suite Microsoft Office. Il s'ouvre dans vos mails. Il tient un fichier Excel de 100 ventes et vous sort une analyse de saisonnalité sans que vous ayez besoin d'écrire une seule formule. Il est fort sur le juridique. Il produit des PDF, des supports de présentation, des propositions commerciales. Bref : là où ChatGPT vous aide à réfléchir, Claude vous aide à livrer.
 

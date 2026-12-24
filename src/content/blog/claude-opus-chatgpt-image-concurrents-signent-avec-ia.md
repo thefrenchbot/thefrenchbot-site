@@ -4,6 +4,7 @@ description: "Page de vente, simulateur d'épargne, visuels pro — en 30 minute
 pubDate: 2026-06-02
 author: "Julian Luneau"
 tags: ["Claude", "ChatGPT", "Opus", "Formation", "Productivité", "IA"]
+image: "/images/blog/claude-opus-chatgpt-image-concurrents-signent-avec-ia/page-de-vente-opus.jpg"
 ---
 
 **En 30 minutes, j'ai créé une page de vente complète, des animations pour une miniature YouTube, un simulateur d'épargne personnalisé pour un CGP, et trois visuels professionnels pour un plombier, un agent immobilier et un parrain d'affaires.**
@@ -15,8 +16,6 @@ Juste Claude Opus 4.8 et ChatGPT — utilisés correctement.
 Parce que c'est là que le débat est mal posé. On continue à parler de ces outils comme si c'était un sujet technologique. Une curiosité. Quelque chose à "explorer un jour".
 
 Arf. Pendant ce temps, le CGP d'en face ouvre Calendly et récolte des RDV grâce à une page qu'il a générée en une matinée.
-
-[IMAGE : Capture d'écran de la landing page générée avec Opus 4.8 — côté formation TFB avec sections, CTA et design sobre]
 
 ---
 
@@ -42,7 +41,10 @@ J'utilise les projets comme CRM. Un client, un projet. Toutes mes conversations 
 
 En 30 secondes, j'ai un brief complet. Où on en est. Ce qu'on a traité. Ce qu'il reste à faire.
 
-[IMAGE : Interface Claude Projects — vue d'un projet client avec plusieurs conversations organisées]
+<figure>
+  <a href="/images/blog/claude-opus-chatgpt-image-concurrents-signent-avec-ia/projet-client.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-opus-chatgpt-image-concurrents-signent-avec-ia/projet-client.webp" alt="Illustration : liste « Projet client » : Compte-rendu du dernier échange, Points traités, Reste à faire" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Trente secondes pour savoir où vous en êtes. Illustration.</figcaption>
+</figure>
 
 Vous avez une équipe de vendeurs ? Même logique. Un projet avec vos tarifs, votre philosophie commerciale, ce que vous voulez qu'ils disent et ce que vous ne voulez surtout pas. Ils interrogent le projet. Ils ont leur brief avant chaque appel.
 
@@ -76,7 +78,10 @@ Vous savez quoi ? Même si Martin ne signe pas, il s'en souvient. Parce que pers
 
 Aujourd'hui, le CGP qui ne fait pas ça est en retard. Ce n'est pas une opinion — c'est ce que je vois sur le terrain, semaine après semaine.
 
-[IMAGE : Exemple de graphique de projection d'épargne interactif généré par Claude — courbe croissante sur fond sobre]
+<figure>
+  <a href="/images/blog/claude-opus-chatgpt-image-concurrents-signent-avec-ia/projection-epargne.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-opus-chatgpt-image-concurrents-signent-avec-ia/projection-epargne.webp" alt="Illustration : graphique « Projection d&#x27;épargne » : 5 ans, 10 ans, 20 ans" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le client voit sa courbe. Il s'en souvient. Échelle fictive. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -92,7 +97,10 @@ Trois cas que j'ai testés :
 
 **Une flyer pour un plombier-chauffagiste.** Déplacement rapide, disponible le week-end. Il l'imprime. Il le glisse dans les boîtes aux lettres de son immeuble ou le dépose en agence immobilière.
 
-[IMAGE : Exemple d'un visuel généré par ChatGPT pour un artisan ou professionnel de proximité — style affiche propre et lisible]
+<figure>
+  <a href="/images/blog/claude-opus-chatgpt-image-concurrents-signent-avec-ia/flyer-artisan.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-opus-chatgpt-image-concurrents-signent-avec-ia/flyer-artisan.webp" alt="Illustration : maquette de site « Plombier-chauffagiste »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Vingt minutes au lieu de 150 à 200 € d'allers-retours. Illustration.</figcaption>
+</figure>
 
 Ce qui coûtait 150 à 200 € en allers-retours avec un graphiste, ça prend maintenant 20 minutes. Et vous gardez la main sur chaque mot.
 

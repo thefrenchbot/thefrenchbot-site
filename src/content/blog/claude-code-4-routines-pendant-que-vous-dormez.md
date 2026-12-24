@@ -4,6 +4,7 @@ description: "Veille immobilière, articles de blog automatiques, préparation d
 pubDate: 2026-05-18
 author: "Julian Luneau"
 tags: ["Claude Code", "Routines", "Automatisation", "Productivité", "TPE"]
+image: "/images/blog/claude-code-4-routines-pendant-que-vous-dormez/routines-claude-code.jpg"
 ---
 
 Vous savez ce qui me saoule dans la plupart des articles sur l'IA ?
@@ -15,8 +16,6 @@ Moi, je vais vous montrer ce que j'ai réellement mis en place. Ce qui tourne ch
 Alors si vous pensiez que Claude Code c'est réservé aux développeurs, vous êtes à la mauvaise fête.
 
 ---
-
-[IMAGE : Capture d'écran de l'interface Claude Code avec les routines visibles en haut à gauche]
 
 ## Ce que sont les routines — et pourquoi c'est différent de tout ce que vous avez testé
 
@@ -32,7 +31,10 @@ Et là, ça change tout.
 
 ---
 
-[IMAGE : Schéma illustrant la connexion entre Claude Code et les différentes applications (Calendar, Gmail, CRM, Drive)]
+<figure>
+  <a href="/images/blog/claude-code-4-routines-pendant-que-vous-dormez/routines-connectees.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-code-4-routines-pendant-que-vous-dormez/routines-connectees.webp" alt="Illustration : Claude Code relié à Agenda, Gmail, CRM, Drive" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Pas des alertes dans le vide. Votre vrai environnement. Illustration.</figcaption>
+</figure>
 
 ## Mes 4 routines en production — ce qui tourne vraiment
 
@@ -82,7 +84,10 @@ C'est pas de la magie. C'est une machine qui a accès à toutes mes données et 
 
 ---
 
-[IMAGE : Capture d'écran de la synthèse générée par l'assistant opérationnel]
+<figure>
+  <a href="/images/blog/claude-code-4-routines-pendant-que-vous-dormez/synthese-operationnelle.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-code-4-routines-pendant-que-vous-dormez/synthese-operationnelle.webp" alt="Illustration : liste « Synthèse du matin » : Priorité du jour, Relance client, Temps estimé corrigé" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Il a recadré mon planning. Il avait raison. Illustration.</figcaption>
+</figure>
 
 ## Local vs. distance — le détail qui change tout
 
@@ -116,7 +121,10 @@ Le ratio reste largement positif. Mais soyez lucides sur ce que ça demande.
 
 ---
 
-[IMAGE : Interface de création d'une nouvelle routine dans Claude Code, avec les options de planification]
+<figure>
+  <a href="/images/blog/claude-code-4-routines-pendant-que-vous-dormez/creer-une-routine.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-code-4-routines-pendant-que-vous-dormez/creer-une-routine.webp" alt="Illustration : Créer sa routine : Section Routines → À distance → Prompt → Horaire → Outils" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Quinze minutes. Bâclez le prompt, vous bâclez la routine. Illustration.</figcaption>
+</figure>
 
 ## Comment créer votre première routine en moins de 15 minutes
 

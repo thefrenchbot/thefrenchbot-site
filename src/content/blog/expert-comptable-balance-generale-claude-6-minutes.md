@@ -4,6 +4,7 @@ description: "Prévisionnel en 3 scénarios, diagnostic de trésorerie, coût r�
 pubDate: 2026-08-03
 author: "Julian Luneau"
 tags: ["Expert-comptable", "Claude", "Comptabilité", "IA", "Cabinet"]
+image: "/images/blog/expert-comptable-balance-generale-claude-6-minutes/balance-diagnostic.jpg"
 ---
 
 Un dirigeant vous envoie sa balance générale. Six minutes plus tard, vous avez trois scénarios de prévisionnel, un diagnostic de trésorerie complet et le coût réel d'une embauche. Pas dans trois semaines. Pas après un stagiaire qui ressaisit tout dans Excel. Six minutes.
@@ -23,6 +24,11 @@ Je vous montre trois cas concrets, testés, qui tournent aujourd'hui dans des ca
 ## Cas n°1 : le prévisionnel en trois scénarios, sans y passer l'après-midi
 
 Prenez la balance générale 2025 d'une entreprise. Donnez-la à Claude avec ce type de consigne : intervenir comme un assistant d'expert-comptable français, vérifier l'équilibre de la balance, identifier les principaux postes de produits et de charges, puis construire trois scénarios — prudent, réaliste, ambitieux.
+
+<figure>
+  <a href="/images/blog/expert-comptable-balance-generale-claude-6-minutes/trois-scenarios.webp" target="_blank" rel="noopener"><img src="/images/blog/expert-comptable-balance-generale-claude-6-minutes/trois-scenarios.webp" alt="Illustration : graphique « Prévisionnel en trois scénarios » : Prudent, Central, Ambitieux" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Vous n'arrivez plus avec une seule projection figée. Échelle illustrative.</figcaption>
+</figure>
 
 Résultat : un bilan prévisionnel 2026-2028 avec trois hypothèses de croissance (+2%, +5%, +10%), et un chiffre d'affaires projeté qui passe de 1,6 million à 1,7 million selon le scénario retenu.
 

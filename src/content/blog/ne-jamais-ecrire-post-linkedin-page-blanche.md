@@ -4,6 +4,7 @@ description: "28 000 abonnés LinkedIn, 70 % de mes rendez-vous client. Ce n'est
 pubDate: 2026-08-19
 author: "Julian Luneau"
 tags: ["LinkedIn", "Création de contenu", "Productivité IA"]
+image: "/images/blog/ne-jamais-ecrire-post-linkedin-page-blanche/post-linkedin-sans-page-blanche.jpg"
 ---
 
 ## Pourquoi vous ne devriez plus jamais écrire un post LinkedIn depuis une page blanche
@@ -15,6 +16,11 @@ Ce n'est pas de la chance. C'est une méthode. Et cette méthode commence par un
 ## La visibilité, c'est le nerf de la guerre — et vous le savez déjà
 
 Vous le savez déjà, mais je le redis parce que trop de dirigeants de TPE l'oublient dans le quotidien : sur les réseaux sociaux, quand vous vous en servez à bonne science, c'est un vrai booster de business. Pas un gadget de communication. Un canal d'acquisition.
+
+<figure>
+  <a href="/images/blog/ne-jamais-ecrire-post-linkedin-page-blanche/accroche-angle-recit.webp" target="_blank" rel="noopener"><img src="/images/blog/ne-jamais-ecrire-post-linkedin-page-blanche/accroche-angle-recit.webp" alt="Illustration : documents (Vos meilleurs posts, Vos idées, Votre voix) transformés en « Post prêt »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La contrainte n'est plus d'écrire. C'est d'avoir quelque chose à dire. Illustration.</figcaption>
+</figure>
 
 Le problème, ce n'est pas la volonté. C'est la méthode. Vous ouvrez LinkedIn, vous fixez la page blanche, vous tapez trois phrases, vous les effacez, et vingt minutes plus tard vous refermez l'onglet sans avoir rien publié. Résultat : zéro visibilité, zéro appel entrant.
 

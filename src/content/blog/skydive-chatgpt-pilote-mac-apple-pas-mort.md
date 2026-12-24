@@ -4,6 +4,7 @@ description: "OpenAI lance Skydive, un agent qui contrôle votre Mac à la voix.
 pubDate: 2026-12-17
 author: "Julian Luneau"
 tags: ["OpenAI", "Skydive", "macOS", "RGPD", "TPE"]
+image: "/images/blog/skydive-chatgpt-pilote-mac-apple-pas-mort/skydive-chatgpt.jpg"
 ---
 
 Le lundi 14 décembre, OpenAI a lancé Skydive, un nouveau mode de l'application ChatGPT pour macOS qui prend la main sur l'ordinateur à la voix ou au texte.
@@ -27,6 +28,11 @@ C'est impressionnant. Je ne vais pas faire semblant du contraire.
 ## Ce que la vidéo oublie de vous dire
 
 J'ai regardé la vidéo qui circule sur le sujet. Trois choses m'ont fait tiquer.
+
+<figure>
+  <a href="/images/blog/skydive-chatgpt-pilote-mac-apple-pas-mort/donnees-skydive.webp" target="_blank" rel="noopener"><img src="/images/blog/skydive-chatgpt-pilote-mac-apple-pas-mort/donnees-skydive.webp" alt="Illustration : Où passe votre écran ? : Votre Mac → Serveurs d&#x27;OpenAI → Action" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Avant la vitesse, regardez le trajet des données. Illustration.</figcaption>
+</figure>
 
 **1. Skydive n'a rien inventé.** Ce n'est pas la première IA qui prend la main sur un ordinateur. Operator, lancé en janvier 2025, restait limité à un navigateur distant. Anthropic proposait déjà le contrôle de l'ordinateur avec Claude. La vraie nouveauté de Skydive, c'est la vitesse et le fait d'agir directement dans vos logiciels.
 

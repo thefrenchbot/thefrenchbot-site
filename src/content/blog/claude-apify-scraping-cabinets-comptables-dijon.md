@@ -4,6 +4,7 @@ description: "32 cabinets comptables. Classés par score. Avec leurs numéros, l
 pubDate: 2026-05-23
 author: "Julian Luneau"
 tags: ["prospection", "apify", "scraping", "claude", "ia", "tpe-pme", "linkedin", "google-maps", "automatisation"]
+image: "/images/blog/claude-apify-scraping-cabinets-comptables-dijon/32-cabinets-dijon.jpg"
 ---
 
 32 cabinets comptables. Classés par score. Avec leurs numéros, leurs avis Google, leur taille d'équipe. En moins de dix minutes.
@@ -51,6 +52,11 @@ Voici le prompt exact que j'ai utilisé :
 > *"Utilise Apify avec un scrappeur Google Maps et donne-moi tous les cabinets comptables sur Dijon ou dans un rayon de 20 km."*
 
 Simple. Direct. Spécifique.
+
+<figure>
+  <a href="/images/blog/claude-apify-scraping-cabinets-comptables-dijon/grille-de-scoring.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-apify-scraping-cabinets-comptables-dijon/grille-de-scoring.webp" alt="Illustration : tableau « La grille de score » (Critère, Points)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Quatre critères simples. Et vous savez qui appeler en premier. Illustration.</figcaption>
+</figure>
 
 J'ai ensuite ajouté un tableau de scoring :
 

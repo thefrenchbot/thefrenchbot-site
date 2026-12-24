@@ -4,6 +4,7 @@ description: "Un manager passe 80% de sa journée à encaisser des signaux dispe
 pubDate: 2026-07-07
 author: "Julian Luneau"
 tags: ["Management", "Claude", "Productivité", "CRM", "Formation"]
+image: "/images/blog/manager-bruit-ia-structurer-decider/manager-bruit.jpg"
 ---
 
 Email. Réunion. Reporting. Un problème d'équipe qui surgit à 11h. Un client qui panique à 16h30. Un manager, quel que soit son métier, passe 80% de sa journée à encaisser des signaux dispersés — et 20% seulement à vraiment décider.
@@ -13,8 +14,6 @@ Et non, l'IA ne va pas remplacer ce manager.
 Elle va faire un truc plus utile : structurer, agréger et centraliser tout ce bruit pour qu'il puisse enfin arbitrer au lieu de subir. Je vous montre trois cas d'usage concrets, testés avec Claude — l'outil qu'on utilise tous les jours chez The French Bot, le ChatGPT des professionnels si vous préférez ce raccourci.
 
 Trois profils, trois problèmes, trois solutions. Le manager commercial qui pilote son pipeline. Le manager de formation qui doit faire évoluer son offre. Le manager opérationnel qui arbitre les urgences du jour. On passe directement au plan d'action.
-
-[IMAGE : illustration d'un manager débordé de notifications, style Tech 3D The French Bot]
 
 ## Cas d'usage n°1 : le manager commercial qui débloque son pipeline
 
@@ -39,7 +38,10 @@ On demande ensuite un artefact visuel aux couleurs de la marque, avec le nom de 
 
 Le vrai gain ici n'est pas l'IA qui "analyse des chiffres" — n'importe quel tableau croisé dynamique fait ça. Le vrai gain, c'est de passer de la donnée brute au sur-mesure par personne, en quelques minutes, sans réunion de calibrage.
 
-[IMAGE : capture d'un artefact React affichant un board commercial aux couleurs The French Bot]
+<figure>
+  <a href="/images/blog/manager-bruit-ia-structurer-decider/board-commercial.webp" target="_blank" rel="noopener"><img src="/images/blog/manager-bruit-ia-structurer-decider/board-commercial.webp" alt="Illustration : tableau de bord « Board commercial » : Pipeline, Relances, Signatures" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>De l'export brut au plan par personne, sans réunion de calibrage. Illustration.</figcaption>
+</figure>
 
 ## Cas d'usage n°2 : le manager de formation qui doit muscler son offre
 
@@ -64,7 +66,10 @@ Chez The French Bot, on applique ce principe à nous-mêmes. Nos deux prochaines
 
 **Mon conseil pour votre équipe :** arrêtez de vouloir remplacer votre CRM par de l'IA. Construisez plutôt des petits outils métiers sur mesure pour vos tâches récurrentes. C'est moins spectaculaire, mais c'est ce qui rapporte vraiment.
 
-[IMAGE : synthèse visuelle bleu azur / blanc des retours de formation]
+<figure>
+  <a href="/images/blog/manager-bruit-ia-structurer-decider/retours-formation.webp" target="_blank" rel="noopener"><img src="/images/blog/manager-bruit-ia-structurer-decider/retours-formation.webp" alt="Illustration : Des avis à l&#x27;action : Retours clients → Thèmes → Priorités → Offre ajustée" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un petit outil métier vaut mieux qu'un grand projet. Illustration.</figcaption>
+</figure>
 
 ## Cas d'usage n°3 : le manager opérationnel qui arbitre dans le chaos
 

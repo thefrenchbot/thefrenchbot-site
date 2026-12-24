@@ -4,6 +4,7 @@ description: "J'ai passé une journée sur GPT-6 Astra. Slides, visualisation BT
 pubDate: 2026-12-10
 author: "Julian Luneau"
 tags: ["GPT-6 Astra", "OpenAI", "Test IA", "TPE-PME", "Formation IA"]
+image: "/images/blog/gpt-6-astra-test-ce-que-personne-ne-vous-dit/gpt-6-3-astra.jpg"
 ---
 
 OpenAI sort un nouveau modèle. Les réseaux s'enflamment. Et vous, vous avez un devis à envoyer, trois appels d'offres en retard et 40 mails non lus.
@@ -11,8 +12,6 @@ OpenAI sort un nouveau modèle. Les réseaux s'enflamment. Et vous, vous avez un
 Parlons vrai : le modèle, c'est la partie facile.
 
 Chaque fois qu'un modèle sort, on le teste. C'est devenu un réflexe chez nous. Cette fois, GPT-6 Astra est disponible depuis quelques heures dans mon interface, et j'ai passé la journée dessus. Voici ce qui m'a marqué, et surtout ce que ça change pour une TPE.
-
-[IMAGE : capture de l'écran principal ChatGPT avec le sélecteur de modèle Astra]
 
 ## Les slides : un cran au-dessus
 
@@ -26,13 +25,21 @@ Aïe, pour les graphistes qui vendaient ça cher.
 
 Et ce n'est pas réservé à une offre hors de prix. Avec un abonnement à 20 dollars par mois, j'ai pu produire des présentations de ce niveau.
 
-[IMAGE : une slide générée par Astra, plein cadre]
+<figure>
+  <a href="/images/blog/gpt-6-astra-test-ce-que-personne-ne-vous-dit/slide-astra.webp" target="_blank" rel="noopener"><img src="/images/blog/gpt-6-astra-test-ce-que-personne-ne-vous-dit/slide-astra.webp" alt="Illustration : pile de diapositives « Un message par slide »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>20 dollars par mois pour ce niveau de rendu. Reconstitution.</figcaption>
+</figure>
 
 ## Le test BTP : là, ça devient concret
 
 Les slides, c'est joli. Mais vous me connaissez, je veux voir si ça sert à quelqu'un qui travaille sur un chantier.
 
 On accompagne des professionnels du bâtiment : plombiers, électriciens, promoteurs immobiliers. Alors j'ai testé une demande de terrain : visualiser un entrepôt de 60 mètres sur 20.
+
+<figure>
+  <a href="/images/blog/gpt-6-astra-test-ce-que-personne-ne-vous-dit/entrepot-maquette-4d.webp" target="_blank" rel="noopener"><img src="/images/blog/gpt-6-astra-test-ce-que-personne-ne-vous-dit/entrepot-maquette-4d.webp" alt="Maquette 4D d&#x27;un entrepôt logistique de 60 mètres sur 30" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un entrepôt de démonstration de 60 × 30 m, phases de chantier comprises. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Résultat : l'ossature apparaît, avec les cotes. Et l'avancée des travaux se déroule mois par mois sur l'année. Un client peut comprendre où en est son chantier sans lire un planning de trente lignes.
 
@@ -44,7 +51,10 @@ Dernier test : un site de meubles. Boutique complète, navigation fluide. Et je 
 
 Regardez la qualité de ce qu'on obtient aujourd'hui. On atteint un sommet. Un site correct, qui coûtait un budget et des semaines, se génère maintenant en une conversation.
 
-[IMAGE : le site de meubles généré, avant/après modification]
+<figure>
+  <a href="/images/blog/gpt-6-astra-test-ce-que-personne-ne-vous-dit/site-meubles.webp" target="_blank" rel="noopener"><img src="/images/blog/gpt-6-astra-test-ce-que-personne-ne-vous-dit/site-meubles.webp" alt="Illustration : maquette de site « L&#x27;étagère d&#x27;à côté »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Une conversation au lieu de plusieurs semaines. Reconstitution.</figcaption>
+</figure>
 
 ## Le vrai sujet : le modèle n'est pas votre problème
 

@@ -4,6 +4,7 @@ description: "Découvrez comment n8n et Claude automatisent vos tâches répéti
 pubDate: 2026-06-28
 author: "Julian Luneau"
 tags: ["N8N", "Claude", "Automatisation", "TPE/PME", "Productivité"]
+image: "/images/blog/n8n-claude-automatiser-taches-inutiles/n8n-taches-inutiles.jpg"
 ---
 
 24 heures dans une journée. Pas une de plus. Ça, personne ne peut le négocier.
@@ -34,6 +35,11 @@ L'automatisation ne se limite pas aux mails et aux calendriers. On l'utilise aus
 - **La complétude de dossiers chez les courtiers immobiliers.** Trois derniers avis d'imposition, trois derniers bulletins de salaire — tous ces documents fastidieux à réclamer. On a automatisé ça pour des dizaines de courtiers. Personne ne veut relancer un client parce qu'il manque un document. Zéro valeur ajoutée, beaucoup de friction. Avec n8n, c'est géré tout seul.
 
 Et voici le chiffre qui devrait vous faire réagir : l'État a testé une IA française auprès de ses fonctionnaires. Gain de productivité : **16 %**. À l'échelle d'un pays, c'est énorme.
+
+<figure>
+  <a href="/images/blog/n8n-claude-automatiser-taches-inutiles/completude-dossier.webp" target="_blank" rel="noopener"><img src="/images/blog/n8n-claude-automatiser-taches-inutiles/completude-dossier.webp" alt="Illustration : liste « Complétude du dossier » : Avis d&#x27;imposition, Bulletins de salaire, Pièce d&#x27;identité" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le contrôle se fait seul. Vous parlez au client. Exemple fictif.</figcaption>
+</figure>
 
 Maintenant, devinez où le gain est encore plus fort ? Dans les petites entreprises. Pourquoi ? Moins de friction humaine, moins de couches de validation, moins de bureaucratie interne. Plus votre structure est petite, meilleurs sont les résultats. C'est l'inverse de ce qu'on pourrait croire — et c'est une excellente nouvelle pour vous.
 

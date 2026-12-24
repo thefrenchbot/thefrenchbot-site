@@ -4,6 +4,7 @@ description: "Veille immobilière automatique, briefing opérationnel matinal, s
 pubDate: 2026-04-28
 author: "Julian Luneau"
 tags: ["Claude Code", "Automatisation", "Routines", "Productivité", "TPE"]
+image: "/images/blog/claude-code-routines-automatisation-travail-administratif/routine-veille.jpg"
 ---
 
 Je vais vous montrer quelque chose que je n'aurais pas cru possible il y a 6 mois.
@@ -11,8 +12,6 @@ Je vais vous montrer quelque chose que je n'aurais pas cru possible il y a 6 moi
 Mon assistant IA fait de la veille immobilière pendant que je dors. Il prépare mon agenda chaque matin avant que je prenne mon café. Et il rédige les comptes-rendus de mes réunions avant même que j'aie raccroché.
 
 Ce n'est pas de la science-fiction. C'est Claude Code avec les routines. Et ça change tout.
-
-[IMAGE : interface Claude Code avec une routine de veille en cours d'exécution]
 
 ## C'EST QUOI EXACTEMENT UNE "ROUTINE CLAUDE CODE" ?
 
@@ -38,7 +37,10 @@ Pour accéder aux routines, il faut impérativement utiliser l'application Claud
 
 Si vous ne voyez pas ces options, vérifiez que vous êtes sur la bonne interface.
 
-[IMAGE : comparaison interface navigateur vs application Claude desktop]
+<figure>
+  <a href="/images/blog/claude-code-routines-automatisation-travail-administratif/application-pas-navigateur.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-code-routines-automatisation-travail-administratif/application-pas-navigateur.webp" alt="Illustration : comparaison entre « Navigateur » (Chat seulement, Pas de routines) et « Application » (Chat, Cowork, Claude Code et routines)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Si vous ne voyez pas les options, vous êtes au mauvais endroit. Illustration.</figcaption>
+</figure>
 
 ## CAS PRATIQUE #1 : LA VEILLE IMMOBILIÈRE HEBDOMADAIRE
 
@@ -64,7 +66,10 @@ Ce qu'il me sort ? Un résumé actionnable : "Formation de 14h annulée, à repr
 
 Pas du storytelling. De l'opérationnel pur.
 
-[IMAGE : exemple de briefing matinal généré par Claude]
+<figure>
+  <a href="/images/blog/claude-code-routines-automatisation-travail-administratif/briefing-matinal.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-code-routines-automatisation-travail-administratif/briefing-matinal.webp" alt="Illustration : liste « Briefing du matin » : Formation de 14 h annulée, Relance client, Note de frais" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>De l'opérationnel pur. Zéro storytelling. Illustration.</figcaption>
+</figure>
 
 Arf. Quand je pense au temps que je passais à faire ça manuellement chaque matin, en jonglant entre trois onglets ouverts et ma tasse de café…
 
@@ -88,7 +93,10 @@ Deux conseils que j'applique systématiquement :
 
 **2. Choisissez le bon modèle.** Pour des tâches complexes nécessitant une vraie profondeur d'analyse, utilisez Claude Opus. Pour les routines légères, les modèles de base suffisent et coûtent moins cher.
 
-[IMAGE : sélecteur de modèle Claude dans l'interface des routines]
+<figure>
+  <a href="/images/blog/claude-code-routines-automatisation-travail-administratif/choix-du-modele.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-code-routines-automatisation-travail-administratif/choix-du-modele.webp" alt="Illustration : comparaison entre « Routine légère » (Modèle de base, Moins cher) et « Tâche complexe » (Claude Opus, Analyse en profondeur)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le bon moteur au bon endroit. Votre facture vous dira merci. Illustration.</figcaption>
+</figure>
 
 ## LE VRAI CALCUL À FAIRE
 

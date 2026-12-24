@@ -4,6 +4,7 @@ description: "Charte graphique, site web, lead magnet, carrousels, motion design
 pubDate: 2026-12-07
 author: "Julian Luneau"
 tags: ["Claude Design", "Design", "TPE", "Charte graphique", "Motion Design", "Lead Magnet"]
+image: "/images/blog/claude-design-rendus-pro-sans-graphiste/claude-design-2.jpg"
 ---
 
 Je ne suis pas designer. Je n'ai jamais su faire une slide qui ne ressemble pas à un diaporama de 2009.
@@ -40,6 +41,11 @@ Deux cas de figure.
 **Vous avez déjà une charte** : vous la donnez à Claude. Couleurs, typographies, style de boutons. Il l'applique ensuite à tous vos livrables.
 
 **Vous partez de zéro** : allez sur [refero.design](https://refero.design). C'est une bibliothèque de styles et de templates, gratuite. Vous parcourez les designs, vous repérez celui qui vous parle, et vous regardez ce qu'il contient : palette de couleurs, composants (boutons, cartes), typographie.
+
+<figure>
+  <a href="/images/blog/claude-design-rendus-pro-sans-graphiste/fixer-la-charte-graphique.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-design-rendus-pro-sans-graphiste/fixer-la-charte-graphique.webp" alt="Étape « Fixer la charte » dans l&#x27;atelier design avec Claude" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La charte d'abord. Le prompt ensuite. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Et là, attention, c'est le détail qui change tout. Sur le site, vous basculez de l'aperçu visuel au fichier `design.md`. Ce fichier, c'est tout simplement le prompt de la charte, rédigé et prêt à coller.
 

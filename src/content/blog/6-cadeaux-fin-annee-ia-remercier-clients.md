@@ -4,6 +4,7 @@ description: "Récap d'année façon Spotify, BD client, outil sur mesure, roadb
 pubDate: 2026-12-08
 author: "Julian Luneau"
 tags: ["IA", "Fidélisation", "Fin d'année", "Claude", "Stratégie"]
+image: "/images/blog/6-cadeaux-fin-annee-ia-remercier-clients/carte-de-voeux-2027-ia.jpg"
 ---
 
 Décembre. Votre client ouvre sa boîte mail. Une carte de vœux de son banquier. Une autre de son assureur. Une troisième de son expert-comptable, avec le même sapin en clipart que l'an dernier.
@@ -16,7 +17,10 @@ Noël, c'est la seule période de l'année où vous pouvez offrir de la valeur s
 
 J'ai testé six formats ce mois-ci. Certains sont basiques, d'autres m'ont franchement bluffé. Je vous les donne tous, du plus simple au plus ambitieux. Et je vous dis lequel je garde pour mes propres clients.
 
-[IMAGE : visuel des 6 cadeaux sous forme de cartes alignées, fond sombre, dégradé bleu-magenta]
+<figure>
+  <a href="/images/blog/6-cadeaux-fin-annee-ia-remercier-clients/cadeaux-fin-annee.webp" target="_blank" rel="noopener"><img src="/images/blog/6-cadeaux-fin-annee-ia-remercier-clients/cadeaux-fin-annee.webp" alt="Cadeaux de fin d&#x27;année au pied du sapin" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Fin d'année. Le bon moment pour sortir du bloc-notes à logo. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ---
 
@@ -52,7 +56,10 @@ C'est énorme.
 
 Pour le fabriquer : vos notes de rendez-vous, vos comptes rendus, un prompt bien construit dans Claude, et vous demandez une page web chronologique. **Une heure de travail** si vos notes sont propres.
 
-[IMAGE : capture d'un récap d'année chronologique, étapes datées sur une frise]
+<figure>
+  <a href="/images/blog/6-cadeaux-fin-annee-ia-remercier-clients/recap-annee.webp" target="_blank" rel="noopener"><img src="/images/blog/6-cadeaux-fin-annee-ia-remercier-clients/recap-annee.webp" alt="Illustration : frise « Votre année ensemble » : Janvier, Avril, Septembre, Décembre" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Il revoit le chemin. Et il vous voit à côté. Exemple fictif.</figcaption>
+</figure>
 
 ---
 
@@ -80,7 +87,10 @@ Attention, il y a une condition : **connaître vraiment les contraintes de votre
 
 Je ne vous demande pas de devenir éditeur de logiciel. Je vous propose une petite brique qui lui facilite la vie. C'est tout.
 
-[IMAGE : interface d'un petit outil de génération de lettre de mission, formulaire simple]
+<figure>
+  <a href="/images/blog/6-cadeaux-fin-annee-ia-remercier-clients/outil-lettre-mission.webp" target="_blank" rel="noopener"><img src="/images/blog/6-cadeaux-fin-annee-ia-remercier-clients/outil-lettre-mission.webp" alt="Illustration : La petite brique utile : Formulaire → Claude → Lettre de mission" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Pas un gadget. Deux heures rendues chaque semaine. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -114,7 +124,10 @@ Je dois avouer que j'ai été surpris par le résultat. C'est **extrêmement pui
 
 Pourquoi ? Parce que l'objectif n'est pas d'impressionner. L'objectif, c'est que dans six mois, quand cet avocat aura un nouveau sujet, ou quand un confrère lui demandera « tu bosses avec qui sur l'IA ? », ce soit mon nom qui sorte. Une BD, ça crée ce souvenir-là. Un PDF de synthèse, non.
 
-[IMAGE : planche de BD montrant un avocat et son équipe découvrant leurs nouveaux outils IA]
+<figure>
+  <a href="/images/blog/6-cadeaux-fin-annee-ia-remercier-clients/bd-client.webp" target="_blank" rel="noopener"><img src="/images/blog/6-cadeaux-fin-annee-ia-remercier-clients/bd-client.webp" alt="Illustration : Une BD, pas un PDF. Leur histoire, leur équipe, leurs outils." width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Dans six mois, c'est la BD dont il parlera. Illustration.</figcaption>
+</figure>
 
 ---
 

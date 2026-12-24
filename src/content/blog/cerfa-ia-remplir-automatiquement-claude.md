@@ -4,6 +4,7 @@ description: "Comment Claude remplit automatiquement vos CERFA à partir de vos 
 pubDate: 2026-08-19
 author: "Julian Luneau"
 tags: ["IA", "Immobilier", "Productivité", "Claude"]
+image: "/images/blog/cerfa-ia-remplir-automatiquement-claude/cerfa-automatique.jpg"
 ---
 
 Un architecte qui perd deux heures sur une déclaration préalable de travaux. Un marchand de biens qui recopie dix fois les mêmes informations d'un dossier à l'autre. Un géomètre qui jongle entre PLU, actes notariés et formulaires CERFA. Bon Dieu, si vous exercez un de ces métiers, vous savez de quoi je parle.
@@ -39,6 +40,11 @@ Que vous soyez architecte, investisseur ou marchand de biens, le principe reste 
 ## Automatiser la saisie, pas la responsabilité
 
 Voilà le point sur lequel je ne transigerai jamais. L'IA remplit le formulaire. Elle ne signe pas à votre place, elle n'engage pas votre responsabilité professionnelle, elle ne remplace pas votre expertise métier.
+
+<figure>
+  <a href="/images/blog/cerfa-ia-remplir-automatiquement-claude/saisie-pas-responsabilite.webp" target="_blank" rel="noopener"><img src="/images/blog/cerfa-ia-remplir-automatiquement-claude/saisie-pas-responsabilite.webp" alt="Illustration : comparaison entre « Ce que l&#x27;IA fait » (Lire, Reporter, Signaler) et « Ce que vous faites » (Vérifier, Décider, Signer)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La saisie s'automatise. La responsabilité, non. Illustration.</figcaption>
+</figure>
 
 La vérification vous appartient. Toujours. C'est vous qui validez que le document est juste, cohérent, conforme. L'outil vous fait gagner un temps considérable sur la partie mécanique — la saisie, la mise en forme, le croisement d'informations. Le jugement professionnel reste entièrement de votre ressort.
 

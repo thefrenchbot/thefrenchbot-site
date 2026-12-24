@@ -4,6 +4,7 @@ description: "Claude artefacts, Claude dans PowerPoint, Gamma : trois outils pou
 pubDate: 2026-05-18
 author: "Julian Luneau"
 tags: ["Claude", "PowerPoint", "Gamma", "Présentations", "Artefacts", "Automatisation", "TPE", "PME", "Productivité", "Commercial"]
+image: "/images/blog/presentations-ia-claude-artefacts-powerpoint-gamma/artefact-ou-powerpoint.jpg"
 ---
 
 **Un PowerPoint sans IA en 2026, c'est comme un fax en 2015.** Ça fonctionne, certes. Mais vos concurrents, eux, envoient des emails. Et pendant que vous peaufinez votre slide 12 à la main, certains expédient à leurs prospects une présentation interactive cliquable, personnalisée, aux couleurs de leur marque — générée en cinq minutes.
@@ -31,6 +32,11 @@ On va changer ça maintenant.
 ### 1. Claude + les artefacts : l'effet waouh
 
 C'est l'outil que j'utilise le plus souvent pour impressionner un prospect après un premier appel.
+
+<figure>
+  <a href="/images/blog/presentations-ia-claude-artefacts-powerpoint-gamma/transcript-vers-artefact.webp" target="_blank" rel="noopener"><img src="/images/blog/presentations-ia-claude-artefacts-powerpoint-gamma/transcript-vers-artefact.webp" alt="Illustration : De l&#x27;échange à la présentation : Transcript → Claude → Artefact → Lien client" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Il voit que vous l'avez écouté. Ça change tout. Illustration.</figcaption>
+</figure>
 
 Le principe : vous donnez à Claude le transcript de votre échange — mot par mot — et vous lui demandez de créer un **artefact**. Un artefact, c'est une mini-application web. Derrière, il y a du code. Devant, le client voit quelque chose d'interactif, de cliquable, aux couleurs de votre entreprise.
 

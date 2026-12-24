@@ -4,6 +4,7 @@ description: "Une vidéo YouTube professionnelle coûte jusqu'à 2 500€ de mon
 pubDate: 2026-04-26
 author: "Julian Luneau"
 tags: ["Claude", "Vidéo", "TPE", "PME", "Contenu", "Automatisation", "Claude Design"]
+image: "/images/blog/montage-video-ia-claude-post-production-tpe-pme/video-avant-apres.jpg"
 ---
 
 **Une vidéo YouTube de qualité professionnelle coûte en moyenne 800€ à 2 500€ de montage externalisé.** Pour un créateur de contenu TPE/PME qui publie deux fois par semaine, c'est entre 80 000€ et 250 000€ par an. Personne ne fait ça.
@@ -11,8 +12,6 @@ tags: ["Claude", "Vidéo", "TPE", "PME", "Contenu", "Automatisation", "Claude De
 Résultat : soit vous montez vous-même (5 à 8 heures par vidéo), soit vous publiez du contenu médiocre, soit vous ne publiez pas. Les trois options sont mauvaises pour votre business.
 
 Je viens de passer une semaine à tester une approche qui change cette équation.
-
-[IMAGE : Comparaison avant/après — une vidéo brute vs la même avec animations et sous-titres générés par IA]
 
 ---
 
@@ -56,7 +55,10 @@ Le workflow :
 
 L'itération est clé. Personne n'obtient une vidéo parfaite du premier coup — ni un humain, ni une IA. Mais là où un monteur humain prend 2 heures pour refaire une séquence, Claude prend 3 minutes.
 
-[IMAGE : Interface Claude Code avec Hyperframes — prompt texte à gauche, rendu vidéo à droite]
+<figure>
+  <a href="/images/blog/montage-video-ia-claude-post-production-tpe-pme/motion-video.webp" target="_blank" rel="noopener"><img src="/images/blog/montage-video-ia-claude-post-production-tpe-pme/motion-video.webp" alt="Film animé « L&#x27;IA dans votre quotidien » dans l&#x27;éditeur vidéo" width="1049" height="588" loading="lazy" decoding="async"></a>
+  <figcaption>Une séquence animée générée par IA, dans ma timeline. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ---
 
@@ -90,7 +92,10 @@ Versus externalisé : 400-600€ et 1 semaine. Le calcul est vite fait.
 
 ## Le Principe du "Goût" : Ce Que l'IA Ne Peut Pas Remplacer
 
-[IMAGE : Schéma — l'IA comme amplificateur de talent créatif, pas comme substitut]
+<figure>
+  <a href="/images/blog/montage-video-ia-claude-post-production-tpe-pme/talent-amplifie.webp" target="_blank" rel="noopener"><img src="/images/blog/montage-video-ia-claude-post-production-tpe-pme/talent-amplifie.webp" alt="Illustration : L&#x27;IA amplifie le goût. Elle ne le remplace pas. Le tri, c&#x27;est vous." width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>85 % au bout de six itérations. Les 15 % restants, c'est l'œil. Illustration.</figcaption>
+</figure>
 
 Arf. Je dois dire quelque chose d'important que beaucoup d'articles sur l'IA passent sous silence.
 
@@ -126,7 +131,10 @@ Si vous vendez des formations en ligne, la qualité de production est directemen
 
 Un témoignage brut filmé sur smartphone avec une mise en forme professionnelle (sous-titres, logo, musique d'ambiance, call-to-action final) devient un asset marketing réutilisable. Claude Design peut faire cette transformation en 30 minutes.
 
-[IMAGE : Quatre exemples de vidéos transformées par Claude Design — LinkedIn, présentation, formation, témoignage]
+<figure>
+  <a href="/images/blog/montage-video-ia-claude-post-production-tpe-pme/quatre-usages-video.webp" target="_blank" rel="noopener"><img src="/images/blog/montage-video-ia-claude-post-production-tpe-pme/quatre-usages-video.webp" alt="Illustration : liste « Quatre usages » : Vidéo LinkedIn, Présentation, Formation, Témoignage client" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un témoignage au smartphone peut devenir un vrai support. Illustration.</figcaption>
+</figure>
 
 ---
 

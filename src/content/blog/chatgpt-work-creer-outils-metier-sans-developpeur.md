@@ -4,6 +4,7 @@ description: "Découvrez comment ChatGPT Work permet de créer des applications 
 pubDate: 2026-07-10
 author: "Julian Luneau"
 tags: ["ChatGPT", "Outils internes", "No-code", "Productivité", "IA"]
+image: "/images/blog/chatgpt-work-creer-outils-metier-sans-developpeur/poste-de-pilotage.jpg"
 ---
 
 Pendant longtemps, créer une application professionnelle nécessitait de faire appel à une agence, à un développeur ou à un éditeur de logiciel.
@@ -94,6 +95,11 @@ On obtient ainsi un outil réellement adapté à l'organisation de l'entreprise.
 ## Deuxième cas d'usage : créer un simulateur pour un conseiller en gestion de patrimoine
 
 Prenons maintenant l'exemple d'un conseiller en gestion de patrimoine.
+
+<figure>
+  <a href="/images/blog/chatgpt-work-creer-outils-metier-sans-developpeur/simulateur-placement.webp" target="_blank" rel="noopener"><img src="/images/blog/chatgpt-work-creer-outils-metier-sans-developpeur/simulateur-placement.webp" alt="Illustration : graphique « Simulateur de placement » : 5 ans, 10 ans, 20 ans" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le conseiller bouge un curseur, le client comprend. Échelle fictive. Illustration.</figcaption>
+</figure>
 
 Son client souhaite investir 100 000 euros dans un placement immobilier avec une hypothèse de rendement annuel de 7 %.
 

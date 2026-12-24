@@ -1,0 +1,454 @@
+# slug~nom~gabarit|arguments (voir blog.html)
+10-plugins-claude-code-2026~plugins-claude-code~term|Claude Code|installe les 10 plugins;dépôts GitHub lus;lance la tâche;mémoire, navigateur, scraping actifs
+10-plugins-claude-code-2026~obsidian-notes-reliees~hub|brain:Obsidian|file-text:Notes;users:Clients;folder:Projets;lightbulb:Idées;history:Versions
+10-plugins-claude-code-2026~firecrawl-terminal~term|Firecrawl|récupère les tarifs de ce concurrent;structure des pages extraite;exporte en tableau;prix et contenus rangés
+10-plugins-claude-code-2026~skill-generique-vs-personnalisee~vs|Skill générique|Ton passe-partout;Format standard;À reprendre|Skill personnalisée|Votre ton;Votre format;Prête à livrer
+10-skills-claude-utilise-tous-les-jours~skills-du-quotidien~list|Mes skills Claude|Préparer un appel:Avant;Relances:Après;Devis et propositions:Vente;Brief du matin:Routine;Posts et articles:Contenu
+10-skills-claude-utilise-tous-les-jours~qualification-calendly~flow|Zéro minute de préparation|calendar:Réponses au formulaire;search:Recherche;user:Profil type;list-checks:Attentes
+10-skills-claude-utilise-tous-les-jours~mail-de-relance~mail|On en reparle ?|Bonjour Paul,;Vous vouliez avancer avant la rentrée. Où en êtes-vous ?
+10-skills-claude-utilise-tous-les-jours~brief-du-matin~list|Ma journée en revue|Appel découverte:10 h;Prospect à relancer:Aujourd'hui;Devis en attente:Suivi;Tâches du jour:Triées
+10-skills-claude-utilise-tous-les-jours~contenus-reseaux~flow|Une idée, trois formats|lightbulb:Idée ou vidéo;bot:Skill Claude;linkedin-alt:LinkedIn;image:Instagram;play:YouTube
+1000-boulangeries-portefeuille-cabinet-comptable-ia~missions-cabinet-comptable~dash|Portefeuille boulangeries|Marge;Trésorerie;Masse salariale|Benchmark sectoriel;Dashboard client;Conformité facture
+1000-boulangeries-portefeuille-cabinet-comptable-ia~six-missions~flow|Du chiffre au conseil|table:Données du portefeuille;bar-chart-3:Benchmark;shield-check:Conformité;handshake:Mission vendue
+1000-boulangeries-portefeuille-cabinet-comptable-ia~plan-trois-horizons~time|Le plan d'action en trois horizons|Urgent:Ce qui bloque la conformité;Moyen terme:Ce qui s'organise;Structurel:Ce qui change la gestion
+195000-euros-impayes-claude-30-secondes~impayes-197000-euros~num|euro|197 000 €|d'impayés qui dormaient dans un fichier|Repérés;Classés;Relancés
+195000-euros-impayes-claude-30-secondes~tresorerie-trimestrielle~dash|Trésorerie trimestrielle|Encaissements;Décaissements;Impayés:197 000 €|Creux repéré;Impayés classés;Relances prêtes
+300-pages-dommage-corporel-claude-avocat~dossier-dommage-corporel~docs|Certificats;Expertises;Courriers;Factures;PV|300 pages lues|Chronologie sourcée;18 points de vigilance;Note d'expertise
+300-pages-dommage-corporel-claude-avocat~chronologie-sourcee~time|La chronologie sourcée|Accident:Pièce source citée;Soins:Dates croisées;Expertise:Écarts signalés;Aujourd'hui:Zones à éclaircir
+300-pages-dommage-corporel-claude-avocat~points-de-vigilance~num|triangle-alert|18|points de vigilance repérés dans le dossier|Dates;Pièces manquantes;Contradictions
+300-pages-dommage-corporel-claude-avocat~note-expertise~docs|Chronologie;Vigilance;Questions|Note de préparation|Fichier modifiable;Sources citées;À relire et signer
+9-outils-ia-stack-the-french-bot-2026~stack-9-outils~hub|bot:Claude|mic:Whisper Flow;image:ChatGPT;notebook-text:NotebookLM;audio-lines:Granola;workflow:n8n;users:HubSpot
+9-outils-ia-stack-the-french-bot-2026~connexions-claude~hub|bot:Claude|audio-lines:Granola;users:HubSpot;mail:Gmail
+9-outils-ia-stack-the-french-bot-2026~notebooklm-sources-podcast~flow|NotebookLM : une source, plusieurs sorties|youtube-alt:Vidéo;notebook-text:NotebookLM;headphones:Podcast;list-checks:Quiz;file-text:Synthèse
+agent-hermes-vs-claude-verite-3-mois~agent-hermes-verdict~num|clock|3 mois|avec l'agent Hermes, tous les jours|Coûts réels;Limites;Verdict
+agent-hermes-vs-claude-verite-3-mois~architecture-agent~hub|bot:Agent|users:Sous-agents;wrench:Outils;brain:Mémoire;message-circle:Vous
+agent-hermes-vs-claude-verite-3-mois~flux-agent-crm~flow|De la donnée à l'action|database:CRM;audio-lines:Transcripts;bot:Sous-agents;list-checks:Actions
+arthur-mensch-mistral-assemblee-nationale-souverainete-ia~souverainete-ia-assemblee~icon|landmark|Deux ans pour ne pas devenir vassaux|Le message du fondateur de Mistral à l'Assemblée nationale.
+arthur-mensch-mistral-assemblee-nationale-souverainete-ia~energie-calcul-tokens~flow|De l'énergie à l'intelligence|zap:Énergie;cpu:Calcul;binary:Tokens;lightbulb:Intelligence utile
+arthur-mensch-mistral-assemblee-nationale-souverainete-ia~manager-des-agents~vs|Hier : artisan|Écrire chaque ligne;Tester à la main|Aujourd'hui : manager|Donner les spécifications;Vérifier;Recadrer
+arthur-mensch-mistral-assemblee-nationale-souverainete-ia~choisir-souverain~list|Vos trois leviers|Choisir ses outils avec une conscience souveraine:1;Manager des agents:2;Exiger des achats publics souverains:3
+auditeur-financier-economiser-20-pourcent-charges-claude~economiser-20-pourcent~num|trending-down|20 %|de charges à aller chercher chez un client|Factures;Négociation;Missions
+auditeur-financier-economiser-20-pourcent-charges-claude~factures-fournisseurs~docs|Énergie;Télécom;Assurance;Logiciels|20 factures analysées|Hausses repérées;Contrats comparés;Mail de négociation
+auditeur-financier-economiser-20-pourcent-charges-claude~tableau-de-bord-client~dash|Pilotage client|Résultat;Charges;Marge|Missions à proposer;Points d'alerte
+auditeur-financier-ia-une-nuit-deux-jours-formation~auditeur-financier-ia~icon|search-check|Une nuit pour prendre de l'avance|Quatre cas d'usage pour l'audit et la compta.
+auditeur-financier-ia-une-nuit-deux-jours-formation~balance-generale-annotee~docs|Balance;Grand livre;Notes|Analyse annotée|Variations expliquées;Anomalies pointées;Questions au client
+auditeur-financier-ia-une-nuit-deux-jours-formation~synthese-audit~dash|Synthèse d'audit|Produits;Charges;Résultat|Risques classés;Conclusions sourcées
+automatiser-emails-ia-n8n-make-live~n8n-vs-make~vs|Make|Prise en main rapide;Idéal pour comprendre;Gratuit limité|n8n|Plus puissant;Plus flexible;Pensé long terme
+automatiser-emails-ia-n8n-make-live~prompt-reponse-par-sujet~flow|Une réponse par type de demande|mail:Mail reçu;split:Sujet détecté;graduation-cap:Formation;headset:Service client;receipt:Facturation
+automatiser-emails-ia-n8n-make-live~brouillons-gmail~list|Brouillons|Demande de formation:Prêt;Question facture:Prêt;Prise de rendez-vous:Prêt
+automatiser-mails-claude-n8n~workflow-n8n-claude~flow|15 minutes de construction|calendar:Calendly;workflow:n8n;bot:Claude;mail:Gmail
+automatiser-mails-claude-n8n~calendly-vers-gmail~flow|Le workflow|calendar:Réservation;scan-text:Données extraites;mail:Brouillon;bell:Rappel avant l'appel
+automatiser-mails-claude-n8n~brouillon-rappel~mail|Notre appel de demain|Bonjour Paul,;On se parle demain à 14 h. Un empêchement ? Répondez à ce mail.
+automatiser-reponses-emails-make-guide-pratique~make-reponses-emails~flow|3 modules, 1 brouillon|inbox:Mail reçu;bot:IA;file-pen:Brouillon;check:Vous validez
+automatiser-reponses-emails-make-guide-pratique~scenario-make~flow|Le scénario Make|mail:Gmail Watch;sparkles:OpenAI;file-pen:Create a Draft
+automatiser-reponses-emails-make-guide-pratique~prompt-module-ia~chat|Rédige une réponse courte et polie à ce mail.|Variables injectées|From : l'expéditeur;Subject : l'objet;Body : le message
+automatiser-reponses-emails-make-guide-pratique~brouillons-a-valider~list|Brouillons Gmail|Demande de devis:À relire;Question client:À relire;Demande d'infos:À relire
+automatiser-ses-devis-avec-claude~devis-3-minutes~num|file-text|3 minutes|pour un devis professionnel|Vos tarifs;Votre client;Votre projet
+automatiser-ses-devis-avec-claude~devis-generique-vs-personnalise~vs|Devis générique|Aucun contexte;Prix inventés;Texte creux|Devis personnalisé|Vos tarifs;Votre client;Prêt à envoyer
+automatiser-ses-devis-avec-claude~bible-metier~docs|Tarifs;Services;Conditions;Ton|Bible métier|Mémorisée une fois;Réutilisée partout;Fini le générique
+automatiser-ses-devis-avec-claude~trois-erreurs-devis~list|Les 3 erreurs|Laisser Claude décider des prix:Non;Envoyer sans relire:Non;Attendre le prompt parfait:Non
+budget-outils-ia-300-euros-par-mois~budget-outils-ia~num|wallet|300 €|par mois d'outils IA, et 200 € économisés|ChatGPT;Claude;Canva;n8n
+budget-outils-ia-300-euros-par-mois~abonnements-dashboard~dash|Abonnements|Outils IA;Bureautique;Hébergement|Doublons repérés;Résiliations listées
+budget-outils-ia-300-euros-par-mois~tableau-abonnements~table|Quelques lignes du budget|Outil,Prix,Usage|Microsoft 365,10 €/mois,Bureautique;Hostinger,20 €/mois,Hébergement;Google One,2 €/mois,Stockage
+cgp-claude-avis-imposition-90-secondes~avis-imposition-90-secondes~num|timer|90 secondes|pour lire un avis d'imposition|TMI;Points d'alerte;Leviers
+cgp-claude-avis-imposition-90-secondes~scoring-patrimoine~list|Leviers à creuser|Assurance-vie:À étudier;PER:À étudier;Déficit foncier:À étudier;Transmission:À étudier
+cgp-claude-avis-imposition-90-secondes~deux-fenetres~vs|Fenêtre 1|Avis d'imposition;En cours|Fenêtre 2|Bilan patrimonial;Vous relisez;Livrable prêt
+chatgpt-copie-claude-skills-rien-change~skills-chatgpt-claude~vs|L'outil|ChatGPT;Claude;Le prochain|Votre process|Écrit;Transmissible;Fiable
+chatgpt-copie-claude-skills-rien-change~recette-de-cuisine~icon|chef-hat|Une skill, c'est une recette|Vos ingrédients, votre méthode, le même plat à chaque fois.
+chatgpt-copie-claude-skills-rien-change~process-documente~vs|Process flou|Skill bancale;Résultat aléatoire|Process documenté|Skill fiable;Résultat reproductible
+chatgpt-retour-bonne-nouvelle~chatgpt-claude-complementaires~vs|ChatGPT|Visuels;Codex;Intégrations|Claude|Travail de fond;Documents longs;Skills
+chatgpt-retour-bonne-nouvelle~visuels-chatgpt~flow|Du prompt au visuel|message-square:Prompt;image:ChatGPT;youtube-alt:Miniature;share-2:Réseaux
+chatgpt-retour-bonne-nouvelle~chatgpt-gmail~flow|ChatGPT branché sur vos mails|message-square:ChatGPT;plug:Connecteur;mail:Gmail;inbox:Boîte triée
+claude-apify-prospection-b2b-mails-personnalises~prospection-claude-apify~flow|Une seule interface|search:Scraping;list-checks:Scoring;pen-line:Rédaction;send:Envoi
+claude-apify-prospection-b2b-mails-personnalises~connecteurs-prospection~hub|bot:Claude|search:Apify;users:HubSpot;mail:Gmail
+claude-apify-prospection-b2b-mails-personnalises~scoring-prospects~table|Scoring des cabinets|Prospect,Priorité,Raison|Cabinet A,Haute,Beaucoup de mails;Cabinet B,Haute,Dossiers multiples;Cabinet C,Moyenne,Tâches répétitives
+claude-balance-generale-400-lignes-experts-comptables~balance-400-lignes~num|table|400 lignes|de balance générale, lues en une question|Trésorerie;Alertes;Présentation
+claude-balance-generale-400-lignes-experts-comptables~radar-tresorerie~dash|Radar de trésorerie|Banque;Créances;Dettes|Tension repérée;Embaucher en mars ?;Coûts à couper ?
+claude-balance-generale-400-lignes-experts-comptables~plaquette-en-slides~slides|Plaquette comptable|Bilan;Résultat;Enjeux;Vos chiffres, en clair
+claude-cabinet-comptable-gain-de-temps~claude-cabinet-comptable~hub|bot:Claude|table:Excel;presentation:PowerPoint;mail:Outlook;file-text:Word
+claude-cabinet-comptable-gain-de-temps~rapprochement-bancaire~vs|À la main|Ligne par ligne;À la loupe|Avec Claude|Écarts surlignés;Pièces manquantes;Nouvel onglet
+claude-cabinet-comptable-gain-de-temps~reponse-outlook~mail|Votre question sur la TVA|Bonjour,;Rien d'inquiétant. Je vous propose un appel de 15 minutes.
+claude-cabinet-comptable-gain-de-temps~temps-recupere~flow|Du temps au chiffre d'affaires|clock:Temps récupéré;briefcase:Nouvelles missions;trending-up:CA en plus
+claude-code-4-routines-pendant-que-vous-dormez~routines-claude-code~list|4 routines en production|Veille immobilière:Hebdo;Articles de blog:Auto;Préparation de rendez-vous:Avant l'appel;Assistant opérationnel:Matin
+claude-code-4-routines-pendant-que-vous-dormez~routines-connectees~hub|bot:Claude Code|calendar:Agenda;mail:Gmail;users:CRM;folder:Drive
+claude-code-4-routines-pendant-que-vous-dormez~synthese-operationnelle~list|Synthèse du matin|Priorité du jour:1;Relance client:2;Temps estimé corrigé:3
+claude-code-4-routines-pendant-que-vous-dormez~creer-une-routine~flow|Créer sa routine|settings:Section Routines;cloud:À distance;pen-line:Prompt;calendar-clock:Horaire;plug:Outils
+claude-code-creer-site-internet-verite-sans-filtre~site-genere-claude-code~site|votre-site.fr|Votre site, en ligne|Généré, relu, déployé.
+claude-code-creer-site-internet-verite-sans-filtre~questionnaire-interactif~flow|Le questionnaire interactif|list-checks:Questions;calculator:Calcul;user-check:Résultat personnalisé;calendar:Rendez-vous
+claude-code-creer-site-internet-verite-sans-filtre~historique-versions~time|Revenir en arrière en trois clics|21 mai:Version stable;23 mai:Une modification casse tout;Retour:La version du 21 est de nouveau en ligne
+claude-code-pour-non-developpeurs~claude-code-sans-developpeur~icon|terminal|Zéro ligne de code|Vous décrivez la tâche. Claude Code s'en charge.
+claude-code-pour-non-developpeurs~tache-en-cours~term|Claude Code|renomme ces factures par date et client;fichiers renommés;range-les par année;dossiers créés
+claude-code-pour-non-developpeurs~parler-executer-recuperer~flow|Trois temps|mic:Vous parlez;bot:Claude Code exécute;folder-check:Vous récupérez
+claude-code-pour-non-developpeurs~dialogue-correction~phone|Claude Code|u:Regroupe mes tableaux en un seul.;b:Fait. Trois colonnes ne correspondent pas.;u:Garde celles du premier fichier.;b:Corrigé. Le fichier est prêt.
+claude-code-routines-automatisation-travail-administratif~routine-veille~flow|La routine de veille|calendar-clock:Chaque semaine;search:Annonces;filter:Vos critères;mail:Synthèse
+claude-code-routines-automatisation-travail-administratif~application-pas-navigateur~vs|Navigateur|Chat seulement;Pas de routines|Application|Chat;Cowork;Claude Code et routines
+claude-code-routines-automatisation-travail-administratif~briefing-matinal~list|Briefing du matin|Formation de 14 h annulée:À reprogrammer;Relance client:Avant 12 h;Note de frais:Vendredi
+claude-code-routines-automatisation-travail-administratif~choix-du-modele~vs|Routine légère|Modèle de base;Moins cher|Tâche complexe|Claude Opus;Analyse en profondeur
+claude-connecteurs-mails-banque-crm~claude-au-centre~hub|bot:Claude|mail:Outlook;landmark:Qonto;users:HubSpot;hash:Slack;calendar:Agenda
+claude-connecteurs-mails-banque-crm~brouillon-relance~mail|Votre règlement|Bonjour,;Sauf erreur, votre facture reste en attente. Un souci de votre côté ?
+claude-connecteurs-mails-banque-crm~visio-vers-crm~flow|De la visio à la relance|video:Visio;audio-lines:Transcript;users:HubSpot à jour;calendar-clock:Relance J+7
+claude-connecteurs-mails-banque-crm~empiler-ou-organiser~vs|Empiler les outils|Vingt connecteurs;Belle démo;Personne ne s'en sert|Organiser un process|Un cas d'usage;Utilisé chaque jour;Du temps gagné
+claude-cowork-ranger-dossiers-automatiquement~cowork-range-dossiers~num|folder-check|37 fichiers|triés, renommés, classés en deux minutes|Sans souris;Sans macro
+claude-cowork-ranger-dossiers-automatiquement~dossier-en-cours~docs|Scan_001;Facture;Doc final v3;IMG_204|Dossier rangé|Noms clairs;Sous-dossiers;Rien de supprimé sans accord
+claude-dans-excel-fonctionnalite-sous-estimee-2025~claude-dans-excel~dash|Bilan dans Excel|Immobilisations;Stocks;Trésorerie|Panneau Claude ouvert;Graphiques générés
+claude-dans-excel-fonctionnalite-sous-estimee-2025~actifs-immobilises~bars|Ce que le graphique montre|Constructions:78:;Matériel:52:;Véhicules:30:;Logiciels:18:
+claude-dans-excel-fonctionnalite-sous-estimee-2025~dossier-bancaire~docs|Loyers;Charges;Emprunt;Travaux|Dossier bancaire|Tableau rempli;Calculs faits;Prêt à présenter
+claude-dans-excel-fonctionnalite-sous-estimee-2025~dictee-dans-excel~wave|« Ajoute une colonne avec la marge »|Excel|Colonne créée;Formule écrite;Tableau à jour
+claude-dans-office-gmail-revolution~claude-powerpoint~slides|PowerPoint|Titre;Plan;Chiffres;Votre présentation
+claude-dans-office-gmail-revolution~slide-charte~vs|Sans contraintes|Générique;Couleurs au hasard|Avec des contraintes|Votre charte;Votre ton;Un message par slide
+claude-dans-office-gmail-revolution~brouillons-relance-gmail~list|Brouillons de relance|Dossier en attente:Il y a 10 jours;Pièce manquante:À demander;Devis sans réponse:À relancer
+claude-design-charte-graphique-plaquette-immobilier~charte-extraite~flow|Une adresse, une charte|link:URL du site;image:Logo;palette:Palette extraite;book-open:Plaquette
+claude-design-charte-graphique-plaquette-immobilier~design-system-luxe~list|Design system extrait|Palette de couleurs:Or, noir, blanc;Typographies:Repérées;Logo:Placé;Ton:Haut de gamme
+claude-design-charte-graphique-plaquette-immobilier~plaquette-villa~site|Plaquette commerciale|Habiter la lumière|Une villa, une accroche, une charte respectée.|Voir les lots
+claude-design-ecosysteme-anthropic-tpe-pme~claude-design-landing~site|Claude Design|Votre page, depuis une phrase|Prompt à gauche, résultat à droite.|Modifier
+claude-design-ecosysteme-anthropic-tpe-pme~cerveau-decentralise~hub|brain:Vos données|bot:Claude;message-square:ChatGPT;sparkles:Gemini;hard-drive:Stockage local
+claude-design-ecosysteme-anthropic-tpe-pme~edition-visuelle~list|Réglages visuels|Taille du titre:Curseur;Couleurs:Palette;Espacement:Curseur
+claude-design-ecosysteme-anthropic-tpe-pme~agent-claude-connecte~hub|bot:Agent Claude|mail:Gmail;calendar:Calendar;send:Telegram
+claude-design-ecosysteme-anthropic-tpe-pme~design-vers-site-en-ligne~flow|Du dessin au site en ligne|palette:Claude Design;terminal:Claude Code;git-branch:GitHub;cloud:Netlify;globe:En ligne
+claude-design-figma-bourse~claude-design-figma~num|trending-down|- 7 %|l'action Figma, au lendemain de Claude Design|17 avril 2026
+claude-design-figma-bourse~pitch-deck~slides|Pitch deck|Problème;Solution;Marché;Votre offre
+claude-design-figma-bourse~idee-vers-production~flow|Chacun sa place|lightbulb:Idée;palette:Claude Design;figma-alt:Figma;rocket:Production
+claude-design-plaquette-immobilier-luxe~plaquette-11-minutes~num|timer|11 minutes|pour une plaquette immobilière haut de gamme|Charte;Photos;Export
+claude-design-plaquette-immobilier-luxe~export-powerpoint~flow|Vous sortez avec un fichier à vous|palette:Claude Design;file-down:Export;presentation:PowerPoint;pencil:Retouches
+claude-design-plaquette-immobilier-luxe~anomalies-excel~table|Onglet Anomalies|Ligne,Constat,Action|Ligne 12,Doublon,À vérifier;Ligne 48,Date manquante,À compléter;Ligne 73,Montant inversé,À corriger
+claude-design-plaquette-immobilier-luxe~document-interactif~site|Support interactif|Un support qu'on parcourt|Au lieu d'un PDF de 40 pages.|Commencer
+claude-design-system-outils-clients-concurrents~design-systeme-10-minutes~num|palette|10 minutes|pour un design système complet|Couleurs;Typographies;Composants
+claude-design-system-outils-clients-concurrents~identite-de-marque~flow|Une identité, tous les supports|palette:Charte en mémoire;code:HTML;file-text:PDF;badge-check:Cohérence
+claude-design-system-outils-clients-concurrents~simulateur-promoteur~dash|Simulateur de financement|Prix du lot;Apport;Mensualité|Calcul en direct;Lot choisi;Contact pris
+claude-design-system-outils-clients-concurrents~plan-contenu-4-semaines~time|Plan de contenu|Semaine 1:Annonces;Semaine 2:Page de vente;Semaine 3:Tests;Semaine 4:Bilan
+claude-expertise-comptable-6-cas-usage~six-cas-usage-comptables~list|6 cas d'usage au cabinet|Excel à la voix:1;Réponse fiscale sourcée:2;Tableau de bord client:3;Process en automatisation:4;Mail client:5;Word et Outlook:6
+claude-expertise-comptable-6-cas-usage~excel-a-la-voix~wave|« Fais-moi un graphique des charges »|Excel|Panneau Claude ouvert;Graphique créé;Aucune formule tapée
+claude-expertise-comptable-6-cas-usage~synthese-fiscale-vehicules~table|Fiscalité par véhicule|Véhicule,Lecture,Source|Électrique,Favorable,Citée;Hybride,À étudier,Citée;Thermique,Défavorable,Citée
+claude-fable-5-anthropic-personne-pret~claude-fable-5~icon|rocket|Claude Fable 5|Le premier modèle Mythos ouvert à tous.
+claude-fable-5-anthropic-personne-pret~benchmark-fable-5~bars|SWE-Bench Pro|Opus 4.8:69:69,2 %;Fable 5:80:80,3 %
+claude-fable-5-anthropic-personne-pret~taches-longues~vs|Tâche courte|Écart faible;Un modèle léger suffit|Tâche longue|L'écart se creuse;Fable 5 prend l'avantage
+claude-fable-5-chatgpt-astra-6-test-application-metier~fable-5-vs-astra-6~vs|ChatGPT Astra 6|Interface soignée;Fiches lisibles|Claude Fable 5|Logique solide;Budget à surveiller;Même test
+claude-fable-5-chatgpt-astra-6-test-application-metier~mythe-une-phrase-une-app~vs|La vidéo virale|Une phrase;30 secondes;Une appli|Le terrain|Des allers-retours;Des tests;Des corrections
+claude-fable-5-chatgpt-astra-6-test-application-metier~carnet-materiel-geometre~list|Carnet de matériel|Station totale:À contrôler;Récepteur GNSS:En service;Trépied:En service
+claude-fable-5-chatgpt-astra-6-test-application-metier~28-euros~num|receipt-euro|28 €|dépensés sur une seule session|Fable 5;Pilotage commercial
+claude-fable-5-chatgpt-astra-6-test-application-metier~descente-de-modele~flow|Descendre en gamme, au bon moment|brain:Fable 5 pour la logique;check:Système stable;feather:Modèle léger;wallet:Facture allégée
+claude-legifrance-audit-jurisprudence-avocat~audit-prudhommes~docs|Contrat;Avertissement;Mails;Lettre|Audit du dossier|Chronologie sourcée;Faute ou insuffisance;Jurisprudence vérifiée
+claude-legifrance-audit-jurisprudence-avocat~huit-pieces~num|files|8 pièces|lues une par une, chaque ligne sourcée|Aucune invention;Aucun raccourci
+claude-legifrance-audit-jurisprudence-avocat~faute-ou-insuffisance~vs|Insuffisance professionnelle|Ne sait pas faire;Sans intention|Faute disciplinaire|Ne veut pas faire;Volontaire;Sanction possible
+claude-microsoft-365-outlook-excel-powerpoint~claude-panneau-outlook~hub|bot:Claude|mail:Outlook;table:Excel;presentation:PowerPoint;file-text:Word
+claude-microsoft-365-outlook-excel-powerpoint~repartition-ventes~dash|Répartition des ventes|Région;Produit;Mois|Tableau reformaté;Traduit si besoin;Mail prêt
+claude-microsoft-365-outlook-excel-powerpoint~slide-charte-respectee~slides|Offre commerciale|Contexte;Besoin;Objections;Votre réponse
+claude-microsoft-365-outlook-excel-powerpoint~session-pratique~flow|Former pour de vrai|folder-open:Leurs fichiers;circle-help:Leurs problèmes;users:Session pratique;check:Usage réel
+claude-opus-4-8-ce-que-personne-ne-vous-dit~opus-4-8-effort~num|gauge|6 semaines|pour rendre Opus 4.7 obsolète|Effort réglable;Fiabilité
+claude-opus-4-8-ce-que-personne-ne-vous-dit~niveaux-effort~bars|L'effort se règle|Question simple:25:Bas;Rédaction:50:Moyen;Analyse:75:Élevé;Dossier complexe:100:Maximal
+claude-opus-4-8-ce-que-personne-ne-vous-dit~jauge-utilisation~bars|Votre jauge de la semaine|Lundi:20:Tranquille;Mercredi:80:Alerte
+claude-opus-chatgpt-image-concurrents-signent-avec-ia~page-de-vente-opus~site|votre-offre.fr|Une page de vente en une matinée|Sections, appel à l'action, prise de rendez-vous.
+claude-opus-chatgpt-image-concurrents-signent-avec-ia~projet-client~list|Projet client|Compte-rendu du dernier échange:Lu;Points traités:Listés;Reste à faire:Résumé
+claude-opus-chatgpt-image-concurrents-signent-avec-ia~projection-epargne~bars|Projection d'épargne|5 ans:30:;10 ans:55:;20 ans:95:
+claude-opus-chatgpt-image-concurrents-signent-avec-ia~flyer-artisan~site|Flyer|Plombier-chauffagiste|Déplacement rapide, disponible le week-end.|Appeler
+claude-rapport-annuel-300-pages-expert-comptable~rapport-300-pages~num|book-open|300 pages|de rapport annuel, passées au crible|Consolidation;TVA;Analyse
+claude-rapport-annuel-300-pages-expert-comptable~balance-analysee~docs|Filiale A;Filiale B;Holding|Consolidation|Comptes agrégés;Flux internes repérés;Écarts listés
+claude-record-skill-fonctionnalite-plante~record-skill~icon|monitor-play|Filmer plutôt qu'expliquer|La promesse de Record Skill. Et son écran noir.
+claude-record-skill-fonctionnalite-plante~enregistrer-competence~flow|La promesse|video:Vous filmez;bot:Claude observe;puzzle:Skill créée;repeat:Tâche répétée
+claude-record-skill-fonctionnalite-plante~prompt-ou-demonstration~vs|Prompt écrit|Du temps;De la rigueur;De la reformulation|Démonstration filmée|Vous montrez;Claude observe;Vous corrigez
+claude-vs-chatgpt-mauvaise-question~claude-ou-chatgpt~vs|La mauvaise question|Quel outil choisir ?|La bonne|Quelle tâche ?;Quel process ?;Quel gain ?
+claude-vs-chatgpt-mauvaise-question~skill-en-action~flow|Une skill en action|file-text:Votre méthode;puzzle:Skill;message-square:Nouveau sujet;badge-check:Même qualité
+connecteurs-claude-une-seule-interface-tous-vos-outils~une-seule-interface~vs|Avant|7 outils;4 onglets;Copier-coller|Maintenant|Une question;Une réponse;Une interface
+connecteurs-claude-une-seule-interface-tous-vos-outils~connecteurs-actifs~list|Connecteurs|HubSpot:Connecté;Gmail:Connecté;Calendly:Connecté;Airtable:Connecté
+connecteurs-claude-une-seule-interface-tous-vos-outils~croisement-donnees~hub|bot:Claude|users:HubSpot;mail:Gmail;calendar:Calendly;table:Airtable
+connecteurs-claude-une-seule-interface-tous-vos-outils~connecteurs-metier~list|Connecteurs métier|Pennylane:Comptabilité;Pappers:Info légale;Data Gouv:Données publiques
+connecteurs-mcp-finance-mode-conversation~mcp-mode-conversation~icon|plug|Vos outils parlent à Claude|Mail, calendrier, CRM, compta : une seule conversation.
+connecteurs-mcp-finance-mode-conversation~schema-mcp~hub|bot:Claude|mail:Gmail;calendar:Calendly;calculator:Pennylane;landmark:Qonto;users:HubSpot
+copilot-10-euros-echec-test~copilot-10-euros~num|circle-x|10 €|et deux heures de galère avec Copilot|Bouton grisé;Licence;Échec
+copilot-10-euros-echec-test~claude-travaille-copilot-bloque~vs|Copilot|Payé;Indisponible|Claude|Présentation en cours;Propre;Structurée
+copilot-microsoft-test-terrain-bugs-calcul~bug-calcul-copilot~num|triangle-alert|36 = 36 ?|36 ventes par vendeur, pour un total de 36|Excel;Copilot;Bug
+copilot-microsoft-test-terrain-bugs-calcul~slides-copilot~slides|PowerPoint|Demande;Précision;Charte;Résultat correct
+copilot-microsoft-test-terrain-bugs-calcul~relecture-contrat~list|Relecture du contrat|Clause imprécise:Repérée;Incohérence:Repérée;Commentaires internes:Oubliés dans le document
+creer-site-internet-claude-code-vercel~site-vercel-en-ligne~site|mon-site.vercel.app|En ligne en moins d'une heure|FAQ, appel à l'action, calendrier.
+creer-site-internet-claude-code-vercel~trois-modes-claude~flow|Les trois modes|message-square:Chat;folder-open:Cowork;terminal:Code
+creer-site-internet-claude-code-vercel~competence-humaine~list|Ce qui compte vraiment|Dire clairement ce que vous voulez:1;Itérer vite avec l'agent:2;Reconnaître un bon résultat:3
+expert-comptable-facturation-electronique-ia~audit-balance-dashboard~vs|Balance Excel|Des lignes;Des codes;Du brouillard|Dashboard d'audit|Rouge : urgent;Orange : à voir;Jaune : à suivre
+expert-comptable-facturation-electronique-ia~anomalies-code-couleur~table|Anomalies relevées|Point,Niveau,Suite|Mention absente,Rouge,Corriger;Compte à justifier,Orange,Questionner;Libellé flou,Jaune,Suivre
+expert-comptable-facturation-electronique-ia~reponse-client-outlook~mail|Facturation électronique|Bonjour,;Voici ce qui change pour vous, et ce que nous faisons.
+experts-comptables-ia-rentree-2026-survie~rentree-2026-comptables~time|La rentrée du cabinet|Excel:Claude installé dedans;FEC:Analyse automatisée;Contrats:Fournisseurs relus;Dashboard:Le client comprend
+experts-comptables-ia-rentree-2026-survie~metier-expose~icon|monitor|Le métier le plus exposé|Des chiffres, des règles, de la répétition : l'IA adore.
+fable-5-modele-puissant-bride-hors-de-prix~fable-5-prix~num|coins|50 $|le million de tokens en sortie|10 $ en entrée;Fable 5
+fable-5-modele-puissant-bride-hors-de-prix~prix-fable-5~bars|Fable 5, par million de tokens|Entrée:20:10 $;Sortie:100:50 $
+fin-baby-sitting-ia-goal-claude-code~goal-claude-code~term|Claude Code|/goal 30 prospects qualifiés, sans doublon;travail en cours;condition atteinte ?;oui, je m'arrête
+fin-baby-sitting-ia-goal-claude-code~executant-evaluateur~flow|La boucle|bot:Agent exécutant;file-text:Résultat;scale:Agent évaluateur;repeat:Encore un tour;check:Terminé
+fin-baby-sitting-ia-goal-claude-code~fichiers-generes~list|Téléchargements|prospects.md:Créé;scoring.md:Créé;synthese.md:Créé
+geometre-expert-ia-trois-cas-usage-concrets~geometre-trois-cas~list|Cabinet de géomètre|Division de terrain:Cadrer;Retour terrain:Structurer;Bornage contradictoire:Reproduire
+geometre-expert-ia-trois-cas-usage-concrets~division-de-terrain~docs|Demande client;Plan cadastral;Adresse|Demande cadrée|Parcelle identifiée;Questions au client;Points à vérifier
+geometre-expert-ia-trois-cas-usage-concrets~notes-vers-compte-rendu~flow|Du terrain au bureau|mic:Notes vocales;bot:Claude;file-text:Compte-rendu;check:Relecture
+gpt-5-6-openai-artillerie-lourde-faut-il-paniquer~sol-terra-luna~flow|La nouvelle gamme OpenAI|sun:Sol;globe:Terra;moon:Luna;briefcase:ChatGPT Work
+gpt-5-6-openai-artillerie-lourde-faut-il-paniquer~openai-rattrape~icon|repeat|Expliqué une fois, reproduit en masse|Le principe des skills. OpenAI rattrape.
+gpt-5-6-openai-artillerie-lourde-faut-il-paniquer~dependance-ou-resilience~vs|Un seul outil|Hausse de tarif;Bug;Bloqué|Un process à vous|Outil remplaçable;Méthode écrite;Vous continuez
+hermes-agent-ia-mails-telegram-local~hermes-telegram~phone|Hermes|u:Résume mes mails du jour.;b:Trois à traiter, dont un urgent.;u:Prépare une réponse.;b:Brouillon prêt.
+hermes-agent-ia-mails-telegram-local~hermes-memoire~phone|Hermes|u:Mémorise que je fais des formations sur l'IA.;b:Mémorisé.
+hermes-agent-ia-mails-telegram-local~securite-agent~list|Hygiène de base|Clés API dans le chat:Jamais;Clés dans un document partagé:Jamais;Environnement sécurisé:Toujours
+ia-directeur-strategie-pas-stagiaire~ia-directeur-strategie~vs|Mode stagiaire|Résume;Reformule|Mode directeur|Contredit;Repère les trous;Prépare la décision
+ia-directeur-strategie-pas-stagiaire~comite-de-pilotage~dash|Comité de pilotage|Planning;Budget;Risques|Contradiction repérée;Question à poser
+ia-directeur-strategie-pas-stagiaire~prevu-vs-realite~table|Prévu contre réalité|Sujet,Prévu,Constat|Planning,Tenu,En retard;Conduite du changement,Accélérée,Aucun budget;Livrables,Validés,À confirmer
+ia-memoire-poisson-rouge-second-cerveau~second-cerveau~hub|brain:Second cerveau|file-text:Notes;users:Clients;folder:Projets;bot:Claude
+ia-memoire-poisson-rouge-second-cerveau~obsidian-claude~flow|De la note à la réponse|globe:Web Clipper;file-text:Notes Obsidian;bot:Claude;lightbulb:Réponse avec contexte
+ia-memoire-poisson-rouge-second-cerveau~notes-connectees~hub|lightbulb:Une idée|calendar:Il y a 6 mois;users:Un client;book-open:Une lecture;folder:Un projet
+ia-memoire-poisson-rouge-second-cerveau~arborescence-obsidian~list|Coffre Obsidian|Clients:Dossier;Offres:Dossier;Méthodes:Dossier;Idées:Dossier
+ia-rh-6-cas-usage-recrutement-moins-cher~ia-rh-recrutement~list|Recrutement|Fiche de poste:1;Matrice de compétences:2;Entretien structuré:3
+ia-rh-6-cas-usage-recrutement-moins-cher~fiche-de-poste~flow|D'une demande brouillonne à une fiche claire|message-square:Demande du manager;circle-help:Questions;file-text:Fiche de poste
+ia-rh-6-cas-usage-recrutement-moins-cher~matrice-competences~table|Matrice anonymisée|Critère,Candidat A,Candidat B|Expérience,Oui,Partielle;Outils,Partiel,Oui;Management,À creuser,Oui
+ia-tue-pige-immobilier-machine-mandats~machine-a-mandats~flow|Un dossier, une machine à mandats|folder:Dossier brut;bot:IA;house:Annonce;globe:Site local;users:Acquéreurs
+ia-tue-pige-immobilier-machine-mandats~site-immobilier-local~site|immobilier-local.fr|Votre ville, votre référence|Annonces, conseils et FAQ locale.|Estimer mon bien
+ia-tue-pige-immobilier-machine-mandats~dossier-vers-contenus~flow|Tout part du même dossier|folder-open:Dossier;file-text:Annonce;globe:Mini-site;share-2:Contenus;handshake:Matching
+make-zapier-n8n-lequel-choisir~make-zapier-n8n~hub|workflow:Votre process|zap:Zapier;shapes:Make;server:n8n
+make-zapier-n8n-lequel-choisir~flux-zapier~flow|Zapier : simple et direct|calendar:Calendly;users:CRM;mail:Mail
+make-zapier-n8n-lequel-choisir~scenario-make-conditions~flow|Make : des conditions, des étapes|inbox:Entrée;split:Condition;shuffle:Transformation;database:Données;send:Sortie
+make-zapier-n8n-lequel-choisir~quel-outil-choisir~bars|Mon verdict de terrain|n8n:5:5 %;Zapier:15:15 %;Make:80:80 %
+manager-bruit-ia-structurer-decider~manager-bruit~vs|Le bruit|Notifications;Mails;Réunions|Le signal|Trois priorités;Un plan;Une décision
+manager-bruit-ia-structurer-decider~board-commercial~dash|Board commercial|Pipeline;Relances;Signatures|Plan par commercial;Deals bloqués repérés
+manager-bruit-ia-structurer-decider~retours-formation~flow|Des avis à l'action|message-square:Retours clients;layers:Thèmes;list-checks:Priorités;graduation-cap:Offre ajustée
+managers-submerges-ia-reporting~maintenance-avant-apres~vs|Avant|Demandes en vrac;Tri à la main;Retard|Après|Classées;Priorisées;Planifiées
+managers-submerges-ia-reporting~reunion-au-livrable~flow|De la réunion au livrable|mic:Audio;audio-lines:Transcript;bot:Claude;mail:Mail;calendar-check:Tâches
+managers-submerges-ia-reporting~demandes-intervention~list|Demandes d'intervention|Fuite d'eau:Urgent;Ascenseur bruyant:À planifier;Ampoule du hall:Courant
+managers-submerges-ia-reporting~claude-copilot-chatgpt~vs|Le réflexe|Prendre l'outil déjà installé|La méthode|Partir de la tâche;Vérifier la sécurité;Tester sur un vrai cas
+managers-submerges-ia-reporting~former-les-equipes~time|Monter en compétence|Session 1:Les bases, sur vos cas;Pratique:Vos documents;Session 2:Vos automatisations
+metre-chantier-ia-btp-excel-claude~metre-excel~plan|Métré Excel|Surfaces par pièce;Quantités;Plan;Budget
+metre-chantier-ia-btp-excel-claude~quantites-materiaux~table|Quantités de matériaux|Pièce,Matériau,Unité|Séjour,Peinture,m²;Salle de bains,Carrelage,m²;Chambre,Placo,m²
+metre-chantier-ia-btp-excel-claude~chantier-renovation-excel~docs|Plan;Métrés;Matériaux;Budget|Dossier chantier|Fichier structuré;Plan de financement;À relire avant envoi
+montage-video-ia-claude-post-production-tpe-pme~video-avant-apres~vs|Vidéo brute|Sans titres;Sans rythme|Vidéo habillée|Animations;Sous-titres;Appel à l'action
+montage-video-ia-claude-post-production-tpe-pme~talent-amplifie~icon|sparkles|L'IA amplifie le goût|Elle ne le remplace pas. Le tri, c'est vous.
+montage-video-ia-claude-post-production-tpe-pme~quatre-usages-video~list|Quatre usages|Vidéo LinkedIn:Accroche;Présentation:Animée;Formation:Habillée;Témoignage client:Recyclé
+notebooklm-claude-duo-workflow-gain-temps~notebooklm-claude-duo~flow|1 h 22 de vidéo, 20 minutes devant moi|youtube-alt:Vidéo;notebook-text:NotebookLM;bot:Claude;pen-line:Article
+notebooklm-claude-duo-workflow-gain-temps~carte-mentale-audition~hub|landmark:L'audition|zap:Énergie;cloud:Cloud;cpu:Modèles;flag:Souveraineté
+notebooklm-claude-duo-workflow-gain-temps~tableau-synthese~table|Ce que chaque outil fait le mieux|Étape,Outil,Sortie|Digérer,NotebookLM,Synthèse;Vérifier,NotebookLM,Quiz;Rédiger,Claude,Article
+notebooklm-outil-gratuit-google-connecter-claude~notebooklm-sources~docs|Plaquettes;Grilles;Audits;Fiches|NotebookLM|Vos documents;Vos réponses;Rien d'inventé ailleurs
+notebooklm-outil-gratuit-google-connecter-claude~infographie-projet-immobilier~dash|Projet immobilier|Prix d'achat;Travaux;Énergie|Budget lisible;Objectif énergétique;Trente secondes
+notebooklm-outil-gratuit-google-connecter-claude~base-commerciale~chat|Quelles sont les gammes et les tarifs ?|Réponse sourcée|Gammes listées;Tarifs associés;Source citée
+notebooklm-outil-gratuit-google-connecter-claude~notebooklm-connecte-claude~hub|bot:Claude|mail:Gmail;hard-drive:Drive;calendar:Agenda;notebook-text:NotebookLM
+notebooklm-outil-gratuit-google-remplace-abonnements~notebooklm-remplace-consultants~icon|notebook-text|L'outil gratuit que personne n'ouvre|Vos sources, vos questions, vos réponses.
+notebooklm-outil-gratuit-google-remplace-abonnements~chat-notebooklm-vente~phone|NotebookLM|u:Que retenir de cette formation vente ?;b:Trois points clés, avec les passages sources.;u:Fais-moi un quiz.;b:Dix questions prêtes.
+notebooklm-outil-gratuit-google-remplace-abonnements~pipeline-contenu~flow|Une vidéo, plusieurs contenus|video:Vidéo;audio-lines:Audio;file-text:Transcript;newspaper:Article;linkedin-alt:Post
+notebooklm-outil-gratuit-google-remplace-abonnements~podcast-notebooklm~wave|Deux voix, votre sujet|Podcast audio|Généré depuis vos sources;À écouter en voiture;Gratuit
+outil-ia-emails-prospects-sans-coder~application-emails-prospects~flow|Un outil qui collecte vos prospects|list-checks:Questionnaire;gauge:Score;mail:E-mail laissé;phone:Vous rappelez
+outil-ia-emails-prospects-sans-coder~radar-patrimoine~bars|Radar patrimoine|Épargne:70:;Fiscalité:45:;Retraite:30:;Transmission:55:
+outil-ia-emails-prospects-sans-coder~prompt-application~term|Claude Code|crée un questionnaire patrimoine avec un score;formulaire créé;ajoute la collecte d'e-mail;application prête à tester
+outils-ia-que-jutilise-vraiment~outils-ia-quotidien~vs|47 outils|Testés;Payés;Oubliés|3 à 5 outils|Choisis;Maîtrisés;Ouverts chaque matin
+outils-ia-que-jutilise-vraiment~livrable-artefact~slides|Livrable client|Contexte;Constat;Plan;Aux couleurs de la marque
+outils-ia-que-jutilise-vraiment~miniature-canva~flow|La miniature|lightbulb:Idée;image:Visuel;layout-template:Canva;youtube-alt:Miniature
+proposition-commerciale-ia-5-minutes~generateur-propales~num|file-text|5 minutes|pour une proposition commerciale|Notes;Charte;Client
+proposition-commerciale-ia-5-minutes~notes-vers-constat~vs|Notes brutes|Phrases en vrac;Abréviations|Bloc constat|Texte structuré;Les mots du client;Prêt à envoyer
+proposition-commerciale-ia-5-minutes~proposition-simulateur~dash|Proposition courtier|Montant;Durée;Mensualité|Simulateur intégré;Scénarios comparés;Lien à partager
+proposition-commerciale-ia-5-minutes~ou-vont-vos-donnees~flow|Où partent vos données ?|bot:Votre outil;globe:États-Unis;landmark:France;hard-drive:En local
+quatre-employes-ia-piloter-entreprise-quota-grille~quatre-agents-ia~hub|bot:Orchestrateur|megaphone:Marketing;handshake:Commercial;user-check:RH;settings:Opérations
+quatre-employes-ia-piloter-entreprise-quota-grille~quota-epuise~num|battery-low|Quota atteint|ce que les démos ne montrent jamais|Agents gourmands;Pause forcée
+quatre-employes-ia-piloter-entreprise-quota-grille~orchestrateur-central~flow|Un objectif, quatre exécutants|target:Objectif;bot:Orchestrateur;users:Quatre agents;list-checks:Plan d'action
+quatre-outils-ia-indispensables-tpe-pme~quatre-outils-tpe~hub|user:Vous|image:ChatGPT;notebook-text:NotebookLM;bot:Claude;mic:Whisperflow
+quatre-outils-ia-indispensables-tpe-pme~mp3-vers-compte-rendu~flow|De l'audio au mail d'équipe|mic:MP3;notebook-text:NotebookLM;file-text:Compte-rendu;mail:Mail et actions
+quatre-outils-ia-indispensables-tpe-pme~routine-connectee~hub|calendar-clock:Routine|mail:Mails;calendar:Agenda;users:CRM;audio-lines:Réunions
+scrapper-google-maps-claude-firecrawl-28-prospects~boring-businesses~list|Les business ennuyeux|Conciergerie:Local;Aide aux seniors:Local;Climatisation:Local;Artisanat:Local
+scrapper-google-maps-claude-firecrawl-28-prospects~connecteur-firecrawl~hub|bot:Claude|flame:Firecrawl;calculator:Pennylane;notebook-text:NotebookLM
+scrapper-google-maps-claude-firecrawl-28-prospects~28-structures~map|28 structures|Nom et adresse;Téléphone;E-mail;Site web
+second-cerveau-ia-independance-outils~limite-ia~num|battery-warning|25 %|du quota avalé dès la première requête|Et si l'outil tombe ?
+second-cerveau-ia-independance-outils~trois-modules~hub|brain:Second cerveau|user:Qui vous êtes;briefcase:Votre activité;sparkles:Votre style
+second-cerveau-ia-independance-outils~vault-obsidian~list|Mise à jour de la semaine|Nouveau client important:Ajouté;Nouvelle offre:Ajoutée;Changement interne:Noté
+skills-claude-prompt-repetitif-automatisation~skills-prompt-repetitif~vs|Prompt répété|Copier;Coller;Recommencer|Skill|Écrite une fois;Même ton;Même format
+skills-claude-prompt-repetitif-automatisation~prompt-skill-automatisation~flow|Le chemin|message-square:Prompt;puzzle:Skill;repeat:Automatisation
+skills-claude-prompt-repetitif-automatisation~blog-automatise~site|thefrenchbot.com/blog|Le blog se remplit|Un rythme tenu, une voix intacte.|Lire l'article
+skills-claude-prompt-repetitif-automatisation~createur-de-skill~flow|Créer une skill|circle-help:Il vous interroge;file-text:Il écrit;flask-conical:Vous testez;check:Vous validez
+vous-brulez-vos-tokens-claude-sans-le-savoir~tokens-claude~num|flame|10 minutes|pour arrêter de brûler vos tokens|Conversations courtes;Outils coupés;Projets
+vous-brulez-vos-tokens-claude-sans-le-savoir~outils-desactives~list|Outils|Recherche web:Désactivée;Réflexion étendue:Désactivée;Connecteurs:À la demande
+vous-brulez-vos-tokens-claude-sans-le-savoir~projets-documents~hub|folder:Projet|table:Grille tarifaire;scale:Textes de référence;file-text:Modèles;message-square:Conversations
+whisperflow-speech-to-text-3-fois-plus-vite~whisperflow-voix-texte~wave|« Réponds-lui que c'est d'accord pour mardi »|Texte prêt|Sans hésitations;Ponctué;Votre style
+whisperflow-speech-to-text-3-fois-plus-vite~dictee-gmail~mail|C'est d'accord pour mardi|Bonjour Paul,;Mardi me convient. Je vous envoie l'invitation.
+3-sites-internet-une-apres-midi-sans-coder-tpe~trois-sites-une-apres-midi~site|plombier-dijon.fr|Trois sites, une après-midi|10 € le nom de domaine. Zéro ligne de code.|Appeler
+3-sites-internet-une-apres-midi-sans-coder-tpe~parler-questions-construction~flow|Comment ça s'est passé|mic:Je parle;circle-help:Il questionne;hammer:Il construit;globe:En ligne
+30-prospects-qualifies-10-minutes-zero-excel~30-prospects-10-minutes~map|30 prospects|Trouvés;Qualifiés;Mail personnalisé
+30-prospects-qualifies-10-minutes-zero-excel~de-la-liste-au-brouillon~flow|Dix minutes, quatre étapes|search:Apify;list-checks:Qualification;pen-line:Mail personnalisé;file-pen:Brouillon Gmail
+32-documents-btp-claude-cowork-rapport-12-minutes~32-documents-btp~docs|CCTP;Planning;Comptes-rendus;Factures;Suivi|12 minutes plus tard|Rapport de 9 pages;3 slides;1 mail prêt
+32-documents-btp-claude-cowork-rapport-12-minutes~avantage-reunion-chantier~vs|Avant|Dossier en vrac;Découverte en réunion|Après|Incohérences repérées;Supports prêts;Longueur d'avance
+52-sur-100-ia-analyse-operation-immobiliere-marchand-de-biens~score-operation-52-sur-100~num|gauge|52/100|le score de l'opération, avant même de signer|Risques;Marge;Financement
+52-sur-100-ia-analyse-operation-immobiliere-marchand-de-biens~dossier-marchand-de-biens~docs|Profil;Visite;Urbanisme;Diagnostics;Travaux|Analyse|Score;Contradictions;Note bancaire
+6-demos-ia-cabinet-comptable~six-demos-comptables~list|6 démos au cabinet|Lettre de mission:1;Rémunération du dirigeant:2;Statut juridique:3;Tableau de bord:4;Veille réglementaire:5;Automatisation complète:6
+6-demos-ia-cabinet-comptable~tableau-de-bord-client~dash|Tableau de bord client|Activité;Marge;Trésorerie|Généré en minutes;Commenté;Présentable
+69000-cabinets-comptables-ferment-3-cas-usage-ia~trois-cas-cabinets~vs|Sur le papier|L'IA va tout tuer|Sur le terrain|Synthèses visuelles;Mails gérés;Lettres de mission
+69000-cabinets-comptables-ferment-3-cas-usage-ia~lettre-de-mission-dupliquee~flow|La lettre de mission|file-text:Modèle;user:Données client;bot:Claude;signature:À valider
+700000-dossiers-fiscaux-piratage-dgfip~fuite-dossiers-fiscaux~num|shield-alert|678 000|dossiers fiscaux dans la nature|Phishing;Usurpation;Repérage
+700000-dossiers-fiscaux-piratage-dgfip~se-proteger~list|À faire maintenant|Double authentification partout:Aujourd'hui;Vérifier l'expéditeur:Toujours;Prévenir vos équipes:Cette semaine
+80-pourcent-appel-vente-se-joue-avant~preparation-appel-vente~num|phone|80 %|de l'appel se joue avant de décrocher|Scoring;Fiche;Questions
+80-pourcent-appel-vente-se-joue-avant~fiche-prospect~flow|Avant l'appel|calendar:Agenda;users:CRM;gauge:Scoring;clipboard-list:Fiche de préparation
+agence-immobiliere-ia-4x-plus-dossiers~agence-immobiliere-quatre-demos~list|Boîte de l'agence|Quittance de loyer:Réponse prête;Chauffage en panne:Urgent;Préavis de départ:Réponse prête;Fuite sanitaire:Urgent
+agence-immobiliere-ia-4x-plus-dossiers~trois-devis-toiture~table|Trois devis de toiture|Artisan,Prix,À noter|Artisan A,16 000 € HT,Sans échafaudage;Artisan B,22 500 € HT,Zinguerie incluse;Artisan C,29 000 € TTC,Matériaux non détaillés
+agent-commercial-elmer-claude-cowork~elmer-agent-commercial~hub|bot:Elmer|audio-lines:Granola;users:HubSpot;mail:Gmail
+agent-commercial-elmer-claude-cowork~elmer-chaque-soir~flow|Chaque soir, sans moi|audio-lines:Réunions scannées;users:Contacts à jour;list-checks:Tâches posées;sun:Matin clair
+agent-commercial-plugin-claude-skills~14-skills-un-plugin~num|puzzle|14 skills|dans un seul outil : la mort assurée|Trop;Trop vite;Trop flou
+agent-commercial-plugin-claude-skills~agent-commercial-etapes~flow|Ce que fait l'agent|target:Qualifier;split:Choisir le canal;shield-check:Créer la confiance;repeat:Suivre
+arretez-de-rester-dans-la-barre-de-chat~sortir-de-la-barre-de-chat~vs|Le hall d'entrée|Une question;Une réponse|Le vrai travail|Mails triés;Rendez-vous préparés;Impayés relancés
+automatiser-suivi-commercial-granola-claude-skill~un-appel-quatre-livrables~flow|Un appel, quatre livrables|phone:Appel;search:Analyse;mail:Relance;file-text:Devis;users:CRM
+boite-mail-3-semaines-retard-ia-rattrape-3-minutes~30-mails-de-retard~num|inbox|30 mails|de retard, rattrapés en 3 minutes|Triés;Priorisés;Brouillons
+boite-mail-3-semaines-retard-ia-rattrape-3-minutes~tri-urgent-secondaire~list|Retour de congés|Client qui s'impatiente:Urgent;Pièce à transmettre:Cette semaine;Newsletter:Bruit
+cerfa-ia-remplir-automatiquement-claude~cerfa-automatique~docs|Dossier client;Plans;Mails;Titre|CERFA prérempli|Champs remplis;Manques signalés;À vérifier et signer
+cerfa-ia-remplir-automatiquement-claude~saisie-pas-responsabilite~vs|Ce que l'IA fait|Lire;Reporter;Signaler|Ce que vous faites|Vérifier;Décider;Signer
+chatgpt-claude-gemini-vos-donnees~vos-donnees-ia~icon|lock|À quel prix, le gratuit ?|ChatGPT, Claude, Gemini : ce qu'ils font de vos données.
+chatgpt-claude-gemini-vos-donnees~classement-confidentialite~list|Le classement|Claude:L'élève modèle;ChatGPT payant:Acceptable;Gemini:Le piège subtil
+chatgpt-image-2-5-ringardiser-logiciels-metier~plan-vers-visuel~plan|Visuel final|Plan mis en couleur;Ambiance;Matières
+chatgpt-image-2-5-ringardiser-logiciels-metier~quatre-cas-image~list|Quatre usages testés|Plan d'architecte:Visuel;Infographie:Pédagogie;Packshot:Produit;Home staging:Immobilier
+chatgpt-image-visuels-pme-sans-graphiste~visuels-sans-graphiste~flow|Du savoir-faire au visuel|briefcase:Votre métier;message-square:Un prompt;image:Un visuel;megaphone:On vous voit
+chatgpt-image-visuels-pme-sans-graphiste~trois-visuels-metier~list|Trois exemples|BTP:Avant / après d'une rénovation;Gestion de patrimoine:Pourquoi diversifier;PME en interne:Manuel illustré
+chatgpt-ou-claude-question-mal-posee~quel-outil-quel-metier~vs|ChatGPT|Visuels;Usage grand public|Claude|Documents;Analyse;Métiers du chiffre et du droit
+chatgpt-ou-claude-question-mal-posee~securiser-les-donnees~icon|shield-check|Et vos données ?|L'angle qu'on oublie toujours en comparant les outils.
+chatgpt-work-btp-demo-question-personne-ne-pose~chatgpt-work-chantier~dash|Suivi multi-chantiers|Gros œuvre;Second œuvre;Finitions|Brief du jour;Points bloquants
+chatgpt-work-btp-demo-question-personne-ne-pose~desordre-documentaire~vs|Votre chantier|Versions en double;Plans par mail;Photos en vrac|Ce que la démo suppose|Dossiers rangés;Fichiers nommés;Un seul plan à jour
+chatgpt-work-creer-outils-metier-sans-developpeur~poste-de-pilotage~dash|Poste de pilotage|Prospects;Devis;Factures|À relancer;En attente;Non réglées
+chatgpt-work-creer-outils-metier-sans-developpeur~simulateur-placement~bars|Simulateur de placement|5 ans:35:;10 ans:60:;20 ans:100:
+claude-apify-scraping-cabinets-comptables-dijon~32-cabinets-dijon~map|32 cabinets à Dijon|Score;Téléphone;Avis Google;Taille
+claude-apify-scraping-cabinets-comptables-dijon~grille-de-scoring~table|La grille de score|Critère,Points|À Dijon ou très proche,+2;Site web,+1;Plus de 10 avis Google,+1;Plusieurs associés,+1
+claude-chat-cowork-code-difference~chat-cowork-code~flow|Trois niveaux|message-square:Chat réfléchit;folder-open:Cowork agit;terminal:Code construit
+claude-chat-cowork-code-difference~choisir-le-bon-niveau~list|Votre besoin, votre niveau|Une question ou un mail:Chat;Une tâche répétitive:Cowork;Un outil sur mesure:Code
+claude-design-documents-professionnels-presentations-premium-ia~documents-bruts-presentations~docs|Bilan;Notice SCPI;Dossier juridique|Présentation client|Votre charte;Les points clés;Export PDF et PowerPoint
+claude-design-documents-professionnels-presentations-premium-ia~bilan-en-presentation~dash|Bilan en clair|Chiffre d'affaires:1,9 M€;Capitaux propres:290 000 €|Lisible par le dirigeant;Prêt pour le rendez-vous
+claude-design-tue-lovable~landing-page-2-minutes~num|timer|2 minutes|pour une page complète, aux couleurs de la marque|Prompt;Page;Retouches
+claude-design-tue-lovable~modifier-en-parlant~chat|Mets le titre en blanc et rends le fond dégradé.|Page mise à jour|Titre blanc;Fond dégradé;Sans prestataire
+claude-excel-word-powerpoint-outlook-10-minutes~claude-office-10-minutes~hub|bot:Claude|table:Excel;file-text:Word;presentation:PowerPoint;mail:Outlook
+claude-opus-4-7-modele-qui-change-la-donne~opus-4-7-abandon~num|user-x|83 %|des dirigeants lâchent l'IA après trois semaines|Pas fiable;Trop long;Déçus
+claude-opus-4-7-modele-qui-change-la-donne~quatre-nouveautes-opus~list|Ce qui change avec Opus 4.7|Tâches longues:Autonome;Budget par tâche:Contrôlé;Lecture de documents:Fiabilisée;Connecteurs:Contexte gardé
+claude-opus-5-moitie-prix-meme-puissance~opus-5-moitie-prix~num|coins|÷ 2|le prix, pour une puissance presque identique|Opus 5;Fable 5
+claude-opus-5-moitie-prix-meme-puissance~opus-5-ou-fable-5~vs|Fable 5|Projets longs;Travail autonome|Opus 5|Le quotidien;Le volume;Effort réglable
+codex-vs-claude-code-crm-10-minutes-pme~codex-vs-claude-code~vs|ChatGPT Codex|Même prompt;Mêmes outils|Claude Code|Même prompt;Mêmes outils;Match serré
+codex-vs-claude-code-crm-10-minutes-pme~trois-outils-testes~list|Les trois épreuves|Mini CRM commercial:1;Scoring prospect:2;Répartition de charge:3
+comment-utiliser-claude-pour-gagner-du-temps~structure-du-prompt~flow|La structure qui change tout|user:Rôle;info:Contexte;target:Tâche;layout-list:Format
+comment-utiliser-claude-pour-gagner-du-temps~compte-rendu-structure~docs|Notes;Transcript;Mails|Compte-rendu|Décisions prises;Actions et responsables;Points en suspens
+commentez-automate-post-linkedin-inefficace~commentez-automate~phone|Post LinkedIn|b:Commentez « AUTOMATE » pour recevoir mon guide.;u:AUTOMATE;b:Merci ! Et maintenant, mon offre…
+commentez-automate-post-linkedin-inefficace~diffusion-ou-execution~vs|Diffusion|Guides empilés;Captures;Zéro action|Exécution|Une tâche;Un outil réglé;Du temps gagné
+courtier-credit-immobilier-ia-gain-temps~credit-3-minutes~num|timer|3 minutes|au lieu de 2 heures par dossier de crédit|Lecture;Calcul;Réponse
+courtier-credit-immobilier-ia-gain-temps~dossier-analyse~table|Lecture du dossier|Élément,Constat,Niveau|Revenu du foyer,4 600 €,Positif;Taux d'endettement,34,5 %,Vigilance;Crédit voiture,En cours,Vigilance
+courtiers-immobilier-dossier-incomplet-cout-cache~dossier-incomplet-courtier~num|clock|3 jours|perdus par dossier incomplet|Pièces;Relances;Retards
+courtiers-immobilier-dossier-incomplet-cout-cache~controle-automatique~flow|À chaque dépôt|upload:Pièce déposée;hourglass:Une heure d'attente;bot:Claude compare;list-checks:Validé ou manquant
+cowork-outil-tuer-devis-truelle~devis-moins-24h~num|hammer|70 %|de gain de signature sous 24 heures|Chantier;Devis;Envoyé
+cowork-outil-tuer-devis-truelle~fuite-au-devis~flow|De la fuite au devis|phone:Appel client;mic:Description;bot:Cowork;file-text:Devis chiffré;send:Envoyé
+creer-bot-telegram-ia-botfather~bot-telegram-botfather~phone|BotFather|u:/newbot;b:Quel nom pour votre bot ?;u:Mon bras droit;b:Et son identifiant, terminé par _bot ?
+creer-bot-telegram-ia-botfather~etapes-bot-telegram~flow|Trois étapes|send:BotFather;key-round:Token secret;bot:Agent connecté;check:Test
+creer-google-form-ia-sans-taper-une-question~google-form-47-questions~num|list-checks|47 questions|en 4 minutes, zéro copier-coller|Sections;Logique;Lien
+creer-images-professionnelles-ia-guide-tpe-pme~images-pro-trois-outils~hub|image:Votre visuel|message-square:ChatGPT;sparkles:Higgsfield;palette:Claude Designs
+creer-images-professionnelles-ia-guide-tpe-pme~quel-outil-image~list|Quel outil, quel usage|Une image vite faite:ChatGPT;Un visuel sans quitter Claude:Higgsfield;Un livrable structuré:Claude Designs
+crm-claude-airtable-automatisation~crm-claude-airtable~hub|bot:Claude|table:Airtable;mail:Gmail;calendar:Agenda
+crm-claude-airtable-automatisation~relances-prioritaires~table|À rappeler cette semaine|Contact,Statut,Raison|Prospect A,Tiède,3 semaines sans nouvelles;Prospect B,Chaud,Devis ouvert;Prospect C,Tiède,Demande restée ouverte
+crm-gratuit-ia-20-dollars-pourquoi-vous-perdez-du-temps~crm-gratuit-ia-20-dollars~num|users|0 € + 20 $|un CRM gratuit, une IA, zéro excuse|HubSpot;Claude;Gmail
+crm-gratuit-ia-20-dollars-pourquoi-vous-perdez-du-temps~chaine-crm~flow|La chaîne complète|phone:Appel;audio-lines:Granola;users:HubSpot;mail:Gmail;bot:Claude
+deux-outils-gratuits-deux-heures-gagnees-par-jour~granola-claude-projects~flow|Deux outils, zéro stylo|mic:Réunion;audio-lines:Granola;folder:Projet Claude;file-text:Compte-rendu
+deux-outils-gratuits-deux-heures-gagnees-par-jour~un-projet-par-client~list|Projets Claude|Client A:Son projet;Client B:Son projet;Client C:Son projet
+du-plan-au-devis-ia-btp~plan-maison-metre~plan|Métré Excel|Surfaces;Matériaux;Points à vérifier
+du-plan-au-devis-ia-btp~terrain-au-bureau~flow|Du terrain au bureau|mic:Note vocale;camera:Photos;bot:IA;file-text:Compte-rendu
+elmer-agent-ia-telegram-bras-droit-numerique~elmer-telegram~phone|Elmer|u:Mets un rendez-vous demain à 14 h avec Marc.;b:C'est noté.;u:Prépare le devis.;b:Devis prêt, à relire.
+elmer-agent-ia-telegram-bras-droit-numerique~elmer-bras-droit~hub|bot:Elmer|mail:Mails;calendar:Calendrier;file-text:Devis;send:Telegram
+expert-comptable-balance-generale-claude-6-minutes~balance-diagnostic~num|triangle-alert|410 000 €|de créances en attente : le vrai sujet|Trésorerie;Diagnostic;Plan
+expert-comptable-balance-generale-claude-6-minutes~trois-scenarios~bars|Prévisionnel en trois scénarios|Prudent:45:;Central:70:;Ambitieux:95:
+fable-5-claude-chatgpt-intelligence-artificielle~fable-5-credits~icon|flame|Puissance maximale, crédits qui fondent|Fable 5 s'utilise avec méthode. Pas par réflexe.
+fable-5-claude-chatgpt-intelligence-artificielle~audit-site-internet~list|Audit de site|Performance:Vérifiée;Sécurité:Vérifiée;Clarté du message:Challengée
+fable-5-debranche-gouvernement-americain-trois-jours~fable-5-debranche~num|power|72 heures|et le modèle le plus puissant était coupé|Directive;Export;Souveraineté
+fable-5-debranche-gouvernement-americain-trois-jours~reduire-dependance~list|La leçon|Vérifier le modèle utilisé:1;Lire la rétention des données:2;Garder une solution de repli:3
+facturation-electronique-obligatoire-septembre-2026~facturation-electronique-amende~num|receipt-euro|30 000 €|d'amende si vos factures ne suivent pas|SIREN;Adresse;TVA
+facturation-electronique-obligatoire-septembre-2026~claude-pappers~flow|Le contrôle automatisé|building-2:Votre client;search:Pappers;bot:Claude;shield-check:Mentions vérifiées
+gemini-notebook-preparer-appels-clients-protocole~gemini-notebook-appels~docs|Site web;Formulaire;Pappers|Gemini Notebook|Synthèse;Podcast;Questions à poser
+gemini-notebook-preparer-appels-clients-protocole~choisir-son-format~list|Quel format ?|Podcast:Vous bougez;Vidéo:Vous êtes posé;Infographie:Vous êtes pressé
+geometre-expert-3-heures-perdues-ia-recuperer~geometre-3-heures~num|clock|3 heures|par jour à récupérer dans un cabinet|Mails;Copropriété;Notes
+geometre-expert-3-heures-perdues-ia-recuperer~croiser-reglement-et-plan~docs|Règlement;Plan;Relevé|Points à vérifier|Contradictions;Lots concernés;Votre expertise tranche
+gisement-chiffre-affaires-portefeuille-clients-ia~gisement-portefeuille~num|users|80 dirigeants|dans un Excel, et des missions qui dorment|Âge;Patrimoine;Transmission
+gisement-chiffre-affaires-portefeuille-clients-ia~scorer-portefeuille~flow|Trois étapes|gauge:Scoring;mail:Mail personnalisé;handshake:Mission
+google-form-audit-ia-formation-sur-mesure~google-form-audit~flow|D'un formulaire à un audit|list-checks:Google Form;table:30 réponses;bot:Claude;monitor:Outil interactif
+gpt-6-astra-contre-claude-opus-5-le-match~astra-contre-opus-5~vs|ChatGPT Astra|Mail sous contrainte;Mémoire;Image|Claude Opus 5|Esprit critique;Code;Charte respectée
+gpt-6-astra-contre-claude-opus-5-le-match~20-dollars-chacun~num|scale|20 $ / 20 $|même forfait, même budget, cinq épreuves|Critique;Mail;Code;Mémoire;Image
+ia-pour-cgp-conseiller-gestion-patrimoine~ia-pour-cgp~dash|Projection client|2 ans;5 ans;10 ans|Hypothèses comparées;Synthèse claire;Rendez-vous
+ia-pour-cgp-conseiller-gestion-patrimoine~taches-cgp~list|Ce que l'IA prépare pour vous|Résumé du rendez-vous:Avant;Pièces manquantes:Pendant;Mail clair au client:Après
+ia-pour-tpe-par-ou-commencer~par-ou-commencer~icon|target|Une tâche. Une seule.|Pas la plus compliquée. La plus douloureuse.
+ia-pour-tpe-par-ou-commencer~trois-pieges~list|Les trois pièges|Attendre le prompt parfait:Perfectionnisme;Craindre l'erreur:Peur;Tout automatiser d'un coup:Ambition
+ia-rend-bete-etude-mit~dette-cognitive~icon|brain|La dette cognitive|Vous déléguez aujourd'hui, vous payez demain.
+ia-rend-bete-etude-mit~trois-groupes-mit~vs|Penser à votre place|Copier la réponse;Oublier|Amplifier votre réflexion|Réfléchir d'abord;Challenger;Décider
+la-pige-est-morte-vive-la-pige~pige-nouvelle-methode~vs|L'ancienne pige|Appels à froid;Portes fermées|La nouvelle|Base croisée;Signaux faibles;Autorité locale
+la-pige-est-morte-vive-la-pige~matching-vendeurs-acquereurs~flow|Des ventes qui dorment dans vos fichiers|house:Base vendeurs;shuffle:Croisement IA;users:Base acquéreurs;phone:Bon appel
+live-artifacts-claude-tableau-de-bord-ia-temps-reel~live-artifact-tableau-de-bord~dash|Tableau de bord du matin|Mails;Appels du jour;Clients|À jour tout seul;Une seule page
+live-artifacts-claude-tableau-de-bord-ia-temps-reel~sources-live-artifact~hub|layout-dashboard:Tableau de bord|mail:Gmail;calendar:Agenda;table:Airtable
+mcp-pennylane-comptabilite-ia~mcp-pennylane~hub|bot:Claude|calculator:Pennylane;landmark:Banque;file-text:Lettres de mission
+mcp-pennylane-comptabilite-ia~questions-pennylane~chat|Quels sont mes cinq plus gros clients ?|Réponse|Classement par chiffre d'affaires;Lettres de mission vérifiées;Dépendance mesurée
+migrer-chatgpt-vers-claude-sans-tout-perdre~migrer-chatgpt-claude~flow|Déménager sans rien casser|message-square:ChatGPT;download:Export;id-card:Passeport IA;bot:Claude
+migrer-chatgpt-vers-claude-sans-tout-perdre~reconstruire-contexte~list|Une fois dans Claude|Instructions personnalisées:Collées;Données exportées:Dans un projet;Mémoire:Elle s'accumule
+mythos-ia-cybersecurite-anthropic~mythos-failles~num|bug|198|rapports de failles, 89 % confirmés|Zero-day;Droits admin;Authentification
+mythos-ia-cybersecurite-anthropic~types-de-failles~list|Ce que Mythos a trouvé|Droits administrateur usurpés:Critique;Connexion contournée:Critique;Données supprimées à distance:Critique
+n8n-claude-automatiser-taches-inutiles~n8n-taches-inutiles~flow|Les tâches qui ne méritent pas votre temps|inbox:Demande;workflow:n8n;bot:Claude;check:Fait
+n8n-claude-automatiser-taches-inutiles~completude-dossier~list|Complétude du dossier|Avis d'imposition:Reçus;Bulletins de salaire:Un manquant;Pièce d'identité:Reçue
+n8n-claude-code-make-quel-outil-automatisation~claude-claude-code-n8n~flow|Chacun son métier|bot:Claude, l'assistant;terminal:Claude Code, le développeur;workflow:n8n, le chef d'orchestre
+n8n-claude-code-make-quel-outil-automatisation~parcours-reservation~time|Après une réservation|Tout de suite:Confirmation;Dans la foulée:Contact au CRM;J-1 à 9 h:Rappel automatique
+ne-jamais-ecrire-post-linkedin-page-blanche~post-linkedin-sans-page-blanche~flow|La fin de la page blanche|library:Base de références;mic:Idée dictée;bot:Claude;linkedin-alt:Post
+ne-jamais-ecrire-post-linkedin-page-blanche~accroche-angle-recit~docs|Vos meilleurs posts;Vos idées;Votre voix|Post prêt|Une accroche;Un angle;Un récit
+notaires-12-heures-perdues-administratif-ia~notaires-12-heures~num|clock|12 heures|perdues dans l'administratif|Fiches;Comptes-rendus;Mails
+notaires-12-heures-perdues-administratif-ia~taches-notaire~list|Par où commencer|Fiche client:À automatiser;Compte-rendu:À automatiser;Contrôle des pièces:À automatiser;Validation:Toujours humaine
+notebooklm-outil-gratuit-google-dirigeants-ignorent~notebooklm-dirigeants~hub|notebook-text:NotebookLM|users:Équipe;house:Immobilier;scale:Réglementation
+notebooklm-outil-gratuit-google-dirigeants-ignorent~onboarding-notebooklm~phone|Notebook de l'entreprise|u:Où est la grille tarifaire ?;b:Dans le document « Tarifs ». Voici l'essentiel.;u:Et le process de devis ?;b:En quatre étapes, avec la source.
+notebooklm-pdf-podcast-video-quiz~pdf-podcast-video-quiz~flow|Un PDF, quatre façons d'apprendre|file-text:PDF;headphones:Podcast;video:Vidéo;presentation:Présentation;list-checks:Quiz
+pige-morte-11-aout-et-alors~pige-11-aout~num|phone-off|11 août|la fin de la pige à l'ancienne|Et alors ?
+pige-morte-11-aout-et-alors~calendrier-editorial~time|Une semaine de contenus|Lundi:Post pédagogique;Mardi:Témoignage d'investisseur;Mercredi:Coup de cœur;Vendredi:Preuve par l'action
+pourquoi-clients-chatgpt-vers-claude~de-chatgpt-a-claude~vs|Demander une réponse|Lire;Copier;Remettre en forme|Demander un livrable|Dashboard;Analyse;Posts prêts
+pourquoi-clients-chatgpt-vers-claude~premier-livrable~list|Commencez petit|Un dashboard:Livrable 1;Une analyse de ventes:Livrable 2;Un lot de posts:Livrable 3
+presentations-ia-claude-artefacts-powerpoint-gamma~artefact-ou-powerpoint~vs|PowerPoint|Modifiable en direct;Classique|Artefact Claude|Un lien;Navigation;Sur mesure
+presentations-ia-claude-artefacts-powerpoint-gamma~transcript-vers-artefact~flow|De l'échange à la présentation|audio-lines:Transcript;bot:Claude;monitor:Artefact;link:Lien client
+quatre-logiciels-sur-mesure-sans-coder-une-session~quatre-logiciels-sur-mesure~num|blocks|4 logiciels|sur mesure, sans écrire de code|Idée;Prototype;Outil
+quatre-logiciels-sur-mesure-sans-coder-une-session~dette-technique~vs|Le Frankenstein|Fonctions empilées;Personne ne maîtrise|L'outil sain|Un besoin;Des tests;Une vigilance humaine
+rgpd-anonymiser-donnees-avant-chatgpt~anonymiser-donnees~flow|Avant d'envoyer quoi que ce soit|file-text:Document;eye-off:Anonymisation;bot:IA;shield-check:Données protégées
+rgpd-anonymiser-donnees-avant-chatgpt~outils-anonymisation~list|Trois outils|Microsoft Presidio:En local;Aux Redxs:En ligne;Limina:Plan gratuit limité
+rgpd-ia-protege-pas-souverain~rgpd-plans-entreprise~vs|Forfait particulier|Pas de DPA;Pas de garantie|Offre professionnelle|DPA signé;Conservation encadrée;SOC 2 Type 2
+rgpd-ia-protege-pas-souverain~dependance-americaine~icon|globe|Protégé n'est pas souverain|Le contrat vous couvre. La dépendance reste.
+rgpd-ia-souverainete-cloud-act-conformite~rgpd-cloud-act~list|Le RGPD ne dit pas « interdit »|Documenter:1;Limiter:2;Sécuriser:3;Signer un contrat:4
+rgpd-ia-souverainete-cloud-act-conformite~plan-conformite~time|Vos cinq étapes|Identifier:Vos données;Limiter:Les entrées;Choisir:Une offre pro;Signer:Le DPA;Vérifier:L'entraînement
+scrapper-google-maps-claude-35-contacts-qualifies~35-contacts-google-maps~map|35 contacts|Nom;Adresse;Téléphone;Site
+scrapper-google-maps-claude-35-contacts-qualifies~places-api~flow|La voie officielle|key-round:Clé Places API;lock:Clé restreinte;bot:Claude;table:Tableau
+skills-claude-recette-automatiser-taches-repetitives~skills-recette~icon|chef-hat|Donnez-lui votre recette|L'outil n'est pas le problème. Le silence, si.
+skills-claude-recette-automatiser-taches-repetitives~creer-sa-skill~time|Créer sa skill|Repérer:La tâche qui revient;Faire:Une fois avec Claude;Transformer:En skill;Affiner:Au fil des dossiers
+sonnet-5-opus-luxe-inutile~sonnet-5-ou-opus~vs|Opus 4.8|Recherche longue;Dossier complexe|Sonnet 5|Quotidien;Volume;Itération rapide
+sonnet-5-opus-luxe-inutile~quand-choisir-sonnet~list|Votre règle simple|Un mail, une synthèse:Sonnet 5;Du volume:Sonnet 5;Plusieurs heures de recherche:Opus 4.8
+tunnel-vente-prospect-signature-un-seul-outil~tunnel-de-vente~flow|Du prospect à la signature|search:Prospection;phone:Appel;file-text:Devis sous 24 h;repeat:Relances;signature:Signature
+tunnel-vente-prospect-signature-un-seul-outil~propale-sous-24-heures~flow|Un appel, un lien|audio-lines:Transcript;bot:Claude;monitor:Propale en ligne;send:Lien envoyé
+une-minute-repondre-conclusions-adverses-avocat-ia~conclusions-adverses~num|scale|1 minute|pour isoler les arguments adverses|Quatre arguments;Sources;Réponse
+une-minute-repondre-conclusions-adverses-avocat-ia~reponse-aux-conclusions~docs|Conclusions;Pièces;Contrat|Premier jet|Arguments adverses isolés;Réponses sourcées;À vérifier avant de citer
+zero-notes-reunion-granola-claude-closing~granola-claude-closing~flow|Ce qui se passe après la réunion|audio-lines:Granola;folder:Projet client;bot:Claude;file-text:Livrable
+4-facons-gagner-temps-ia-cette-semaine~boite-mail-triee~list|Boîte mail|Client à rappeler:Brouillon prêt;Devis à valider:Brouillon prêt;Publicité:Ignorée
+4-facons-gagner-temps-ia-cette-semaine~tache-planifiee-tri~list|Tâche planifiée|Client bloqué:Urgence;Demande d'infos:Modéré;Newsletter:Bruit
+6-cadeaux-fin-annee-ia-remercier-clients~recap-annee~time|Votre année ensemble|Janvier:Premier échange;Avril:Le projet démarre;Septembre:En production;Décembre:Le chemin parcouru
+6-cadeaux-fin-annee-ia-remercier-clients~outil-lettre-mission~flow|La petite brique utile|clipboard-list:Formulaire;bot:Claude;file-text:Lettre de mission
+6-cadeaux-fin-annee-ia-remercier-clients~bd-client~icon|book-open|Une BD, pas un PDF|Leur histoire, leur équipe, leurs outils.
+620000-mots-dictes-whisperflow-clavier-mort~dictee-brute-vs-propre~vs|Ce que je dis|Euh, donc;Je reprends;Attends, non|Ce qui s'écrit|Phrases nettes;Prénom correct;Mail ajouté
+620000-mots-dictes-whisperflow-clavier-mort~meme-voix-formats~flow|Même voix, le bon format|mic:Dictée;file-text:Word;linkedin-alt:LinkedIn;message-circle:WhatsApp
+620000-mots-dictes-whisperflow-clavier-mort~dictionnaire-dictee~list|Dictionnaire personnel|Julian, avec un A:Ajouté;Noms de clients:Ajoutés;Termes métier:Ajoutés
+agent-ia-arretez-de-coller-ce-mot-sur-nimporte-quoi~qui-declenche~flow|Qui déclenche l'action ?|message-square:Chat : vous;clock:Automatisation : une règle;bot:Agent : lui
+appels-offres-repondre-10-marches-journee-claude~memoire-technique~docs|Règlement;Cahier des charges;Ressource métier|Mémoire technique|Conformité contrôlée;Mémoire complet;Champs à compléter
+appels-offres-repondre-10-marches-journee-claude~flux-appels-offres~flow|La chaîne complète|radar:Veille;shield-check:Conformité;file-text:Mémoire technique;bell:Relances
+cfo-daf-experts-comptables-tableau-de-bord-clients~simulations-t4~bars|Simulation du T4|Prudent:55:;Central:72:;Ambitieux:92:
+cfo-daf-experts-comptables-tableau-de-bord-clients~diagnostic-facture-electronique~list|Prêt pour la facture électronique ?|Réception des factures:Prêt;Émission:À revoir;Mentions légales:À revoir
+chatgpt-codex-applications-metier-60000-euros~station-totale~num|map-pin|60 000 €|plantés au bord de la route|Station totale;Un piquet;Un tableur
+chatgpt-codex-applications-metier-60000-euros~site-promoteur-anime~site|Résidence|Le chantier se construit au défilement|Le visiteur assiste à la construction.|Voir les lots
+claude-7-astuces-payer-moins-produire-plus~jauge-hebdomadaire~bars|Utilisation|Fenêtre de 5 heures:35:35 %;Semaine:62:62 %
+claude-academy-cas-usage-gratuits~demande-cas-usage~chat|Des cas d'usage pour un cabinet comptable de 10 personnes ?|Claude Academy|Cas d'usage triés;Lien vers chaque page;Prompts à copier
+claude-academy-cas-usage-gratuits~deux-chemins~vs|Sur le bas-côté|Attend;Regarde passer|Sur la route|Une heure gagnée par jour;Plus de 200 heures par an
+claude-slides-presentation-comex-sans-toucher-ecran~slide-comparaison~slides|Comité de direction|Contexte;États-Unis;Europe;Deux échelles, un choix
+claude-slides-presentation-comex-sans-toucher-ecran~smartphone-anime~phone|Assistant|b:Rendez-vous dans 30 minutes.;u:Prépare mes questions.;b:Trois questions prêtes. Un mail urgent à lire.
+claude-word-excel-powerpoint-tpe~tableau-de-bord-financier~dash|Pilotage financier|Rentabilité;Trésorerie;Charges|Voir avant de lire;Peu de texte
+claude-word-excel-powerpoint-tpe~schema-tableau-blanc~hub|bot:Claude|mail:E-mails;calendar:Calendrier;notebook-text:Notion
+codes-secrets-claude-nexistent-pas~boucle-ooda~flow|La boucle OODA|eye:Observer;compass:Orienter;scale:Décider;zap:Agir
+dots-chatgpt-agent-ia-qui-attend~chat-tache-agent~list|Qui déclenche ?|Chat:Vous;Tâche planifiée:Une horloge;Agent IA:Lui
+dots-chatgpt-agent-ia-qui-attend~voyage-reserve~phone|Agent IA|b:Train et hôtel réservés pour votre déplacement.;u:Parfait. Et le retour ?;b:Fin d'après-midi. Je vous préviens si ça bouge.
+gpt-6-3-astra-lecture-labiale-code-pin-vrai-du-faux~document-dechiquete~icon|scissors|Des bribes, pas des documents|Une heure et demie de préparation. Résultat partiel.
+gpt-6-3-astra-lecture-labiale-code-pin-vrai-du-faux~ecriture-stylo~vs|Ce qu'on croit|Lit tout;À distance;Sans erreur|Ce qu'on sait|Phrases courtes;Méthode plausible;Pas encore fiable
+gpt-6-astra-test-ce-que-personne-ne-vous-dit~slide-astra~slides|Présentation|Titre;Problème;Preuve;Un message par slide
+gpt-6-astra-test-ce-que-personne-ne-vous-dit~site-meubles~site|Boutique de meubles|L'étagère d'à côté|« Monte-la d'un cran. » La page se met à jour.|Commander
+gta-pas-le-temps-crm-jeu-video~batiments-crm~hub|house:QG|factory:Automatisation;flask-conical:Laboratoire;play:Studio média;building-2:Agence commerciale;server:Opérations
+gta-pas-le-temps-crm-jeu-video~connexions-jeu~hub|gamepad-2:Le jeu|users:Clients;landmark:Banque;mail:Mails
+gta-pas-le-temps-crm-jeu-video~quetes~list|Quêtes|Relancer un prospect:Récompense;Signer un devis:Lingot;Quête ratée:Échec
+maquette-3d-simulateur-4d-chatgpt-claude-opus-plan-2d-btp~plan-vers-maquette~flow|Du plan à la maquette|file-text:Plan structurel;ruler:Cotes et portiques;box:Maquette 3D
+maquette-3d-simulateur-4d-chatgpt-claude-opus-plan-2d-btp~maquettes-comparees~vs|ChatGPT|Au coude à coude;Belle maquette|Claude Opus 5.5|Charte reprise;Cotes affichées;Léger avantage
+proposition-commerciale-automatique-ia-workflow-apres-appel~propale-generee~flow|De l'appel à la propale|phone:Échange;audio-lines:Transcript;bot:Claude;file-text:Propale à votre charte
+proposition-commerciale-automatique-ia-workflow-apres-appel~site-mobile-prospect~site|proposition-client.fr|Votre projet, votre cadre fiscal|Contexte, accompagnement, prochaines étapes.|Valider
+remplace-podia-outil-maison-400-euros-economises~20-pourcent-fonctions~bars|Une plateforme complète|Ce que je payais:100:100 %;Ce que j'utilisais:20:20 %
+site-plombier-ia-20-dollars-par-mois-vraiment~completer-le-site~list|Ce que l'IA ne peut pas deviner|Nom commercial:À fournir;Téléphone:À fournir;Ville:À fournir;Photos de chantiers:À fournir
+site-plombier-ia-20-dollars-par-mois-vraiment~fiche-etablissement~list|Fiche d'établissement|Nom, adresse, téléphone:Complet;Horaires:Complet;Photos de chantiers:Ajoutées;Avis clients:Répondus
+site-sur-mesure-prospect-apres-appel-ia~site-prospect~site|votre-prospect.fr|Un site à son nom|Son contexte, ses problèmes, votre offre.|Voir la proposition
+site-sur-mesure-prospect-apres-appel-ia~appel-vers-site~flow|Un appel, quatre livrables|phone:Appel;audio-lines:Transcript;globe:Site;file-text:Devis;users:CRM
+skills-claude-fiche-methode-personne-na-creee~avant-apres-skill~vs|Sans skill|Page blanche;Tout réexpliquer|Avec une skill|Fiche méthode;Format imposé;Livrable prêt
+skills-claude-fiche-methode-personne-na-creee~fiche-planification-execution~flow|Trois étapes, dans l'ordre|file-text:Fiche méthode;calendar-clock:Planification;play:Exécution
+dashboards-claude-poste-pilotage-live~sources-en-direct~hub|layout-dashboard:Dashboard|users:HubSpot;landmark:Qonto;table:FEC
+connecter-logiciels-metiers-chatgpt-claude-automatiser-entreprise~relance-factures~flow|La relance d'impayés|landmark:Banque;receipt:Facture en retard;bot:Claude;mail:Mail à valider
+agent-ia-cas-concrets-tpe-pme-voyages-abonnements-relances~trois-questions-agent~list|Avant de confier les clés|À quoi a-t-il accès ?:1;Qu'a-t-il le droit de faire seul ?:2;Où vont vos données ?:3
+arretez-taper-parlez-a-votre-ia~dictee-ou-conversation~vs|Vocal to text|Vous dictez;Le texte s'écrit|Vocal to vocal|Vous parlez;L'IA répond;Vous rebondissez
+chatgpt-astra-6-2-test-claude-garde-la-main-slides~partir-d-une-reference~flow|Ne partez jamais de zéro|image:Référence;message-square:Consigne;bot:IA;badge-check:Résultat net
+skydive-chatgpt-pilote-mac-apple-pas-mort~donnees-skydive~flow|Où passe votre écran ?|monitor:Votre Mac;cloud:Serveurs d'OpenAI;mouse-pointer-click:Action

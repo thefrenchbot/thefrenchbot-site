@@ -4,6 +4,7 @@ description: "En 11 minutes, Claude Design a généré une plaquette commerciale
 pubDate: 2026-06-13
 author: "Julian Luneau"
 tags: ["Claude", "Design", "Immobilier", "Productivité", "IA"]
+image: "/images/blog/claude-design-plaquette-immobilier-luxe/plaquette-11-minutes.jpg"
 ---
 
 En 11 minutes et 34 % de mes crédits, Claude a généré une plaquette commerciale digne d'une agence de luxe parisienne.
@@ -15,8 +16,6 @@ Attendez.
 Je ne suis pas en train de vous décrire un futur hypothétique. C'est ce que j'ai fait en direct, le 11 juin 2026, devant une caméra.
 
 ---
-
-[IMAGE : capture d'écran de la plaquette Cheval Blanc générée par Claude Design]
 
 ---
 
@@ -40,7 +39,10 @@ C'est énorme.
 
 ---
 
-[IMAGE : vue de la plaquette ouverte dans PowerPoint]
+<figure>
+  <a href="/images/blog/claude-design-plaquette-immobilier-luxe/export-powerpoint.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-design-plaquette-immobilier-luxe/export-powerpoint.webp" alt="Illustration : Vous sortez avec un fichier à vous : Claude Design → Export → PowerPoint → Retouches" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un .pptx modifiable. Pas une prison. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -78,7 +80,10 @@ Ils ont compris quelque chose de fondamental : vous n'allez pas lâcher Excel. N
 
 C'est pragmatique. Et ça marche.
 
-[IMAGE : capture d'écran de Claude intégré dans Excel avec l'onglet d'anomalies généré]
+<figure>
+  <a href="/images/blog/claude-design-plaquette-immobilier-luxe/anomalies-excel.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-design-plaquette-immobilier-luxe/anomalies-excel.webp" alt="Illustration : tableau « Onglet Anomalies » (Ligne, Constat, Action)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>L'IA là où vous travaillez déjà. Exemple fictif.</figcaption>
+</figure>
 
 ---
 
@@ -96,7 +101,10 @@ Mon take personnel : **ce n'est pas l'IA qui va vous remplacer. C'est votre conc
 
 ---
 
-[IMAGE : exemple de document HTML interactif généré pour une formation HDS]
+<figure>
+  <a href="/images/blog/claude-design-plaquette-immobilier-luxe/document-interactif.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-design-plaquette-immobilier-luxe/document-interactif.webp" alt="Illustration : maquette de site « Un support qu&#x27;on parcourt »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le client navigue. Il ne subit pas. Illustration.</figcaption>
+</figure>
 
 ---
 

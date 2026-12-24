@@ -4,6 +4,7 @@ description: "Découvrez les Skills Claude : comment transformer vos prompts ré
 pubDate: 2026-05-28
 author: "Julian Luneau"
 tags: ["Claude Code", "Skills", "Automatisation", "CRM", "Productivité"]
+image: "/images/blog/skills-claude-prompt-repetitif-automatisation/skills-prompt-repetitif.jpg"
 ---
 
 J'ai compté. Pendant des mois, j'ai retapé le même prompt à Claude après chaque appel client. Un récap structuré. Toujours le même contexte, toujours le même ton, toujours le même format. Des dizaines de fois.
@@ -13,8 +14,6 @@ Arf.
 Ce n'est pas de l'automatisation. C'est du copier-coller glorifié.
 
 Alors j'ai découvert les **Skills**. Et franchement, je ne reviens plus en arrière.
-
-[IMAGE : capture d'écran de l'interface Skills dans Claude Code]
 
 ## Un prompt qui se répète, c'est un processus qui s'ignore
 
@@ -42,7 +41,10 @@ La recette tient en trois ingrédients :
 
 Bon Dieu, ça paraît simple dit comme ça. Et pourtant 90 % des utilisateurs ne font pas ça.
 
-[IMAGE : schéma du processus prompt → skill → automatisation]
+<figure>
+  <a href="/images/blog/skills-claude-prompt-repetitif-automatisation/prompt-skill-automatisation.webp" target="_blank" rel="noopener"><img src="/images/blog/skills-claude-prompt-repetitif-automatisation/prompt-skill-automatisation.webp" alt="Illustration : Le chemin : Prompt → Skill → Automatisation" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un prompt qui se répète, c'est un processus qui s'ignore. Illustration.</figcaption>
+</figure>
 
 ## Mes trois Skills qui tournent tous les jours
 
@@ -78,7 +80,10 @@ Mon Skill "blog" connaît ma voix, mes mots, mes interjections, ma façon d'alle
 
 Tous les jours, un article publié. Le SEO se construit. Les gens qui cherchent "formation IA" tombent sur mon site. Pas parce que j'ai payé de la pub. Parce que j'ai automatisé la production de contenu sans perdre ma voix.
 
-[IMAGE : capture du blog thefrenchbot.com avec plusieurs articles publiés]
+<figure>
+  <a href="/images/blog/skills-claude-prompt-repetitif-automatisation/blog-automatise.webp" target="_blank" rel="noopener"><img src="/images/blog/skills-claude-prompt-repetitif-automatisation/blog-automatise.webp" alt="Illustration : maquette de site « Le blog se remplit »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Les gens tombent sur le site sans que je paie de pub. Illustration.</figcaption>
+</figure>
 
 ## La vraie puissance : tout est connecté
 
@@ -104,7 +109,10 @@ Je vous garantis : si vous configurez vos connecteurs et vos Skills, vous gagnez
 
 Brutal, mais libérateur : arrêtez de traiter Claude comme un moteur de recherche amélioré. C'est un collaborateur. Traitez-le comme tel.
 
-[IMAGE : interface Skill Creator dans Claude Code]
+<figure>
+  <a href="/images/blog/skills-claude-prompt-repetitif-automatisation/createur-de-skill.webp" target="_blank" rel="noopener"><img src="/images/blog/skills-claude-prompt-repetitif-automatisation/createur-de-skill.webp" alt="Illustration : Créer une skill : Il vous interroge → Il écrit → Vous testez → Vous validez" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Traitez Claude comme un collaborateur. Pas comme un moteur de recherche. Illustration.</figcaption>
+</figure>
 
 ---
 

@@ -4,6 +4,7 @@ description: "Un CRM gratuit connecté à une IA à 20 $/mois remplace des heure
 pubDate: 2026-09-02
 author: "Julian Luneau"
 tags: ["CRM", "HubSpot", "Claude", "Productivité", "Formation IA"]
+image: "/images/blog/crm-gratuit-ia-20-dollars-pourquoi-vous-perdez-du-temps/crm-gratuit-ia-20-dollars.jpg"
 ---
 
 17 tâches en retard depuis le 14 août. C'est mon compteur, pas une image. Et je les ai traitées en moins d'une heure. Pas parce que je suis discipliné — quoique — mais parce que mon CRM ne me demande plus de le consulter. Je lui parle. Il me répond. Et non, ce n'est pas de la science-fiction, c'est un mardi comme un autre chez The French Bot.
@@ -35,6 +36,11 @@ Voici le circuit exact, celui que j'ai sous les yeux tous les jours :
 - Et l'IA — ChatGPT ou Claude selon le forfait — a accès à l'ensemble : pipeline, tâches, historique de conversation, boîte mail.
 
 Un seul déclencheur — un appel, un mail, une réservation — met en mouvement toute une chaîne d'outils qui alimentent votre second cerveau professionnel sans que vous ayez à y penser.
+
+<figure>
+  <a href="/images/blog/crm-gratuit-ia-20-dollars-pourquoi-vous-perdez-du-temps/chaine-crm.webp" target="_blank" rel="noopener"><img src="/images/blog/crm-gratuit-ia-20-dollars-pourquoi-vous-perdez-du-temps/chaine-crm.webp" alt="Illustration : La chaîne complète : Appel → Granola → HubSpot → Gmail → Claude" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Chaque échange se range tout seul. Illustration.</figcaption>
+</figure>
 
 C'est exactement ce qu'on appelle une infrastructure. Pas un gadget qu'on essaie un dimanche soir. Une **architecture**, pensée en amont, cartographiée, entretenue.
 

@@ -4,6 +4,7 @@ description: "Fable 5 arrive dans Claude avec une puissance folle, mais une cons
 pubDate: 2026-07-02
 author: "Julian Luneau"
 tags: ["Intelligence Artificielle", "Claude", "ChatGPT"]
+image: "/images/blog/fable-5-claude-chatgpt-intelligence-artificielle/fable-5-credits.jpg"
 ---
 
 Arf… mon Dieu, c'est fou.
@@ -81,6 +82,11 @@ Et ça, dans le monde professionnel, c'est une petite révolution.
 ## Cas d'usage n°1 : challenger son site internet avec l'IA
 
 Premier cas d'usage très concret : **tester son site internet**.
+
+<figure>
+  <a href="/images/blog/fable-5-claude-chatgpt-intelligence-artificielle/audit-site-internet.webp" target="_blank" rel="noopener"><img src="/images/blog/fable-5-claude-chatgpt-intelligence-artificielle/audit-site-internet.webp" alt="Illustration : liste « Audit de site » : Performance, Sécurité, Clarté du message" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Demandez-lui de vous contredire. Il sait faire. Illustration.</figcaption>
+</figure>
 
 Vous avez un site vitrine, une landing page, un blog, une page de vente ? Très bien.
 

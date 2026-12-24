@@ -4,6 +4,7 @@ description: "Claude, ChatGPT, cloud américain : et si les prix explosaient dem
 pubDate: 2026-12-02
 author: "Julian Luneau"
 tags: ["Souveraineté numérique", "Automatisation", "Outils IA", "PME", "Formation IA"]
+image: "/images/blog/dependance-cloud-americain-creer-ses-outils/claude-dependant.jpg"
 ---
 
 Imaginez que votre fournisseur d'IA double ses tarifs du jour au lendemain. Ou supprime le modèle sur lequel vos équipes travaillent depuis six mois.
@@ -39,6 +40,11 @@ Le matin, en 5 minutes, ma boîte est réglée.
 Brutal, mais libérateur.
 
 **La lettre de mission.** Pour un cabinet comptable, j'ai conçu un outil qui génère les lettres de mission selon les honoraires, les clauses et les sauvegardes à prévoir. Il faut une base de données derrière, c'est vrai. Mais tout ça est faisable aujourd'hui.
+
+<figure>
+  <a href="/images/blog/dependance-cloud-americain-creer-ses-outils/application-lettre-mission.webp" target="_blank" rel="noopener"><img src="/images/blog/dependance-cloud-americain-creer-ses-outils/application-lettre-mission.webp" alt="Application de lettre de mission pour un cabinet fictif" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Une application de lettre de mission. Le cabinet est fictif, l'usage non. Extrait de ma vidéo.</figcaption>
+</figure>
 
 **Le robot à lead magnets.** Sur LinkedIn, je permets aux gens de commenter une publication pour recevoir un guide, un PDF, des prompts ou des skills. Je payais un logiciel pour ça. Plus de 300 € par an. Je l'ai recréé de A à Z : la personne saisit son adresse mail et reçoit le fichier directement. Et je récupère l'adresse pour mes newsletters.
 

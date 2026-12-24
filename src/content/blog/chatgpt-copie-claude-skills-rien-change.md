@@ -4,6 +4,7 @@ description: "OpenAI lance les Skills dans ChatGPT — une copie de Claude. Ce q
 pubDate: 2026-08-30
 author: "Julian Luneau"
 tags: ["ChatGPT", "Claude", "Skills", "Automatisation", "TPE-PME"]
+image: "/images/blog/chatgpt-copie-claude-skills-rien-change/skills-chatgpt-claude.jpg"
 ---
 
 OpenAI vient de lancer les "Skills" dans ChatGPT. Vous savez, cette fonctionnalité que Claude propose depuis des mois. Avant ça, c'était l'onglet Cowork qui a débarqué dans ChatGPT — copie quasi conforme de Cowork chez Claude.
@@ -12,7 +13,10 @@ Et non, je ne vais pas vous faire l'article "OpenAI regarde dans le rétroviseur
 
 Spoiler : presque rien. Et c'est justement ça, le vrai sujet.
 
-[IMAGE : capture d'écran du menu "Skills" dans ChatGPT à côté de l'interface skills de Claude]
+<figure>
+  <a href="/images/blog/chatgpt-copie-claude-skills-rien-change/recette-de-cuisine.webp" target="_blank" rel="noopener"><img src="/images/blog/chatgpt-copie-claude-skills-rien-change/recette-de-cuisine.webp" alt="Illustration : Une skill, c&#x27;est une recette. Vos ingrédients, votre méthode, le même plat à chaque fois." width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La recette est à vous. L'outil n'est que la cuisine. Illustration.</figcaption>
+</figure>
 
 ## Une skill, c'est quoi concrètement
 
@@ -36,7 +40,10 @@ Faites le calcul : une skill n'est utile que si le processus qu'elle automatise 
 
 Aïe. Je sais, ça pique. Mais c'est la réalité du terrain, celle que je vois chaque semaine en formation.
 
-[IMAGE : schéma simple "process documenté → skill fiable" vs "process flou → skill bancale"]
+<figure>
+  <a href="/images/blog/chatgpt-copie-claude-skills-rien-change/process-documente.webp" target="_blank" rel="noopener"><img src="/images/blog/chatgpt-copie-claude-skills-rien-change/process-documente.webp" alt="Illustration : comparaison entre « Process flou » (Skill bancale, Résultat aléatoire) et « Process documenté » (Skill fiable, Résultat reproductible)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>L'IA ne range pas ce que vous n'avez jamais écrit. Illustration.</figcaption>
+</figure>
 
 ## Le vrai problème, ce n'est pas l'outil. C'est vous.
 

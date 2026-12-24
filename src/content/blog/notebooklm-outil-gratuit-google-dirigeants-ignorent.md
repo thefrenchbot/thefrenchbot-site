@@ -4,6 +4,7 @@ description: "NotebookLM transforme vos documents en livrables exploitables — 
 pubDate: 2026-09-14
 author: "Julian Luneau"
 tags: ["NotebookLM", "Google", "Outils IA"]
+image: "/images/blog/notebooklm-outil-gratuit-google-dirigeants-ignorent/notebooklm-dirigeants.jpg"
 ---
 
 100 projets. 50 sources par projet. Zéro euro dépensé.
@@ -25,6 +26,11 @@ Vous savez ce qui me fait rire ? Des cabinets d'expertise comptable qui paient d
 ## Trois usages concrets, trois métiers différents
 
 Restons pratico-pratique. Voici ce que j'ai vu fonctionner sur le terrain, avec de vrais clients.
+
+<figure>
+  <a href="/images/blog/notebooklm-outil-gratuit-google-dirigeants-ignorent/onboarding-notebooklm.webp" target="_blank" rel="noopener"><img src="/images/blog/notebooklm-outil-gratuit-google-dirigeants-ignorent/onboarding-notebooklm.webp" alt="Illustration : conversation avec Notebook de l&#x27;entreprise sur téléphone" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Les cinquante questions du nouveau. Sans vous déranger. Illustration.</figcaption>
+</figure>
 
 **L'onboarding sans les 50 questions.** Vous embauchez. Le nouveau salarié débarque, il pose les mêmes questions que le précédent. Vos prix, vos clients types, votre philosophie maison. Donnez tout ça à NotebookLM — grille tarifaire, argumentaire commercial, valeurs de l'entreprise — et laissez-le préparer votre recrue en autonomie. Il génère un podcast personnalisé, une fiche de synthèse, un quiz de validation des connaissances.
 

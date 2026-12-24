@@ -4,6 +4,7 @@ description: "Comment transformer n'importe quel tutoriel YouTube en site web, a
 pubDate: 2026-10-12
 author: "Julian Luneau"
 tags: ["Gemini Notebook", "Claude", "Méthode IA"]
+image: "/images/blog/video-youtube-ia-application-methode-4-etapes/chaine-youtube.jpg"
 ---
 
 Un tutoriel YouTube. Quatre étapes. Un site web premium à la fin.
@@ -43,6 +44,11 @@ Notez la logique. Trois besoins concrets, trois tutos qui existent déjà. Perso
 C'est le moment où ça devient intéressant.
 
 Gemini Notebook, c'est l'outil de Google. Gratuit. Vous créez un nouveau notebook, vous ajoutez comme source l'URL de la vidéo YouTube. Point.
+
+<figure>
+  <a href="/images/blog/video-youtube-ia-application-methode-4-etapes/resume-notebooklm.webp" target="_blank" rel="noopener"><img src="/images/blog/video-youtube-ia-application-methode-4-etapes/resume-notebooklm.webp" alt="Résumé d&#x27;une vidéo YouTube dans NotebookLM" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La vidéo avalée et résumée par NotebookLM.</figcaption>
+</figure>
 
 Google étant derrière, l'outil sait lire la vidéo. Il n'a pas besoin que vous lui résumiez quoi que ce soit : il digère le contenu tout seul.
 

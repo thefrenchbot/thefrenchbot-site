@@ -4,6 +4,7 @@ description: "198 rapports de failles, 89% confirmés, des exploits fonctionnels
 pubDate: 2026-05-14
 author: "Julian Luneau"
 tags: ["ia", "cybersecurite", "anthropic", "tpe-pme", "securite", "mythos"]
+image: "/images/blog/mythos-ia-cybersecurite-anthropic/mythos-failles.jpg"
 ---
 
 198 rapports de failles. 89 % confirmés par des experts indépendants. Et un modèle capable non seulement de **trouver** les vulnérabilités, mais de les **exploiter**.
@@ -21,6 +22,11 @@ Et ce n'est pas du code open source basique. Mythos s'attaque à du propriétair
 ## Le détail qui fait froid dans le dos
 
 Le plus impressionnant — et le plus inquiétant — c'est la boucle d'auto-validation. Mythos produit un rapport de vulnérabilité, puis se le renvoie à lui-même en se demandant : « Est-ce que cette faille est réellement grave ? » Il fait son propre tri entre les bugs mineurs et les failles critiques susceptibles de toucher des millions d'utilisateurs.
+
+<figure>
+  <a href="/images/blog/mythos-ia-cybersecurite-anthropic/types-de-failles.webp" target="_blank" rel="noopener"><img src="/images/blog/mythos-ia-cybersecurite-anthropic/types-de-failles.webp" alt="Illustration : liste « Ce que Mythos a trouvé » : Droits administrateur usurpés, Connexion contournée, Données supprimées à distance" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Pas des coquilles. Des erreurs de logique. Illustration.</figcaption>
+</figure>
 
 Résultat : **plusieurs milliers de vulnérabilités élevées ou critiques** découvertes et signalées. Des failles zero-day — c'est-à-dire des failles que personne ne connaissait avant.
 

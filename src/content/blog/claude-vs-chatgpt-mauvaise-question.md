@@ -4,6 +4,7 @@ description: "Claude ou ChatGPT ? La vraie question n'est pas quel outil choisir
 pubDate: 2026-09-03
 author: "Julian Luneau"
 tags: ["Claude", "ChatGPT", "Skills", "Comparatif", "Productivité"]
+image: "/images/blog/claude-vs-chatgpt-mauvaise-question/claude-ou-chatgpt.jpg"
 ---
 
 80 %. C'est le temps que je passe sur Claude pour faire tourner ma boîte. Pas ChatGPT. Claude.
@@ -18,7 +19,10 @@ Mais il y a un cas d'usage où l'écart se creuse, et c'est là-dessus que je ve
 
 Une skill, c'est une recette que vous donnez une fois à l'IA — votre façon de faire une newsletter, de rédiger un devis, de traiter un mail client — et qu'elle reproduit ensuite à l'infini, sur les sujets que vous lui donnez. Vous ne réexpliquez jamais deux fois la même chose. C'est ça, la vraie automatisation. Pas la baguette magique, la discipline transmise à la machine.
 
-[IMAGE : capture d'écran d'une skill Claude en action, panneau de configuration]
+<figure>
+  <a href="/images/blog/claude-vs-chatgpt-mauvaise-question/skill-en-action.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-vs-chatgpt-mauvaise-question/skill-en-action.webp" alt="Illustration : Une skill en action : Votre méthode → Skill → Nouveau sujet → Même qualité" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Expliquée une fois. Appliquée à l'infini. Illustration.</figcaption>
+</figure>
 
 ## ChatGPT a copié les skills. Et alors ?
 

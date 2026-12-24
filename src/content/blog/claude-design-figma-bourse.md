@@ -4,6 +4,7 @@ description: "Le 17 avril 2026, Anthropic lance Claude Design. Le lendemain, l'a
 pubDate: 2026-04-28
 author: "Julian Luneau"
 tags: ["Claude Design", "Figma", "Design", "TPE", "PME", "Anthropic", "Outils IA", "Automatisation"]
+image: "/images/blog/claude-design-figma-bourse/claude-design-figma.jpg"
 ---
 
 Le 17 avril 2026, Anthropic lance Claude Design. Le lendemain, l'action Figma dégringole de 7 %. Trois jours plus tôt, le directeur produit d'Anthropic avait silencieusement quitté le conseil d'administration de Figma.
@@ -23,8 +24,6 @@ Claude Design, c'est un outil de création visuelle propulsé par le modèle Opu
 Pas besoin d'ouvrir Figma. Pas besoin d'ouvrir PowerPoint. Pas besoin de supplier votre graphiste de vous caler dans son planning.
 
 Brutal, mais libérateur.
-
-[IMAGE : Capture d'écran de l'interface Claude Design avec le panneau de chat à gauche et le canvas de design à droite]
 
 ---
 
@@ -60,7 +59,10 @@ Voici ce que Claude Design change pour vous :
 
 C'est énorme.
 
-[IMAGE : Exemple de pitch deck professionnel généré par Claude Design, style dark mode épuré]
+<figure>
+  <a href="/images/blog/claude-design-figma-bourse/pitch-deck.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-design-figma-bourse/pitch-deck.webp" alt="Illustration : pile de diapositives « Votre offre »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un deck propre, sans supplier votre graphiste. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -94,7 +96,10 @@ Parce que oui, Claude Design, c'est impressionnant. Mais la réalité du terrain
 
 Soyons honnêtes : c'est un outil extraordinaire pour la phase 0 — l'idéation, le prototypage rapide, le « passer d'une idée à quelque chose de visuel ». Pour la phase 1 — production, collaboration, itération en équipe — les outils existants restent nécessaires.
 
-[IMAGE : Schéma comparatif montrant le positionnement de Claude Design entre l'idéation et la production, par rapport à Figma et Canva]
+<figure>
+  <a href="/images/blog/claude-design-figma-bourse/idee-vers-production.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-design-figma-bourse/idee-vers-production.webp" alt="Illustration : Chacun sa place : Idée → Claude Design → Figma → Production" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Phase 0 : Claude Design. Phase 1 : vos outils habituels. Illustration.</figcaption>
+</figure>
 
 ---
 

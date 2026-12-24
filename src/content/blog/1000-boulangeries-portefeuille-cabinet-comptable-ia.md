@@ -4,6 +4,7 @@ description: "Six missions à valeur ajoutée que les cabinets comptables peuven
 pubDate: 2026-07-26
 author: "Julian Luneau"
 tags: ["Cabinet comptable", "Claude", "Formation", "Facturation électronique", "Missions"]
+image: "/images/blog/1000-boulangeries-portefeuille-cabinet-comptable-ia/missions-cabinet-comptable.jpg"
 ---
 
 20 clients boulangers dans le même cabinet. 20 comptes de résultat qui dorment chacun dans leur coin. Et zéro comparaison entre eux.
@@ -22,7 +23,10 @@ Le vrai sujet n'est pas là. Il n'est pas dans l'automatisation de la saisie. Il
 
 Et là, la facturation électronique arrive en septembre. Un raz-de-marée, pas une mise à jour cosmétique. Les cabinets qui vont s'en sortir ne sont pas ceux qui vont "automatiser plus vite" — ce sont ceux qui vont **muscler leur offre** avec des missions à valeur ajoutée que personne d'autre ne propose.
 
-[IMAGE : illustration cabinet comptable avec dashboards lumineux, style tech 3D]
+<figure>
+  <a href="/images/blog/1000-boulangeries-portefeuille-cabinet-comptable-ia/six-missions.webp" target="_blank" rel="noopener"><img src="/images/blog/1000-boulangeries-portefeuille-cabinet-comptable-ia/six-missions.webp" alt="Illustration : Du chiffre au conseil : Données du portefeuille → Benchmark → Conformité → Mission vendue" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Votre portefeuille contient déjà la matière. Il manquait le temps de l'exploiter. Illustration.</figcaption>
+</figure>
 
 ## Six missions que vous pouvez lancer dans votre catalogue cette semaine
 
@@ -64,7 +68,10 @@ Une boîte de votre portefeuille veut lever des fonds. Vous n'êtes pas obligé 
 
 Vous ne vendez pas de la peur. Vous vendez de la clarté sur un sujet où personne n'a de visibilité aujourd'hui.
 
-[IMAGE : timeline plan d'action à trois horizons, style TFB]
+<figure>
+  <a href="/images/blog/1000-boulangeries-portefeuille-cabinet-comptable-ia/plan-trois-horizons.webp" target="_blank" rel="noopener"><img src="/images/blog/1000-boulangeries-portefeuille-cabinet-comptable-ia/plan-trois-horizons.webp" alt="Illustration : frise « Le plan d&#x27;action en trois horizons » : Urgent, Moyen terme, Structurel" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Vous ne vendez pas de la peur. Vous vendez de la clarté. Illustration.</figcaption>
+</figure>
 
 ## Le vrai virage : devenir le sparring partner, pas juste le comptable
 

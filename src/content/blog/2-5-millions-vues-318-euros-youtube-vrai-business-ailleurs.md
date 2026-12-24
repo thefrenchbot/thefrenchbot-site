@@ -4,6 +4,7 @@ description: "2,5 millions de vues, 318 € de revenus YouTube. Et une vidéo à
 pubDate: 2026-12-10
 author: "Julian Luneau"
 tags: ["YouTube", "Stratégie", "Acquisition client", "Contenu B2B", "Monétisation"]
+image: "/images/blog/2-5-millions-vues-318-euros-youtube-vrai-business-ailleurs/2-5-millions-vues-youtube.jpg"
 ---
 
 **2,5 millions de vues. 318,51 €.**
@@ -19,6 +20,11 @@ Si vous lisez ces chiffres en vous disant « YouTube, ça ne paie pas », vous a
 ## Le mythe du créateur de contenu qui vit de ses vues
 
 Le discours dominant, vous le connaissez. Faites des vues, activez la monétisation, vivez de la pub. Les gourous YouTube vous vendent des chaînes « automatisées » qui crachent du CPM pendant que vous dormez sur une plage à Bali.
+
+<figure>
+  <a href="/images/blog/2-5-millions-vues-318-euros-youtube-vrai-business-ailleurs/revenus-youtube-studio.webp" target="_blank" rel="noopener"><img src="/images/blog/2-5-millions-vues-318-euros-youtube-vrai-business-ailleurs/revenus-youtube-studio.webp" alt="Revenus estimés de la chaîne dans YouTube Studio : 318,51 euros" width="1100" height="750" loading="lazy" decoding="async"></a>
+  <figcaption>YouTube Studio, onglet Revenus. 318,51 € depuis le début. Brutal, mais libérateur. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Permettez-moi de rire.
 

@@ -4,6 +4,7 @@ description: "J'ai déployé une landing page complète en moins d'une heure, sa
 pubDate: 2026-05-03
 author: "Julian Luneau"
 tags: ["Claude Code", "Vercel", "Site internet", "Landing page", "Création web"]
+image: "/images/blog/creer-site-internet-claude-code-vercel/site-vercel-en-ligne.jpg"
 ---
 
 Vous savez ce qui me tue avec le monde du développement web ? L'idée que créer un site internet, c'est l'affaire des "gens techniques". Des devs avec cinq ans de formation, un terminal ouvert en permanence et une collection de memes sur les frameworks JavaScript.
@@ -13,8 +14,6 @@ En 2025, c'est une excuse qui tient plus.
 J'ai déployé un site internet complet — landing page, témoignages, FAQ, CTA, calendrier intégré — en moins d'une heure. Sans toucher à une ligne de code. En parlant à voix haute.
 
 Voilà exactement ce que j'ai fait, comment ça s'est passé, et ce que ça change concrètement pour vous.
-
-[IMAGE : capture d'écran du site final déployé sur Vercel, vue desktop]
 
 ## La barrière technique est morte. Ce qui reste, c'est votre imagination.
 
@@ -40,7 +39,10 @@ C'est ce troisième mode qu'on utilise pour créer des sites internet.
 
 Le modèle ? Sonnet 4.6. C'est l'équilibre parfait entre performance et rapidité pour le quotidien. Il y a des niveaux supérieurs (notamment vers 4.7), mais pour 95% des cas d'usage, Sonnet fait le job sans forcer.
 
-[IMAGE : schéma des trois modes Claude — Chat, Cowork, Code — avec icônes]
+<figure>
+  <a href="/images/blog/creer-site-internet-claude-code-vercel/trois-modes-claude.webp" target="_blank" rel="noopener"><img src="/images/blog/creer-site-internet-claude-code-vercel/trois-modes-claude.webp" alt="Illustration : Les trois modes : Chat → Cowork → Code" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Il réfléchit, il agit, il construit. Illustration.</figcaption>
+</figure>
 
 ## Le protocole : de l'idée au site en ligne
 
@@ -79,7 +81,10 @@ Et elle est EN LIGNE. Avec une URL Vercel.app opérationnelle.
 
 Je dois avouer que j'ai failli l'utiliser telle quelle — et je suis fondateur d'une boîte d'IA, j'en vois des dizaines par mois.
 
-[IMAGE : vue mobile du site généré — section héro et offres]
+<figure>
+  <a href="/images/blog/creer-site-internet-claude-code-vercel/deploiement-vercel.webp" target="_blank" rel="noopener"><img src="/images/blog/creer-site-internet-claude-code-vercel/deploiement-vercel.webp" alt="Vercel affiche le déploiement en production" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>« Deployed to Production ». Le moment où ça devient réel. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ## Ce que vous devez comprendre sur Vercel (et pourquoi c'est le bon outil)
 
@@ -110,7 +115,10 @@ Ce qui compte désormais, c'est votre capacité à :
 
 Ça, c'est pas technique. C'est de la compétence humaine pure.
 
-[IMAGE : comparaison avant/après — site basique vs site Claude Code — ou screenshot du terminal Claude Code en action]
+<figure>
+  <a href="/images/blog/creer-site-internet-claude-code-vercel/competence-humaine.webp" target="_blank" rel="noopener"><img src="/images/blog/creer-site-internet-claude-code-vercel/competence-humaine.webp" alt="Illustration : liste « Ce qui compte vraiment » : Dire clairement ce que vous voulez, Itérer vite avec l&#x27;agent, Reconnaître un bon résultat" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Rien de technique là-dedans. Illustration.</figcaption>
+</figure>
 
 ## Ce qu'on voit aussi dans nos formations
 

@@ -4,6 +4,7 @@ description: "Bilan comptable, SCPI, dossier juridique : découvrez comment Clau
 pubDate: 2026-08-13
 author: "Julian Luneau"
 tags: ["Claude", "IA", "Productivité", "Professions libérales"]
+image: "/images/blog/claude-design-documents-professionnels-presentations-premium-ia/documents-bruts-presentations.jpg"
 ---
 
 Vous pensez que **Claude Design sert uniquement à générer de jolis visuels** ?
@@ -83,6 +84,11 @@ Pour un cabinet d'expertise comptable, un cabinet de conseil ou un conseiller en
 ## Cas d'usage n°1 : transformer un bilan comptable en présentation pour le dirigeant
 
 Prenons un premier exemple.
+
+<figure>
+  <a href="/images/blog/claude-design-documents-professionnels-presentations-premium-ia/bilan-en-presentation.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-design-documents-professionnels-presentations-premium-ia/bilan-en-presentation.webp" alt="Illustration : tableau de bord « Bilan en clair » : Chiffre d&#x27;affaires 1,9 M€, Capitaux propres 290 000 €" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Mêmes chiffres que le bilan. Enfin regardés. Illustration.</figcaption>
+</figure>
 
 Un expert-comptable doit présenter les résultats annuels d'une entreprise à son dirigeant.
 

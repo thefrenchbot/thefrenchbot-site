@@ -4,6 +4,7 @@ description: "HubSpot, Granola, mails : comment je pilote mes relances depuis Cl
 pubDate: 2026-10-04
 author: "Julian Luneau"
 tags: ["CRM", "HubSpot", "Claude", "Productivité", "Prospection"]
+image: "/images/blog/crm-claude-hubspot-relances-sans-ouvrir/prompt-hubspot-anonymise.jpg"
 ---
 
 **30 000 abonnés sur LinkedIn. Des rendez-vous qualifiés, ou pas, qui tombent chaque semaine.**
@@ -76,6 +77,11 @@ Vous pouvez trouver ça radical. Faites le calcul : combien de minutes perdez-vo
 Soyons honnêtes, c'est le point qui me plaît le plus.
 
 HubSpot est gratuit si vous êtes seul en tant qu'indépendant. Les fonctionnalités sont plus simples que dans la version payante, mais je vous le promets : **je l'utilise à titre gratuit.** Granola aussi, je ne paie rien. Dès que vous êtes deux, HubSpot devient payant. Mais pour structurer votre prospection et votre flux de clients, le ticket d'entrée est nul.
+
+<figure>
+  <a href="/images/blog/crm-claude-hubspot-relances-sans-ouvrir/fonctions-crm.webp" target="_blank" rel="noopener"><img src="/images/blog/crm-claude-hubspot-relances-sans-ouvrir/fonctions-crm.webp" alt="Schéma des fonctions d&#x27;un CRM" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un CRM, c'est ça. Rien de plus sorcier. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Alors l'excuse « je n'ai pas le budget pour un CRM » ne tient plus.
 

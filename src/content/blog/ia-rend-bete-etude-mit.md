@@ -4,6 +4,7 @@ description: "Le MIT a mesuré l'activité cérébrale de 54 personnes utilisant
 pubDate: 2026-04-19
 author: "Julian Luneau"
 tags: ["IA", "Cerveau", "MIT", "ChatGPT", "Productivité", "Analyse"]
+image: "/images/blog/ia-rend-bete-etude-mit/dette-cognitive.jpg"
 ---
 
 Il y a quelques semaines, un titre a enflammé LinkedIn : "ChatGPT rend con."
@@ -27,6 +28,11 @@ Les résultats sont frappants.
 ## Ce que le cerveau révèle vraiment
 
 Le groupe qui utilisait ChatGPT présentait la connectivité neuronale la plus faible des trois. Plus on délègue à l'IA, plus le cerveau passe en mode "veille".
+
+<figure>
+  <a href="/images/blog/ia-rend-bete-etude-mit/trois-groupes-mit.webp" target="_blank" rel="noopener"><img src="/images/blog/ia-rend-bete-etude-mit/trois-groupes-mit.webp" alt="Illustration : comparaison entre « Penser à votre place » (Copier la réponse, Oublier) et « Amplifier votre réflexion » (Réfléchir d&#x27;abord, Challenger, Décider)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le MIT a comparé trois groupes : ChatGPT, Google, cerveau seul. Illustration.</figcaption>
+</figure>
 
 Ce que les chercheurs appellent la **dette cognitive** : vous déléguez aujourd'hui, vous payez intellectuellement demain.
 

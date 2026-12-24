@@ -4,6 +4,7 @@ description: "On me pose cette question toutes les semaines. J'ai fait le tour c
 pubDate: 2026-04-25
 author: "Julian Luneau"
 tags: ["IA", "ChatGPT", "Claude", "Gemini", "Confidentialité", "Données", "Sécurité"]
+image: "/images/blog/chatgpt-claude-gemini-vos-donnees/vos-donnees-ia.jpg"
 ---
 
 On me pose cette question toutes les semaines.
@@ -73,6 +74,11 @@ C'est le passage secret. Moins sexy que Gemini Advanced, mais infiniment plus s�
 | **ChatGPT gratuit** | Chat éphémère obligatoire |
 | **Gemini perso** | À éviter pour données sensibles |
 | **Gemini Workspace** | Solution pro sécurisée (~13,60$/mois) |
+
+<figure>
+  <a href="/images/blog/chatgpt-claude-gemini-vos-donnees/classement-confidentialite.webp" target="_blank" rel="noopener"><img src="/images/blog/chatgpt-claude-gemini-vos-donnees/classement-confidentialite.webp" alt="Illustration : liste « Le classement » : Claude, ChatGPT payant, Gemini" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Mon verdict au moment du test. Vérifiez vos réglages. Illustration.</figcaption>
+</figure>
 
 ## Ce que je fais concrètement
 

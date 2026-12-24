@@ -4,6 +4,7 @@ description: "J'ai comparé ChatGPT Astra 6.2 et Claude sur deux vrais livrables
 pubDate: 2026-11-18
 author: "Julian Luneau"
 tags: ["ChatGPT", "Claude", "Comparatif IA", "Slides", "Création de site"]
+image: "/images/blog/chatgpt-astra-6-2-test-claude-garde-la-main-slides/astra-gpt-6-2-sol.jpg"
 ---
 
 Tout le monde parle de la sortie de ChatGPT Astra 6.2 et Sol 6.2. Moi, j'ai préféré les mettre au travail sur deux vrais livrables : un site internet client et une présentation.
@@ -23,6 +24,11 @@ Honnêtement, je n'ai pas été bluffé. Astra 6 faisait déjà du très bon bou
 ## L'astuce qui change tout : ne partez jamais d'une page blanche
 
 Voilà ce que personne ne vous dit assez. Si vous demandez à une IA « fais-moi un site » sans rien d'autre, vous obtenez du générique. Normal.
+
+<figure>
+  <a href="/images/blog/chatgpt-astra-6-2-test-claude-garde-la-main-slides/partir-d-une-reference.webp" target="_blank" rel="noopener"><img src="/images/blog/chatgpt-astra-6-2-test-claude-garde-la-main-slides/partir-d-une-reference.webp" alt="Illustration : Ne partez jamais de zéro : Référence → Consigne → IA → Résultat net" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Une bonne référence vaut trois paragraphes de prompt. Illustration.</figcaption>
+</figure>
 
 Donnez-lui un modèle.
 

@@ -4,6 +4,7 @@ description: "Le MCP connecte vos outils métier à Claude : mail, calendrier, C
 pubDate: 2026-07-31
 author: "Julian Luneau"
 tags: ["MCP", "Connecteurs", "IA", "Finance", "Productivité"]
+image: "/images/blog/connecteurs-mcp-finance-mode-conversation/mcp-mode-conversation.jpg"
 ---
 
 Une prise secteur. C'est l'image la plus simple que j'ai trouvée pour expliquer le MCP à mes clients. Vous branchez votre téléphone dessus, il recharge, il synchronise, il parle à votre ordinateur. Le MCP, c'est exactement ça, mais pour vos outils métier. Et depuis quelques mois, c'est en train de devenir le nerf de la guerre pour toutes les entreprises qui utilisent l'IA sérieusement.
@@ -20,7 +21,10 @@ Vous savez quoi ? C'est exactement le problème que les MCP règlent.
 
 **Un MCP, c'est un branchement créé par Anthropic** (la société derrière Claude) qui permet de connecter facilement vos outils du quotidien directement à l'IA. Boîte mail, calendrier, CRM, banque, données publiques — tout ce que vous utilisez à longueur de journée peut désormais parler à Claude. Et Claude peut aller y chercher l'information tout seul, sans que vous ayez à faire dix copier-coller.
 
-[IMAGE : schéma illustrant Claude au centre, connecté par des flèches à Gmail, Calendly, Pennylane, Qonto, HubSpot]
+<figure>
+  <a href="/images/blog/connecteurs-mcp-finance-mode-conversation/schema-mcp.webp" target="_blank" rel="noopener"><img src="/images/blog/connecteurs-mcp-finance-mode-conversation/schema-mcp.webp" alt="Illustration : Claude relié à Gmail, Calendly, Pennylane, Qonto, HubSpot" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Dix copier-coller en moins par question posée. Illustration.</figcaption>
+</figure>
 
 ## Ce que ça change concrètement pour votre métier
 

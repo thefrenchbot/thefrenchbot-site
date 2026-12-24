@@ -4,6 +4,7 @@ description: "Comment un auditeur a pris une avance de métier entier avec l'IA 
 pubDate: 2026-06-27
 author: "Julian Luneau"
 tags: ["Audit", "Comptabilité", "Formation", "IA", "Claude"]
+image: "/images/blog/auditeur-financier-ia-une-nuit-deux-jours-formation/auditeur-financier-ia.jpg"
 ---
 
 Une nuit. C'est le temps qu'il a fallu à un auditeur financier pour griller deux jours de formation qu'on avait prévus ensemble.
@@ -30,7 +31,10 @@ Le lendemain, il revient avec des étoiles dans les yeux et un sourire qui en di
 
 C'est énorme.
 
-[IMAGE : capture d'écran d'une analyse de balance générale dans Claude avec annotations]
+<figure>
+  <a href="/images/blog/auditeur-financier-ia-une-nuit-deux-jours-formation/balance-generale-annotee.webp" target="_blank" rel="noopener"><img src="/images/blog/auditeur-financier-ia-une-nuit-deux-jours-formation/balance-generale-annotee.webp" alt="Illustration : documents (Balance, Grand livre, Notes) transformés en « Analyse annotée »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La balance ne change pas. Le temps passé dessus, si. Illustration.</figcaption>
+</figure>
 
 ## Quatre cas d'usage, et ce qu'ils changent vraiment
 
@@ -62,7 +66,10 @@ Parce que voilà la vraie question qu'il faut se poser : Claude aujourd'hui, est
 
 **Votre expertise métier ne va pas s'effacer. Elle va devoir s'ancrer ailleurs.**
 
-[IMAGE : visuel artefact généré montrant la synthèse d'audit, charte sombre/violet]
+<figure>
+  <a href="/images/blog/auditeur-financier-ia-une-nuit-deux-jours-formation/synthese-audit.webp" target="_blank" rel="noopener"><img src="/images/blog/auditeur-financier-ia-une-nuit-deux-jours-formation/synthese-audit.webp" alt="Illustration : tableau de bord « Synthèse d&#x27;audit » : Produits, Charges, Résultat" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Une synthèse que le client lit vraiment. Illustration.</figcaption>
+</figure>
 
 ## Ce que ça change concrètement pour votre cabinet
 

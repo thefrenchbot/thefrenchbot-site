@@ -4,6 +4,7 @@ description: "Un dirigeant vend sa boîte. Il encaisse. Et personne ne l'appelle
 pubDate: 2026-10-15
 author: "Julian Luneau"
 tags: ["IA", "Prospection", "Finance", "Claude", "BODACC"]
+image: "/images/blog/cgp-prospection-claude-bodacc/claude-donnees.jpg"
 ---
 
 Un chef d'entreprise vend sa société. Le virement tombe. Quelques semaines plus tard, sa boîte mail déborde de messages de conseillers en gestion de patrimoine.
@@ -72,6 +73,11 @@ J'ai poussé le vice plus loin. J'ai fait mettre en ligne un site entièrement p
 De A à Z. Avec Claude.
 
 Maintenant, mettez-vous à la place du dirigeant. Un conseiller vous écrit : "Vous avez une SCI avec un associé, voici trois pistes concrètes, SCPI, private equity, assurance-vie, et une simulation chiffrée que vous pouvez modifier vous-même." Face aux dizaines de messages vides que vous recevez, lequel vous décroche un rendez-vous ?
+
+<figure>
+  <a href="/images/blog/cgp-prospection-claude-bodacc/simulateur-patrimonial.webp" target="_blank" rel="noopener"><img src="/images/blog/cgp-prospection-claude-bodacc/simulateur-patrimonial.webp" alt="Simulateur patrimonial affichant un gain de 156 930 euros" width="1304" height="769" loading="lazy" decoding="async"></a>
+  <figcaption>Le simulateur préparé avant le rendez-vous. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Faites le calcul.
 

@@ -4,6 +4,7 @@ description: "NotebookLM de Google transforme vos PDF, audios et vidéos en podc
 pubDate: 2026-06-25
 author: "Julian Luneau"
 tags: ["NotebookLM", "Google", "IA", "Productivité", "Formation"]
+image: "/images/blog/notebooklm-pdf-podcast-video-quiz/pdf-podcast-video-quiz.jpg"
 ---
 
 48 millions de visites par mois. Une croissance de 120 % par trimestre.
@@ -35,6 +36,11 @@ L'outil ne pioche que dans **vos** documents. Il n'invente pas, il ne va pas che
 ## Cas concret : la facturation électronique pour les cabinets comptables
 
 J'accompagne des cabinets d'experts-comptables. Et il y a un sujet qui leur tombe dessus en septembre 2026 : la facturation électronique obligatoire.
+
+<figure>
+  <a href="/images/blog/notebooklm-pdf-podcast-video-quiz/quiz-notebooklm.webp" target="_blank" rel="noopener"><img src="/images/blog/notebooklm-pdf-podcast-video-quiz/quiz-notebooklm.webp" alt="Quiz et lecteur podcast générés par NotebookLM" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Quiz et podcast, depuis les mêmes sources. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Pour un comptable, c'est énorme. Les entreprises qui ne suivront pas s'exposent à des blocages de paiement immédiats, et même à des sanctions.
 

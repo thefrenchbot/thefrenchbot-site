@@ -4,6 +4,7 @@ description: "354 000 mots dictés avec Whisperflow. Pourquoi le speech-to-text 
 pubDate: 2026-06-13
 author: "Julian Luneau"
 tags: ["Whisperflow", "Speech-to-text", "Productivité", "IA", "Outils"]
+image: "/images/blog/whisperflow-speech-to-text-3-fois-plus-vite/whisperflow-voix-texte.jpg"
 ---
 
 354 000 mots. C'est ce que j'ai dicté à ma machine depuis que j'utilise Whisperflow.
@@ -15,8 +16,6 @@ Si vous me lisez depuis un moment, vous savez que je ne recommande pas des outil
 Voilà pourquoi.
 
 ---
-
-[IMAGE : capture d'écran ou illustration du flux vocal → texte, style dark tech]
 
 ## Pourquoi le speech to text est (enfin) sérieux en 2026
 
@@ -52,7 +51,10 @@ Whisperflow fait trois choses que les autres ne font pas :
 
 ---
 
-[IMAGE : démo de Whisperflow en train de transcrire dans Gmail — style interface dark]
+<figure>
+  <a href="/images/blog/whisperflow-speech-to-text-3-fois-plus-vite/dictee-gmail.webp" target="_blank" rel="noopener"><img src="/images/blog/whisperflow-speech-to-text-3-fois-plus-vite/dictee-gmail.webp" alt="Illustration : brouillon de mail « C&#x27;est d&#x27;accord pour mardi »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Vous parlez. Le mail s'écrit. Illustration.</figcaption>
+</figure>
 
 ## La démo concrète qui m'a convaincu
 
@@ -84,7 +86,10 @@ Ne l'ignorez pas. Évaluez-le.
 
 ---
 
-[IMAGE : capture du tableau de bord Whisperflow avec stats (127 mpm, 20K flows)]
+<figure>
+  <a href="/images/blog/whisperflow-speech-to-text-3-fois-plus-vite/statistiques-dictee.webp" target="_blank" rel="noopener"><img src="/images/blog/whisperflow-speech-to-text-3-fois-plus-vite/statistiques-dictee.webp" alt="Tableau de statistiques de Wispr Flow" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Mes statistiques de dictée. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ## Ce que ça change concrètement dans mon quotidien
 

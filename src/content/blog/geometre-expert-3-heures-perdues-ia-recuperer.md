@@ -4,6 +4,7 @@ description: "Mails clients, règlements de copropriété, notes de terrain : 3 
 pubDate: 2026-07-20
 author: "Julian Luneau"
 tags: ["IA", "Géomètre-expert", "Productivité", "Claude", "Formation"]
+image: "/images/blog/geometre-expert-3-heures-perdues-ia-recuperer/geometre-3-heures.jpg"
 ---
 
 Trois moments de votre journée bouffent votre temps sans que vous ne vous en rendiez compte : répondre aux mails clients, éplucher un règlement de copropriété de 60 pages, et retranscrire vos notes de terrain une fois revenu au bureau.
@@ -37,6 +38,11 @@ Simple, basique. Mais ça marche.
 ## Cas d'usage n°2 : croiser un règlement de copropriété et un PLU sans y passer l'après-midi
 
 Deuxième dossier : un règlement de copropriété. Vous devez retrouver les lots de votre client, ses tantièmes — c'est-à-dire sa quote-part réelle dans le bâtiment —, les parties communes, et vérifier s'il y a des incohérences.
+
+<figure>
+  <a href="/images/blog/geometre-expert-3-heures-perdues-ia-recuperer/croiser-reglement-et-plan.webp" target="_blank" rel="noopener"><img src="/images/blog/geometre-expert-3-heures-perdues-ia-recuperer/croiser-reglement-et-plan.webp" alt="Illustration : documents (Règlement, Plan, Relevé) transformés en « Points à vérifier »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>L'IA soulève les lièvres. Vous décidez. Illustration.</figcaption>
+</figure>
 
 Le document fait plusieurs dizaines de pages. Vous pouvez le lire ligne par ligne. Ou vous pouvez le donner à l'IA et lui poser directement la question.
 

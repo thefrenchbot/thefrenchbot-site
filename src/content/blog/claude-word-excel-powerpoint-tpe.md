@@ -4,13 +4,12 @@ description: "Claude produit désormais des documents, diapositives, tableurs, t
 pubDate: 2026-11-23
 author: "Julian Luneau"
 tags: ["Claude", "Artefacts", "TPE", "Productivité", "Outils IA"]
+image: "/images/blog/claude-word-excel-powerpoint-tpe/claude-ai-pro.jpg"
 ---
 
 Word. PowerPoint. Excel.
 
 Trois logiciels que vous ouvrez sans doute chaque jour. Et Claude vient de poser son équivalent de chacun dans la même fenêtre : documents, diapositives, feuilles de calcul. Avec, en prime, des tableaux de bord, un tableau blanc, du design et de la vidéo animée.
-
-[IMAGE : capture de l'onglet Artefacts de Claude avec les différents formats]
 
 ## Claude ne se contente plus de répondre. Il produit.
 
@@ -40,7 +39,10 @@ C'est énorme.
 
 Et vous n'êtes pas enfermé : Claude Slides exporte vers PowerPoint, Google Slides et PDF. Une présentation animée mérite tout de même une vérification après export, avant de la projeter devant un client.
 
-[IMAGE : une diapositive créée avec Claude Slides]
+<figure>
+  <a href="/images/blog/claude-word-excel-powerpoint-tpe/presentation-generee-claude.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-word-excel-powerpoint-tpe/presentation-generee-claude.webp" alt="Présentation de 40 slides générée à partir d&#x27;un brief" width="1187" height="664" loading="lazy" decoding="async"></a>
+  <figcaption>Un brief d'un côté, une présentation complète de l'autre. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ### Claude Sheets : prometteur, mais ne jetez pas Excel
 
@@ -60,7 +62,10 @@ Pour un dirigeant, c'est la différence entre subir son fichier comptable et le 
 
 Mon bémol ? Claude écrit trop. Sur un tableau de bord, on veut voir, pas lire un roman. Demandez-lui dès le départ de limiter le texte au strict nécessaire.
 
-[IMAGE : tableau de bord financier avec rentabilité et trésorerie, données fictives]
+<figure>
+  <a href="/images/blog/claude-word-excel-powerpoint-tpe/tableau-de-bord-financier.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-word-excel-powerpoint-tpe/tableau-de-bord-financier.webp" alt="Illustration : tableau de bord « Pilotage financier » : Rentabilité, Trésorerie, Charges" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>On veut voir, pas lire un roman. Données fictives.</figcaption>
+</figure>
 
 ### Claude Whiteboards, le schéma à la demande
 
@@ -74,7 +79,10 @@ Aïe.
 
 Cinq minutes devant une caméra, c'est long. Ne comptez pas dessus pour improviser en pleine réunion sans l'avoir testé avant. Et oui, j'en ai profité pour ajouter un soleil. En Bourgogne, il fallait bien le trouver quelque part.
 
-[IMAGE : le schéma Claude, e-mails, calendrier et Notion sur le tableau blanc]
+<figure>
+  <a href="/images/blog/claude-word-excel-powerpoint-tpe/schema-tableau-blanc.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-word-excel-powerpoint-tpe/schema-tableau-blanc.webp" alt="Illustration : Claude relié à E-mails, Calendrier, Notion" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le schéma, propre. Sans les cinq minutes d'attente. Illustration.</figcaption>
+</figure>
 
 ### Claude Design, pour voir avant de construire
 

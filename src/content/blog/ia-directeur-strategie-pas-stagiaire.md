@@ -4,6 +4,7 @@ description: "Deux cas concrets — comité de pilotage et appel d'offres RH —
 pubDate: 2026-09-07
 author: "Julian Luneau"
 tags: ["IA en entreprise", "Stratégie", "TPE PME", "Cas concrets", "Formation IA"]
+image: "/images/blog/ia-directeur-strategie-pas-stagiaire/ia-directeur-strategie.jpg"
 ---
 
 17 ans d'expérience. 2 400 à 5 000 salariés gérés. Et une IA qui, en trois minutes, trouve les trous dans son CV avant même que le client les voie.
@@ -14,7 +15,10 @@ Cette semaine, j'ai bossé sur deux cas concrets avec un client : préparer un c
 
 Voilà ce que j'ai appris.
 
-[IMAGE : illustration d'un dirigeant en réunion de comité de pilotage, écran affichant des indicateurs rouge/orange]
+<figure>
+  <a href="/images/blog/ia-directeur-strategie-pas-stagiaire/comite-de-pilotage.webp" target="_blank" rel="noopener"><img src="/images/blog/ia-directeur-strategie-pas-stagiaire/comite-de-pilotage.webp" alt="Illustration : tableau de bord « Comité de pilotage » : Planning, Budget, Risques" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>L'enjeu, c'est de ne pas se planter devant un board. Illustration.</figcaption>
+</figure>
 
 ## Le problème : vous demandez à l'IA de faire du junior
 
@@ -36,7 +40,10 @@ C'est là que ça devient intéressant : l'IA recommande de présenter le 2 déc
 
 Et cerise sur le gâteau : une conduite du changement accélérée était demandée, sans qu'aucun budget complémentaire soit identifié pour la financer. Ça, c'est le genre de trou qui coûte cher trois mois plus tard.
 
-[IMAGE : capture d'écran symbolique d'une matrice comparant planning prévu vs réalité, avec des écarts en rouge]
+<figure>
+  <a href="/images/blog/ia-directeur-strategie-pas-stagiaire/prevu-vs-realite.webp" target="_blank" rel="noopener"><img src="/images/blog/ia-directeur-strategie-pas-stagiaire/prevu-vs-realite.webp" alt="Illustration : tableau « Prévu contre réalité » (Sujet, Prévu, Constat)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le genre de trou qui coûte cher trois mois plus tard. Illustration.</figcaption>
+</figure>
 
 ## Cas n°2 : la réponse à un appel d'offres, sans y passer trois jours
 

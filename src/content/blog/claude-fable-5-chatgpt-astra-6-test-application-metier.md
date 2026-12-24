@@ -4,6 +4,7 @@ description: "Test grandeur nature de Claude Fable 5 et ChatGPT Astra 6 sur des 
 pubDate: 2026-09-18
 author: "Julian Luneau"
 tags: ["Claude", "ChatGPT", "Vibe Coding", "TPE-PME", "Test"]
+image: "/images/blog/claude-fable-5-chatgpt-astra-6-test-application-metier/fable-5-vs-astra-6.jpg"
 ---
 
 28 euros dépensés. Un outil de pilotage commercial. Zéro fonctionnalité qui marche.
@@ -13,8 +14,6 @@ Voilà le bilan d'un de mes tests. Pas d'un modèle bas de gamme, mais de Claude
 Aïe.
 
 Je viens de mettre face à face Claude Fable 5 et ChatGPT Astra 6. Trois démos, trois cas d'usage concrets, pas de benchmark théorique. Et je vais vous dire ce que personne ne vous dit dans les vidéos "regardez, j'ai créé une app en 30 secondes".
-
-[IMAGE : capture du duel Fable 5 vs Astra 6 côte à côte]
 
 ## Le match : trois cas d'usage, zéro triche
 
@@ -36,7 +35,10 @@ Permettez-moi de rire.
 
 Le terrain raconte autre chose. Je forme et j'accompagne des entreprises depuis 2024, plus de 110 à ce jour. Le schéma est toujours le même : la démo est bluffante, l'usage réel est un autre sujet.
 
-[IMAGE : capture d'une vidéo virale "j'ai créé une app en 30 secondes"]
+<figure>
+  <a href="/images/blog/claude-fable-5-chatgpt-astra-6-test-application-metier/mythe-une-phrase-une-app.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-fable-5-chatgpt-astra-6-test-application-metier/mythe-une-phrase-une-app.webp" alt="Illustration : comparaison entre « La vidéo virale » (Une phrase, 30 secondes, Une appli) et « Le terrain » (Des allers-retours, Des tests, Des corrections)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La démo bluffe. L'usage réel est un autre sujet. Illustration.</figcaption>
+</figure>
 
 ## Démo 2 : le carnet de matériel pour géomètres
 
@@ -44,7 +46,10 @@ Côté Claude, je dialogue et je demande de créer le fichier index. L'outil s'e
 
 Côté ChatGPT, j'ai généré la même version du carnet. Et sur l'interface, je suis largement convaincu. Le parc de matériel s'affiche proprement, je peux ouvrir la fiche d'une station totale, tout est lisible. Sur le visuel, il marque des points. C'est vrai.
 
-[IMAGE : capture de l'interface du carnet de matériel généré par ChatGPT]
+<figure>
+  <a href="/images/blog/claude-fable-5-chatgpt-astra-6-test-application-metier/carnet-materiel-geometre.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-fable-5-chatgpt-astra-6-test-application-metier/carnet-materiel-geometre.webp" alt="Illustration : liste « Carnet de matériel » : Station totale, Récepteur GNSS, Trépied" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>L'affichage est propre. Reste à voir ce qu'il y a dessous. Illustration.</figcaption>
+</figure>
 
 Puis je passe aux choses sérieuses. Je planifie une maintenance sur la station totale : désignation, numéro de service, note pour le fournisseur. J'enregistre.
 
@@ -64,7 +69,10 @@ Je voulais un outil simple. Quand j'ai un nouveau prospect, je le saisis. Je voi
 
 Petit détail de contexte : je n'avais plus de crédits Astra 6 à ce moment-là. J'ai donc construit celui-ci avec Fable 5. Et Fable 5, ça consomme. J'ai dépensé près de 28 euros sur cette session. Le budget se voit vite.
 
-[IMAGE : capture du compteur de consommation à 28 euros]
+<figure>
+  <a href="/images/blog/claude-fable-5-chatgpt-astra-6-test-application-metier/28-euros.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-fable-5-chatgpt-astra-6-test-application-metier/28-euros.webp" alt="Illustration : 28 € dépensés sur une seule session" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Puissant, oui. Gratuit, non. Illustration.</figcaption>
+</figure>
 
 Le résultat ? Je suis déçu, et je le dis sans détour. Très peu de fonctionnalités, voire aucune, qui marchent. Impossible d'ajouter un nouveau prospect. La fonction la plus basique du produit.
 
@@ -80,7 +88,10 @@ Trois enseignements, tirés de ce que je vois chez mes clients.
 
 **Le modèle le plus puissant n'est pas toujours celui qu'il faut payer.** Sur une automatisation, je démarre avec Fable 5 pour poser la logique, puis je descends progressivement vers des modèles moins gourmands quand le système est stable. Brutal, mais libérateur : votre facture baisse et la qualité reste.
 
-[IMAGE : schéma de la stratégie de descente de modèle — gros modèle pour la logique, petit modèle pour la production]
+<figure>
+  <a href="/images/blog/claude-fable-5-chatgpt-astra-6-test-application-metier/descente-de-modele.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-fable-5-chatgpt-astra-6-test-application-metier/descente-de-modele.webp" alt="Illustration : Descendre en gamme, au bon moment : Fable 5 pour la logique → Système stable → Modèle léger → Facture allégée" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le gros moteur pour démarrer. Le petit pour rouler. Illustration.</figcaption>
+</figure>
 
 ## Ce qu'il faut retenir
 

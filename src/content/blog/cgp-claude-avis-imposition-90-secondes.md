@@ -4,6 +4,7 @@ description: "Un avis d'imposition uploadé dans Claude, et en moins de deux min
 pubDate: 2026-06-02
 author: "Julian Luneau"
 tags: ["CGP", "Claude", "Patrimoine", "Fiscalité", "IA"]
+image: "/images/blog/cgp-claude-avis-imposition-90-secondes/avis-imposition-90-secondes.jpg"
 ---
 
 Un avis d'imposition. Un fichier PDF banal que vous avez sous les yeux 10 fois par semaine.
@@ -15,8 +16,6 @@ Vous avez peut-être levé un sourcil. Bien.
 Parce que ce n'est pas du hype, c'est ce que je montre depuis plusieurs mois à des professionnels du patrimoine. Et les résultats sont là.
 
 ---
-
-[IMAGE : capture écran Claude analysant un avis d'imposition, scoring couleur visible]
 
 ---
 
@@ -42,7 +41,10 @@ Vous repartez en rendez-vous avec une feuille de route. Pas des notes griffonné
 
 ---
 
-[IMAGE : exemple de scoring couleur généré par Claude sur l'analyse patrimoine]
+<figure>
+  <a href="/images/blog/cgp-claude-avis-imposition-90-secondes/scoring-patrimoine.webp" target="_blank" rel="noopener"><img src="/images/blog/cgp-claude-avis-imposition-90-secondes/scoring-patrimoine.webp" alt="Illustration : liste « Leviers à creuser » : Assurance-vie, PER, Déficit foncier, Transmission" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Vous arrivez au rendez-vous avec une feuille de route. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -78,7 +80,10 @@ Vous savez quoi ? C'est littéralement ce que font les CGP que j'accompagne. Et 
 
 ---
 
-[IMAGE : deux fenêtres Claude ouvertes en parallèle, métaphore flux de travail CGP]
+<figure>
+  <a href="/images/blog/cgp-claude-avis-imposition-90-secondes/deux-fenetres.webp" target="_blank" rel="noopener"><img src="/images/blog/cgp-claude-avis-imposition-90-secondes/deux-fenetres.webp" alt="Illustration : comparaison entre « Fenêtre 1 » (Avis d&#x27;imposition, En cours) et « Fenêtre 2 » (Bilan patrimonial, Vous relisez, Livrable prêt)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Pendant que l'une tourne, vous gérez l'autre. Illustration.</figcaption>
+</figure>
 
 ---
 

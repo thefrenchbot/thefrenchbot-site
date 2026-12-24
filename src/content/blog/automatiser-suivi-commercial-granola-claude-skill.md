@@ -4,6 +4,7 @@ description: "Transcription, mail de relance, devis et CRM : comment une seule c
 pubDate: 2026-08-24
 author: "Julian Luneau"
 tags: ["Automatisation", "Claude", "Productivité"]
+image: "/images/blog/automatiser-suivi-commercial-granola-claude-skill/un-appel-quatre-livrables.jpg"
 ---
 
 12 pages de transcription. Un mail de relance rédigé. Un devis généré. Une fiche client poussée dans mon CRM. Temps passé : le temps de taper "/recap".
@@ -23,6 +24,11 @@ Le vrai sujet n'est pas là. Le vrai sujet, c'est ce que vous faites de cette tr
 ## Un appel, quatre livrables, zéro effort
 
 Je prends un exemple réel : un appel avec Dorothée, qui dirige un cabinet de conseil comptable et me contacte pour se former à Claude et mettre en place des automatisations.
+
+<figure>
+  <a href="/images/blog/automatiser-suivi-commercial-granola-claude-skill/granola-connecte.webp" target="_blank" rel="noopener"><img src="/images/blog/automatiser-suivi-commercial-granola-claude-skill/granola-connecte.webp" alt="Connecteur Granola affiché comme connecté dans Claude" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le connecteur Granola, branché à Claude. Extrait de ma vidéo.</figcaption>
+</figure>
 
 12 pages de transcription mot par mot. Elle parle, je parle, tout est capturé. Et là, au lieu de m'asseoir pour rédiger un compte-rendu, taper un mail de remerciement, bricoler une proposition commerciale et enfin aller mettre à jour mon CRM — quatre tâches, facilement une heure de travail administratif — je tape une commande.
 

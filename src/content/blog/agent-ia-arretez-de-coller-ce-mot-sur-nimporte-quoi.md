@@ -4,6 +4,7 @@ description: "Un chat n'est pas un agent. Une tâche planifiée non plus. Voici 
 pubDate: 2026-11-15
 author: "Julian Luneau"
 tags: ["Agent IA", "Automatisation", "WhatsApp", "Instinct", "Productivité"]
+image: "/images/blog/agent-ia-arretez-de-coller-ce-mot-sur-nimporte-quoi/agent-ia-top-5-outils.jpg"
 ---
 
 **Si vous devez lui dire quoi faire, ce n'est pas un agent.**
@@ -26,7 +27,10 @@ Concrètement, ça élimine beaucoup de monde :
 
 Je sais, ça vexe. Beaucoup de produits vendus "agents" sont de l'automatisation avec un joli nom. Je n'ai rien contre l'automatisation, je la déploie tous les jours chez mes clients. Je veux juste qu'on appelle les choses par leur nom.
 
-<!-- IMAGE : schéma en trois colonnes "Chat / Automatisation / Agent", avec la question "Qui déclenche l'action ?" en fil rouge -->
+<figure>
+  <a href="/images/blog/agent-ia-arretez-de-coller-ce-mot-sur-nimporte-quoi/qui-declenche.webp" target="_blank" rel="noopener"><img src="/images/blog/agent-ia-arretez-de-coller-ce-mot-sur-nimporte-quoi/qui-declenche.webp" alt="Illustration : Qui déclenche l&#x27;action ? : Chat : vous → Automatisation : une règle → Agent : lui" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Posez cette question au vendeur. Regardez son visage. Illustration.</figcaption>
+</figure>
 
 ## Mon test : un agent qui vit dans WhatsApp
 
@@ -44,7 +48,10 @@ Si vous utilisez l'IA au quotidien, vous savez ce que ça vaut. Un outil qui dit
 
 Il a même calculé qu'avec un train de retour en fin d'après-midi, je devais quitter la salle assez tôt pour ne pas être juste côté gare. Ça, c'est le boulot d'un assistant. Un vrai.
 
-<!-- IMAGE : capture anonymisée du récap de déplacement généré dans WhatsApp -->
+<figure>
+  <a href="/images/blog/agent-ia-arretez-de-coller-ce-mot-sur-nimporte-quoi/agent-instinct-voyage.webp" target="_blank" rel="noopener"><img src="/images/blog/agent-ia-arretez-de-coller-ce-mot-sur-nimporte-quoi/agent-instinct-voyage.webp" alt="Page de voyage préparée par l&#x27;agent Instinct" width="1324" height="622" loading="lazy" decoding="async"></a>
+  <figcaption>Un agent qui agit, ça ressemble à ça : Instinct prépare le voyage au lieu de vous expliquer comment faire. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ## La démo live : trois jours à Barcelone (fictifs)
 

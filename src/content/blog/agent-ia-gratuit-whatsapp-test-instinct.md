@@ -4,6 +4,7 @@ description: "Un agent IA qui tourne sur WhatsApp, branché sur vos mails, votre
 pubDate: 2026-11-08
 author: "Julian Luneau"
 tags: ["Agent IA", "WhatsApp", "Productivité", "Instinct", "Formation IA"]
+image: "/images/blog/agent-ia-gratuit-whatsapp-test-instinct/il-ne-repond-pas-il-agit.jpg"
 ---
 
 Il y a deux mois, j'ai failli perdre mon site internet.
@@ -45,6 +46,11 @@ C'est énorme. Et c'est exactement ce qui doit vous faire réfléchir.
 ## Le piège : quand c'est gratuit, qui paie ?
 
 Permettez-moi de gâcher la fête cinq minutes.
+
+<figure>
+  <a href="/images/blog/agent-ia-gratuit-whatsapp-test-instinct/zero-euro-beta.webp" target="_blank" rel="noopener"><img src="/images/blog/agent-ia-gratuit-whatsapp-test-instinct/zero-euro-beta.webp" alt="Slide « 0 € », gratuit pendant la bêta" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Zéro euro pendant la bêta. La nuance compte. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Un outil qui lit vos mails, voit votre agenda et écoute vos appels, c'est un outil qui connaît votre activité mieux que votre associé. Et celui-ci est gratuit. Faites le calcul.
 

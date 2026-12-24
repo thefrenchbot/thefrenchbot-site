@@ -4,6 +4,7 @@ description: "Anthropic lance les artefacts dans Claude : dashboards, tableurs, 
 pubDate: 2026-11-09
 author: "Julian Luneau"
 tags: ["Claude", "Anthropic", "Productivité", "TPE"]
+image: "/images/blog/claude-artefacts-excel-powerpoint-tableau-blanc/tableau-blanc-claude.jpg"
 ---
 
 Il y a 24 heures, Anthropic a posé une nouvelle fonctionnalité sur la gauche de votre écran Claude : les **artefacts**.
@@ -23,6 +24,11 @@ Je vous fais le tour du propriétaire, sans jargon.
 **Les tableaux blancs.** Vous écrivez du texte, vous tracez, vous ajoutez des bulles, des ronds, des carrés, des stickers. Vous pouvez même dessiner à la main. Et vous pouvez demander à Claude d'intervenir directement dans le tableau, en lui écrivant ce que vous voulez voir apparaître.
 
 **Design.** Plaquettes commerciales, prototypes de sites internet. J'ai testé avec une agence immobilière : je lui ai donné quelques photos, je lui ai demandé un site avec des biens à vendre, et j'ai eu un prototype construit de A à Z. Pas un produit fini, un prototype, mais de quoi montrer à un client ce qu'on veut avant d'engager un centime.
+
+<figure>
+  <a href="/images/blog/claude-artefacts-excel-powerpoint-tableau-blanc/types-artefacts-claude.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-artefacts-excel-powerpoint-tableau-blanc/types-artefacts-claude.webp" alt="Les types d&#x27;artefacts proposés par Claude au moment de créer un nouveau document" width="715" height="295" loading="lazy" decoding="async"></a>
+  <figcaption>Le menu de création des artefacts : vous choisissez le format avant d'écrire la moindre ligne. Extrait de ma vidéo.</figcaption>
+</figure>
 
 **Les slides.** Là aussi, attaque frontale, cette fois contre PowerPoint. J'ai testé avec un cabinet comptable avec qui je travaille : en quelques instants, des diapositives de bonne qualité, entièrement modifiables. Une idée en plus, trois fuites de données à ajouter ? Vous tapez directement dans la slide.
 

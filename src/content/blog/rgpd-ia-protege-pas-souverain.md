@@ -4,6 +4,7 @@ description: "Sécurité des données et souveraineté numérique sont deux chos
 pubDate: 2026-07-17
 author: "Julian Luneau"
 tags: ["RGPD", "IA", "Cloud Act", "Souveraineté", "AI Act"]
+image: "/images/blog/rgpd-ia-protege-pas-souverain/rgpd-plans-entreprise.jpg"
 ---
 
 Aucune juridiction américaine n'a encore actionné le Cloud Act contre une entreprise d'IA.
@@ -56,6 +57,11 @@ Vous n'êtes pas souverain de vos données. Et vous ne l'étiez déjà pas avant
 ## « Prenez Mistral alors » — pas si vite
 
 L'objection arrive toujours : « Bah je prends du français, du Mistral, et je suis tranquille. »
+
+<figure>
+  <a href="/images/blog/rgpd-ia-protege-pas-souverain/dependance-americaine.webp" target="_blank" rel="noopener"><img src="/images/blog/rgpd-ia-protege-pas-souverain/dependance-americaine.webp" alt="Illustration : Protégé n&#x27;est pas souverain. Le contrat vous couvre. La dépendance reste." width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Deux sujets différents. Ne les mélangez pas. Illustration.</figcaption>
+</figure>
 
 Arf. Pas si simple.
 

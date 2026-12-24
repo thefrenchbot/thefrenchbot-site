@@ -4,6 +4,7 @@ description: "Fable 5.2 est sorti et était inclus dans les abonnements Pro. Tro
 pubDate: 2026-11-15
 author: "Julian Luneau"
 tags: ["Claude", "Fable 5", "IA", "Productivité", "TPE PME"]
+image: "/images/blog/fable-5-2-ne-gaspillez-pas-modele-puissant-sur-vos-mails/5-tests-claude-fable-5-2.jpg"
 ---
 
 Un abonnement à 20 $ par mois. Le modèle le plus puissant du marché, inclus dans l'offre.
@@ -11,8 +12,6 @@ Un abonnement à 20 $ par mois. Le modèle le plus puissant du marché, inclus d
 Fable 5.2 vient de sortir, et il a été inclus dans les abonnements Pro jusqu'au 16 novembre. Aujourd'hui, c'est le 17. Vérifiez votre forfait avant de lire la suite, parce que la fenêtre d'essai gratuit a peut-être déjà fermé.
 
 Le vrai sujet n'est pas la date. C'est ce que vous faites quand un nouveau modèle sort. La plupart des gens l'utilisent comme l'ancien, et ils ne voient aucune différence.
-
-[IMAGE : capture de l'annonce Claude Fable 5.2 avec la mention de l'inclusion dans l'abonnement Pro]
 
 ---
 
@@ -44,7 +43,10 @@ Il a tout fait. La vidéo est construite à partir du contenu du site, les dates
 
 Faites le calcul. Une vidéo comme celle-ci, c'est 100, 200, voire 300 € chez un webdesigner. Là, c'est une conversation.
 
-[IMAGE : extrait de la vidéo promotionnelle générée, avec la photo de profil en fin de séquence]
+<figure>
+  <a href="/images/blog/fable-5-2-ne-gaspillez-pas-modele-puissant-sur-vos-mails/video-motion-immersion-paris.webp" target="_blank" rel="noopener"><img src="/images/blog/fable-5-2-ne-gaspillez-pas-modele-puissant-sur-vos-mails/video-motion-immersion-paris.webp" alt="Vidéo motion design générée pour l&#x27;Immersion Paris des 11 et 12 janvier 2027" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Une des vidéos sorties du test : l'annonce de l'Immersion Paris, sans ouvrir un logiciel de montage.</figcaption>
+</figure>
 
 J'ai poussé plus loin : je lui ai demandé d'intégrer la vidéo à mon site, sous forme de pop-up. Il l'a fait.
 

@@ -4,6 +4,7 @@ description: "Comment un avocat peut utiliser Claude connecté à Légifrance po
 pubDate: 2025-08-24
 author: "Julian Luneau"
 tags: ["IA pour avocats", "Claude", "Légifrance", "Productivité"]
+image: "/images/blog/une-minute-repondre-conclusions-adverses-avocat-ia/conclusions-adverses.jpg"
 ---
 
 Une minute. C'est le temps qu'il a fallu à une intelligence artificielle pour éplucher des conclusions adverses et sortir une ébauche de réponse structurée, argument par argument.
@@ -23,6 +24,11 @@ C'est exactement là que Claude, l'IA d'Anthropic, change la donne — pas en é
 ## Le dossier fait tout. Le prompt, c'est accessoire.
 
 Prenons un cas réel, testé en démo pour un cabinet. Client : SAS Novatech. Litige : un prestataire lui a livré un site internet qui ne fonctionne pas. Novatech a déjà versé 14 400 €, refuse de payer le solde, le prestataire réclame son dû et attaque en justice.
+
+<figure>
+  <a href="/images/blog/une-minute-repondre-conclusions-adverses-avocat-ia/reponse-aux-conclusions.webp" target="_blank" rel="noopener"><img src="/images/blog/une-minute-repondre-conclusions-adverses-avocat-ia/reponse-aux-conclusions.webp" alt="Illustration : documents (Conclusions, Pièces, Contrat) transformés en « Premier jet »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La recherche s'accélère. La vérification reste à vous. Illustration.</figcaption>
+</figure>
 
 On donne à Claude l'intégralité du dossier — la conclusion rédigée pour le client, la conclusion adverse, les pièces, le bon de commande, une mise en demeure. Pas un résumé à la va-vite. Le dossier complet, dans un espace de travail dédié.
 

@@ -4,6 +4,7 @@ description: "ChatGPT, NotebookLM, Claude, Whisperflow — les quatre seuls outi
 pubDate: 2026-07-22
 author: "Julian Luneau"
 tags: ["Outils IA", "Productivité", "TPE", "ChatGPT", "Claude", "NotebookLM"]
+image: "/images/blog/quatre-outils-ia-indispensables-tpe-pme/quatre-outils-tpe.jpg"
 ---
 
 Quatre. Pas dix, pas vingt. Quatre outils.
@@ -17,8 +18,6 @@ Arf. Je sais ce que vous pensez : encore une liste d'outils IA à la mode. Sauf 
 On me demande sans arrêt : "Julian, quel logiciel IA je dois utiliser ?" Et la vraie réponse, c'est qu'il n'y a pas UN outil miracle. Il y en a plusieurs, chacun avec un rôle précis. Le dirigeant de TPE qui teste quinze applications en même temps et qui ne maîtrise aucune — c'est le scénario catastrophe. Celui qui se limite à trois ou quatre outils bien choisis, bien connectés entre eux — c'est celui qui gagne du temps, pour de vrai.
 
 Parce que oui, on vous promet pas la Wi-Fi, on vous promet une bonne connexion. Et une bonne connexion, ça se construit avec un nombre limité d'outils que vous maîtrisez à fond, pas une collection de gadgets.
-
-[IMAGE : schéma des quatre outils gravitant autour d'un centre professionnel]
 
 ## ChatGPT : la fabrique à visuels
 
@@ -42,7 +41,10 @@ Mais je m'en sers aussi pour un usage bien plus pratico-pratique : la transcript
 
 C'est exactement ce qu'on a fait pour produire CET article, d'ailleurs.
 
-[IMAGE : interface NotebookLM avec une source audio et le transcript généré]
+<figure>
+  <a href="/images/blog/quatre-outils-ia-indispensables-tpe-pme/mp3-vers-compte-rendu.webp" target="_blank" rel="noopener"><img src="/images/blog/quatre-outils-ia-indispensables-tpe-pme/mp3-vers-compte-rendu.webp" alt="Illustration : De l&#x27;audio au mail d&#x27;équipe : MP3 → NotebookLM → Compte-rendu → Mail et actions" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>C'est la méthode qui a servi à écrire cet article. Illustration.</figcaption>
+</figure>
 
 ## Claude : la pièce maîtresse de toute l'architecture
 
@@ -58,7 +60,10 @@ Le devis envoyé il y a 5 jours sans réponse ? Je lui dis de checker mon calend
 
 C'est ça, la différence entre un outil qu'on utilise et un outil qui devient central au cœur du business.
 
-[IMAGE : capture d'écran d'une routine Claude connectée à plusieurs outils métier]
+<figure>
+  <a href="/images/blog/quatre-outils-ia-indispensables-tpe-pme/routine-connectee.webp" target="_blank" rel="noopener"><img src="/images/blog/quatre-outils-ia-indispensables-tpe-pme/routine-connectee.webp" alt="Illustration : Routine relié à Mails, Agenda, CRM, Réunions" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un outil qu'on utilise. Puis un outil dont on ne se passe plus. Illustration.</figcaption>
+</figure>
 
 ## Whisperflow : trois à quatre fois plus vite qu'au clavier
 

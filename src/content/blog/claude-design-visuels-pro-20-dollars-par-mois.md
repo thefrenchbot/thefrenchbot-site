@@ -4,6 +4,7 @@ description: "Claude Design produit des plaquettes, flyers et prototypes de site
 pubDate: 2026-10-11
 author: "Julian Luneau"
 tags: ["Claude", "Design", "TPE", "Productivité"]
+image: "/images/blog/claude-design-visuels-pro-20-dollars-par-mois/claude-design.jpg"
 ---
 
 1 850 000 euros.
@@ -29,6 +30,11 @@ Je dois avouer que ça me fait sourire : un outil de cette puissance, posé là,
 Cartes de visite. Flyers. Plaquettes commerciales. Promotion d'un événement. Tous vos visuels, en somme.
 
 Mon exemple de terrain, c'est donc cette villa : surface, localisation, prix, présentation. Une plaquette de vente complète, prête à envoyer.
+
+<figure>
+  <a href="/images/blog/claude-design-visuels-pro-20-dollars-par-mois/plaquette-villa.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-design-visuels-pro-20-dollars-par-mois/plaquette-villa.webp" alt="Plaquette immobilière de la villa Écrin des Vignes" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La plaquette de la villa, sortie de Claude Design. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Mais l'immobilier n'est qu'un exemple. Vous êtes avocat et vous voulez mettre vos services en avant ? Même mécanique. J'ai aussi créé un petit outil de remboursement anticipé, toujours dans Claude Design. Preuve que l'outil ne s'arrête pas à l'image fixe.
 

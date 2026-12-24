@@ -4,6 +4,7 @@ description: "35 € par mois pour CapCut, juste pour des sous-titres. Un agent 
 pubDate: 2026-12-03
 author: "Julian Luneau"
 tags: ["Agent IA", "Instinct", "Productivité", "Formation IA", "Automatisation"]
+image: "/images/blog/instinct-agent-ia-resilier-capcut-sauver-site/instinct-ia-quotidien.jpg"
 ---
 
 **35 € par mois.**
@@ -46,6 +47,11 @@ Ce que je lui délègue aujourd'hui :
 - **Mes posts LinkedIn**, rédigés avec ma façon d'écrire, images comprises.
 
 On peut lui donner accès à sa boîte mail, à LinkedIn, à YouTube, aux réseaux sociaux. C'est ce qui le rend aussi proactif. Et c'est aussi ce qui doit vous faire réfléchir (j'y reviens).
+
+<figure>
+  <a href="/images/blog/instinct-agent-ia-resilier-capcut-sauver-site/instinct-remplace-capcut.webp" target="_blank" rel="noopener"><img src="/images/blog/instinct-agent-ia-resilier-capcut-sauver-site/instinct-remplace-capcut.webp" alt="Slide « J&#x27;ai arrêté CapCut »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le premier usage, et le plus radical : le montage vidéo.</figcaption>
+</figure>
 
 Détail insolent : **l'outil est gratuit**. Quand on voit sa page d'accueil, on se demande à quel moment ça peut être aussi puissant.
 

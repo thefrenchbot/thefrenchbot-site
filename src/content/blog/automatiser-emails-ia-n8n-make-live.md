@@ -4,6 +4,7 @@ description: "Automatisation email en live avec N8N et Make : setup, plantage, c
 pubDate: 2026-06-25
 author: "Julian Luneau"
 tags: ["Automatisation", "N8N", "Make", "Email", "IA"]
+image: "/images/blog/automatiser-emails-ia-n8n-make-live/n8n-vs-make.jpg"
 ---
 
 10 mails non lus. Brouillons vides. Et pourtant, ça a marché.
@@ -31,8 +32,6 @@ N8N permet des choses beaucoup plus complexes. Si vous le maîtrisez déjà, vou
 Petite précision qui compte pour votre trésorerie : Make est plus cher que N8N à l'usage. Vous avez des crédits gratuits au départ, comme sur la plupart des IA — et au-delà d'un certain seuil, le robinet du gratuit se coupe. Vous passez à l'abonnement.
 
 Donc oui, je préconise N8N sur le long terme. Mais Make reste une excellente porte d'entrée pour comprendre la logique avant de monter en complexité.
-
-[IMAGE : schéma comparatif N8N vs Make — courbe de complexité / coût]
 
 ## Le schéma de base : trois briques, et c'est tout
 
@@ -66,7 +65,10 @@ Pourquoi "sans poser de questions" ? Parce qu'on est dans un système automatis�
 
 Et là, on peut aller beaucoup plus loin : segmenter par type de demande. Mail sur les formations → réponse A. Mail service client → réponse B. Mail facturation → réponse C. Vous compartimentez vos réponses selon le sujet détecté.
 
-[IMAGE : capture du prompt OpenAI dans Make]
+<figure>
+  <a href="/images/blog/automatiser-emails-ia-n8n-make-live/prompt-reponse-par-sujet.webp" target="_blank" rel="noopener"><img src="/images/blog/automatiser-emails-ia-n8n-make-live/prompt-reponse-par-sujet.webp" alt="Illustration : Une réponse par type de demande : Mail reçu → Sujet détecté → Formation → Service client → Facturation" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Trois sujets, trois réponses. L'IA aiguille. Illustration.</figcaption>
+</figure>
 
 ### Étape 3 : la création du brouillon (jamais l'envoi)
 
@@ -86,7 +88,10 @@ Le module était bien connecté — la preuve, il créait bien des brouillons à
 
 **C'est exactement ce point qui sépare une automatisation qui marche d'une automatisation qui fait illusion en démo.** Le diable est dans le câblage des champs, pas dans le choix de l'outil.
 
-[IMAGE : capture des brouillons générés dans Gmail]
+<figure>
+  <a href="/images/blog/automatiser-emails-ia-n8n-make-live/brouillons-gmail.webp" target="_blank" rel="noopener"><img src="/images/blog/automatiser-emails-ia-n8n-make-live/brouillons-gmail.webp" alt="Illustration : liste « Brouillons » : Demande de formation, Question facture, Prise de rendez-vous" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Des brouillons. Jamais d'envoi automatique. Illustration.</figcaption>
+</figure>
 
 ## Ce que ça change concrètement pour vous
 

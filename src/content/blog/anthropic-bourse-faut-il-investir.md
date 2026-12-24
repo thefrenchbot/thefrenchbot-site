@@ -4,6 +4,7 @@ description: "Chiffres du S-1, valorisation, failles et forces : analyse complè
 pubDate: 2026-11-27
 author: "Julian Luneau"
 tags: ["IA", "Investissement", "Anthropic", "Claude"]
+image: "/images/blog/anthropic-bourse-faut-il-investir/anthropic-bourse.jpg"
 ---
 
 33,2 milliards de dollars de chiffre d'affaires. En neuf mois. Pour une boîte née en 2021.
@@ -35,6 +36,11 @@ Dans ces boîtes, une grosse part de la valeur tient aux gens. Les salariés act
 ## D'où vient l'argent ? Pas de votre abonnement
 
 C'est le point que beaucoup ratent. 79 % des revenus viennent de la consommation, 21 % des abonnements.
+
+<figure>
+  <a href="/images/blog/anthropic-bourse-faut-il-investir/repartition-revenus-anthropic.webp" target="_blank" rel="noopener"><img src="/images/blog/anthropic-bourse-faut-il-investir/repartition-revenus-anthropic.webp" alt="Répartition des revenus d&#x27;Anthropic : 79 % et 21 %" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>79 % d'un côté, 21 % de l'autre. La répartition des revenus, présentée dans la vidéo.</figcaption>
+</figure>
 
 La consommation, c'est l'IA facturée à l'usage, notamment via l'API. Plus vous lui en demandez, plus vous payez. Comme un compteur d'électricité.
 

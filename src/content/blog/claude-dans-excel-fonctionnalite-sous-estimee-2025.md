@@ -4,6 +4,7 @@ description: "Pendant que tout le monde débat ChatGPT vs Gemini, Claude s'est g
 pubDate: 2026-05-12
 author: "Julian Luneau"
 tags: ["Claude", "Excel", "Microsoft", "Automatisation", "Formation"]
+image: "/images/blog/claude-dans-excel-fonctionnalite-sous-estimee-2025/claude-dans-excel.jpg"
 ---
 
 Pendant que tout le monde debate ChatGPT vs Gemini sur LinkedIn, Anthropic a glissé discrètement quelque chose dans Microsoft Excel qui change concrètement la façon de travailler.
@@ -11,8 +12,6 @@ Pendant que tout le monde debate ChatGPT vs Gemini sur LinkedIn, Anthropic a gli
 Pas de l'hype. Du concret. J'ai testé. Voici ce que ça donne.
 
 ---
-
-[IMAGE : Capture d'écran du panneau Claude ouvert dans Excel, avec un tableau de bilan comptable à gauche et des graphiques générés à droite]
 
 ---
 
@@ -38,7 +37,10 @@ Aïe. J'entends déjà le comptable traditionnel se renfrogner.
 
 ---
 
-[IMAGE : Exemple de graphique Excel généré par Claude, montrant la répartition des actifs immobilisés]
+<figure>
+  <a href="/images/blog/claude-dans-excel-fonctionnalite-sous-estimee-2025/actifs-immobilises.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-dans-excel-fonctionnalite-sous-estimee-2025/actifs-immobilises.webp" alt="Illustration : graphique « Ce que le graphique montre » : Constructions, Matériel, Véhicules, Logiciels" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Votre banquier lit ça d'un coup d'œil. Proportions fictives.</figcaption>
+</figure>
 
 ---
 
@@ -68,7 +70,10 @@ Attendez. Claude qui remplit un tableau Excel en mode vocal pour préparer une l
 
 ---
 
-[IMAGE : Tableau Excel rempli automatiquement par Claude, prêt pour présentation bancaire]
+<figure>
+  <a href="/images/blog/claude-dans-excel-fonctionnalite-sous-estimee-2025/dossier-bancaire.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-dans-excel-fonctionnalite-sous-estimee-2025/dossier-bancaire.webp" alt="Illustration : documents (Loyers, Charges, Emprunt, Travaux) transformés en « Dossier bancaire »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Fini le dimanche soir à saisir des chiffres. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -98,7 +103,10 @@ C'est libérateur. Et ça peut faire peur à ceux qui pensaient que maîtriser E
 
 ---
 
-[IMAGE : Interface de dictée vocale dans le panneau Claude d'Excel]
+<figure>
+  <a href="/images/blog/claude-dans-excel-fonctionnalite-sous-estimee-2025/dictee-dans-excel.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-dans-excel-fonctionnalite-sous-estimee-2025/dictee-dans-excel.webp" alt="Illustration : dictée vocale transformée en texte : Excel" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Vous réfléchissez à voix haute. Ça s'exécute. Illustration.</figcaption>
+</figure>
 
 ---
 

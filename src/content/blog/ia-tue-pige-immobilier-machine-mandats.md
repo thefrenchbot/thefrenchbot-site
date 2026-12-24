@@ -4,6 +4,7 @@ description: "La pige est morte. Pendant que la profession cherche un plan B, un
 pubDate: 2026-09-02
 author: "Julian Luneau"
 tags: ["Immobilier", "IA", "Prospection", "Claude Design", "SEO local"]
+image: "/images/blog/ia-tue-pige-immobilier-machine-mandats/machine-a-mandats.jpg"
 ---
 
 La pige est interdite. Point final. Et pendant que la profession cherche encore comment prospecter sans elle, une poignée d'agents sont déjà en train de construire une machine à mandats avec trois outils gratuits ou presque. Pas dans cinq ans. Maintenant.
@@ -20,7 +21,10 @@ Il ne reviendra pas comme avant.
 
 Ce qui change concrètement : à partir d'un dossier brut (note vocale, diagnostic, photos, logo), l'IA peut aujourd'hui produire une annonce optimisée, un mini-site qui tourne en local dans votre ville — Dijon, Lyon, Rennes, peu importe la taille — des posts prêts à publier, et même une FAQ pensée pour le référencement Google. Dans les petites villes où la concurrence est faible, ça veut dire une chose : devenir numéro un sur Google en quelques semaines, pas en quelques années.
 
-[IMAGE : capture d'écran d'un mini-site immobilier local généré par IA]
+<figure>
+  <a href="/images/blog/ia-tue-pige-immobilier-machine-mandats/site-immobilier-local.webp" target="_blank" rel="noopener"><img src="/images/blog/ia-tue-pige-immobilier-machine-mandats/site-immobilier-local.webp" alt="Illustration : maquette de site « Votre ville, votre référence »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Peu de concurrence en local. Donc une vraie place à prendre. Illustration.</figcaption>
+</figure>
 
 ## Claude Design : la barrière technique qui vient de sauter
 
@@ -62,7 +66,10 @@ On ne va pas se mentir : rien de tout ça ne fonctionne en cinq minutes sans mé
 
 Brutal, mais libérateur : la technologie est prête. Ce qui manque, dans 90% des agences, c'est la méthode pour la brancher correctement sur le métier.
 
-[IMAGE : schéma dossier brut → annonce, site local, contenu, matching portefeuille client]
+<figure>
+  <a href="/images/blog/ia-tue-pige-immobilier-machine-mandats/dossier-vers-contenus.webp" target="_blank" rel="noopener"><img src="/images/blog/ia-tue-pige-immobilier-machine-mandats/dossier-vers-contenus.webp" alt="Illustration : Tout part du même dossier : Dossier → Annonce → Mini-site → Contenus → Matching" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La technologie est prête. C'est la méthode qui manque. Illustration.</figcaption>
+</figure>
 
 ## Et maintenant ?
 

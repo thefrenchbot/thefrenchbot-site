@@ -4,6 +4,7 @@ description: "Promoteur, constructeur, artisan : voici comment suivre un chantie
 pubDate: 2026-11-04
 author: "Julian Luneau"
 tags: ["BTP", "Claude Code", "Productivité", "Formation IA", "Cas client"]
+image: "/images/blog/ia-btp-piloter-chantier-gantt-claude/claude-pour-le-btp.jpg"
 ---
 
 **Un terrassement qui prend du retard. Et tout votre planning qui glisse avec lui.**
@@ -30,6 +31,11 @@ Alors j'ai demandé mieux. Le résultat est beaucoup plus visuel, beaucoup plus 
 - vous modifiez une tâche, et le planning se déplace avec elle.
 
 Votre terrassement prend du retard ? Vous décalez la barre, et le reste du Gantt suit. Fini le recalcul à la main.
+
+<figure>
+  <a href="/images/blog/ia-btp-piloter-chantier-gantt-claude/planning-gantt-chantier.webp" target="_blank" rel="noopener"><img src="/images/blog/ia-btp-piloter-chantier-gantt-claude/planning-gantt-chantier.webp" alt="Planning de Gantt d&#x27;un chantier avec chemin critique" width="1242" height="854" loading="lazy" decoding="async"></a>
+  <figcaption>50 semaines de chantier, et le chemin critique en rouge. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ## Le chat ne suffit pas : bienvenue du côté obscur
 

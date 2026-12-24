@@ -4,6 +4,7 @@ description: "Deux jours de tests, cinq épreuves, 20 dollars de chaque côté. 
 pubDate: 2025-09-05
 author: "Julian Luneau"
 tags: ["ChatGPT", "Claude", "Comparatif IA", "Productivité"]
+image: "/images/blog/gpt-6-astra-contre-claude-opus-5-le-match/astra-contre-opus-5.jpg"
 ---
 
 99,9 %.
@@ -27,6 +28,11 @@ Petit détail qui a son importance : au moment où je teste, Astra ne se trouve 
 ## La règle du jeu : 20 dollars contre 20 dollars
 
 Côté Claude, j'ai volontairement joué avec Opus 5.
+
+<figure>
+  <a href="/images/blog/gpt-6-astra-contre-claude-opus-5-le-match/20-dollars-chacun.webp" target="_blank" rel="noopener"><img src="/images/blog/gpt-6-astra-contre-claude-opus-5-le-match/20-dollars-chacun.webp" alt="Illustration : 20 $ / 20 $ même forfait, même budget, cinq épreuves" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le meilleur, oui. Mais pour quoi, et pour quel métier ? Illustration.</figcaption>
+</figure>
 
 J'aurais pu monter en gamme et sortir Fable 5. J'aurais eu un massacre dans un sens ou dans l'autre, et surtout un test qui ne vous sert à rien. Fable 5 consomme des crédits, coûte cher, et le comparer à Astra revient à opposer une berline de série à une voiture de course. Ce n'est pas votre réalité de dirigeant.
 

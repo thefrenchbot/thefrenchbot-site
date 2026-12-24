@@ -4,6 +4,7 @@ description: "Tâches planifiées la nuit, fenêtre de 5 heures, plan Team, cré
 pubDate: 2026-11-18
 author: "Julian Luneau"
 tags: ["Claude", "Productivité", "Optimisation", "Budget", "IA"]
+image: "/images/blog/claude-7-astuces-payer-moins-produire-plus/astuces-claude.jpg"
 ---
 
 Vous payez 20 € par mois pour Claude. Et vous tapez le plafond de crédits un mardi à 15 h, en pleine rédaction d'un devis.
@@ -14,7 +15,10 @@ Après plus de 110 entreprises accompagnées, j'ai vu tous les cas de figure. Ce
 
 Voici les 7 astuces que j'ai collectées sur le terrain. Je les applique moi-même.
 
-[IMAGE : capture de l'écran « Utilisation » de Claude, avec la fenêtre de 5 heures et la jauge hebdomadaire]
+<figure>
+  <a href="/images/blog/claude-7-astuces-payer-moins-produire-plus/jauge-hebdomadaire.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-7-astuces-payer-moins-produire-plus/jauge-hebdomadaire.webp" alt="Illustration : graphique « Utilisation » : Fenêtre de 5 heures 35 %, Semaine 62 %" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Regardez la jauge avant de râler sur le prix. Valeurs fictives.</figcaption>
+</figure>
 
 ---
 
@@ -64,7 +68,10 @@ Bonne nouvelle : il démarre à 2 licences. Si vous êtes conseiller en gestion 
 
 Si vous manipulez des données de clients (et c'est le cas de presque tout le monde), l'abonnement perso n'a plus sa place chez vous.
 
-[IMAGE : schéma simple Pro individuel vs plan Team (RGPD, nombre de licences)]
+<figure>
+  <a href="/images/blog/claude-7-astuces-payer-moins-produire-plus/astuce-sieges-claude.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-7-astuces-payer-moins-produire-plus/astuce-sieges-claude.webp" alt="Astuce sur la gestion des sièges Claude" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>L'astuce sur les sièges, telle que présentée dans la vidéo.</figcaption>
+</figure>
 
 ---
 

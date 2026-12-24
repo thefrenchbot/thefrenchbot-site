@@ -4,6 +4,7 @@ description: "Analyse terrain de ChatGPT Work appliqué au BTP : ce que la démo
 pubDate: 2026-08-31
 author: "Julian Luneau"
 tags: ["ChatGPT", "BTP", "IA", "Productivité", "Confidentialité"]
+image: "/images/blog/chatgpt-work-btp-demo-question-personne-ne-pose/chatgpt-work-chantier.jpg"
 ---
 
 Un dossier de résidence de 24 logements. 1820 m². 4,35 millions de budget. Analysés en trente secondes par une IA qui n'a jamais mis les pieds sur un chantier.
@@ -25,6 +26,11 @@ Techniquement, c'est du costaud. Personne ne dira le contraire.
 ## Le piège de la démo parfaite
 
 Voilà où je décroche.
+
+<figure>
+  <a href="/images/blog/chatgpt-work-btp-demo-question-personne-ne-pose/desordre-documentaire.webp" target="_blank" rel="noopener"><img src="/images/blog/chatgpt-work-btp-demo-question-personne-ne-pose/desordre-documentaire.webp" alt="Illustration : comparaison entre « Votre chantier » (Versions en double, Plans par mail, Photos en vrac) et « Ce que la démo suppose » (Dossiers rangés, Fichiers nommés, Un seul plan à jour)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Rangez d'abord. Connectez ensuite. Illustration.</figcaption>
+</figure>
 
 Une démo, c'est toujours le meilleur jour de l'outil. Dossier propre, nomenclature cohérente, connecteurs déjà branchés, pas de conflit entre deux versions du même PDF envoyées par deux sous-traitants différents. La réalité d'un chantier de 24 logements, c'est rarement ça.
 

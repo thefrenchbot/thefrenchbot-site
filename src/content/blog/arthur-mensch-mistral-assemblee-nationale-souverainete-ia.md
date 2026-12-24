@@ -4,6 +4,7 @@ description: "Le fondateur de Mistral auditionné au Parlement. 33 ans, 12 milli
 pubDate: 2026-05-23
 author: "Julian Luneau"
 tags: ["Mistral", "Souveraineté IA", "Europe", "Intelligence artificielle", "Politique IA"]
+image: "/images/blog/arthur-mensch-mistral-assemblee-nationale-souverainete-ia/souverainete-ia-assemblee.jpg"
 ---
 
 12 milliards de valorisation. Un milliard de revenus visés pour 2026. Et une phrase qui m'a arrêté net : **"Si on n'intervient pas dans les deux ans, on va être les vassaux de la Chine et des États-Unis."**
@@ -11,8 +12,6 @@ tags: ["Mistral", "Souveraineté IA", "Europe", "Intelligence artificielle", "Po
 Ce n'est pas un entrepreneur en train de pitcher. C'est Arthur Mensch — 33 ans, fondateur de Mistral — devant l'Assemblée nationale. Auditionné pour répondre à une question simple : comment l'Europe va-t-elle jouer ses cartes face aux titans américains et chinois de l'IA ?
 
 Sa réponse a été une masterclass.
-
-[IMAGE : Arthur Mensch en audition à l'Assemblée nationale, face aux députés]
 
 ## Qui est Arthur Mensch — et pourquoi ça compte
 
@@ -34,7 +33,10 @@ Des tokens. Ces chiffres entre 0 et 65 000 que les modèles génèrent en séque
 
 Et ces tokens servent à quoi concrètement ? À déléguer des tâches, faire de la recherche en mathématiques, opérer des chaînes logistiques, déployer des systèmes dans des robots et des drones. Autrement dit : à faire tourner l'économie réelle.
 
-[IMAGE : schéma simplifié — énergie → calcul → tokens → intelligence utile]
+<figure>
+  <a href="/images/blog/arthur-mensch-mistral-assemblee-nationale-souverainete-ia/energie-calcul-tokens.webp" target="_blank" rel="noopener"><img src="/images/blog/arthur-mensch-mistral-assemblee-nationale-souverainete-ia/energie-calcul-tokens.webp" alt="Illustration : De l&#x27;énergie à l&#x27;intelligence : Énergie → Calcul → Tokens → Intelligence utile" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Ce n'est pas de la magie. C'est de l'énergie transformée. Illustration.</figcaption>
+</figure>
 
 C'est là que l'angle nucléaire devient stratégique. La France a deux atouts que peu de pays possèdent simultanément : **des cerveaux formés dans des grandes écoles** et **une énergie nucléaire bas carbone**. Mensch l'a dit clairement — on a les ingrédients. Ce qui manque, c'est la volonté politique de les combiner à grande échelle.
 
@@ -62,7 +64,10 @@ Chez Mistral — une boîte à la pointe de l'IA mondiale — les ingénieurs **
 
 C'est tout.
 
-[IMAGE : développeur devant un écran avec un agent IA qui génère du code en temps réel]
+<figure>
+  <a href="/images/blog/arthur-mensch-mistral-assemblee-nationale-souverainete-ia/manager-des-agents.webp" target="_blank" rel="noopener"><img src="/images/blog/arthur-mensch-mistral-assemblee-nationale-souverainete-ia/manager-des-agents.webp" alt="Illustration : comparaison entre « Hier : artisan » (Écrire chaque ligne, Tester à la main) et « Aujourd&#x27;hui : manager » (Donner les spécifications, Vérifier, Recadrer)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>On n'écrit plus le code. On le commande et on le contrôle. Illustration.</figcaption>
+</figure>
 
 Le coût de ce changement de paradigme ? Environ **10 000 € par an par personne**, soit 10 % de la masse salariale chez Mistral. Pas anodin, mais pas non plus le budget d'une multinationale. Un indépendant ou une TPE peut commencer avec des outils publics pour 20 à 50 € par mois.
 
@@ -94,7 +99,10 @@ Pour vous, dirigeant de TPE ou PME en France, voici ce que ça signifie concrèt
 
 **3. Exigez de vos élus locaux et nationaux qu'ils orientent les achats publics vers des acteurs souverains.** C'est votre argent d'impôts. Il a le droit de financer la technologie française.
 
-[IMAGE : vue aérienne de la façade de l'Assemblée nationale à Paris]
+<figure>
+  <a href="/images/blog/arthur-mensch-mistral-assemblee-nationale-souverainete-ia/choisir-souverain.webp" target="_blank" rel="noopener"><img src="/images/blog/arthur-mensch-mistral-assemblee-nationale-souverainete-ia/choisir-souverain.webp" alt="Illustration : liste « Vos trois leviers » : Choisir ses outils avec une conscience souveraine, Manager des agents, Exiger des achats publics souverains" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Trois actions, aucune ne dépend d'un ministère. Illustration.</figcaption>
+</figure>
 
 ---
 

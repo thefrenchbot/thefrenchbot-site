@@ -4,6 +4,7 @@ description: "Deux minutes. C'est le temps qu'il m'a fallu pour créer une landi
 pubDate: 2026-04-30
 author: "Julian Luneau"
 tags: ["Claude Design", "Lovable", "Landing Page", "TPE", "Anthropic", "Automatisation"]
+image: "/images/blog/claude-design-tue-lovable/landing-page-2-minutes.jpg"
 ---
 
 Deux minutes. C'est le temps qu'il m'a fallu pour créer une landing page complète, aux couleurs de The French Bot, avec les bonnes sections, le bon ton, et un bouton de prise de rendez-vous fonctionnel. Pas un prototype. Pas un wireframe de codeur du dimanche. Une page de vente. Avec ma charte graphique.
@@ -31,6 +32,11 @@ Voilà la différence. Voilà pourquoi ça change tout.
 ## Ce que j'ai testé — et ce que ça m'a donné en vrai
 
 Je n'aime pas les articles qui décrivent des features sans les avoir touchées. Alors voilà ce que j'ai fait.
+
+<figure>
+  <a href="/images/blog/claude-design-tue-lovable/modifier-en-parlant.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-design-tue-lovable/modifier-en-parlant.webp" alt="Illustration : demande « Mets le titre en blanc et rends le fond dégradé. » et résultat : Titre blanc, Fond dégradé, Sans prestataire" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>On corrige en français, pas en code. Illustration.</figcaption>
+</figure>
 
 J'ai ouvert Claude Design. J'ai créé un nouveau projet. J'ai importé ma charte graphique — un simple fichier Markdown avec mes couleurs, mes typographies, mes modules. Et j'ai demandé à Claude de créer une page de vente pour mon offre d'agent Claude via Telegram.
 

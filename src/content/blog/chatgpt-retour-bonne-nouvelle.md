@@ -4,6 +4,7 @@ description: "ChatGPT rattrape Claude sur le visuel, le no-code et les intégrat
 pubDate: 2026-06-05
 author: "Julian Luneau"
 tags: ["ChatGPT", "Claude", "Productivité IA", "No-Code", "Outils IA"]
+image: "/images/blog/chatgpt-retour-bonne-nouvelle/chatgpt-claude-complementaires.jpg"
 ---
 
 Laissez-moi vous dire quelque chose que les fanboys de Claude n'ont pas envie d'entendre.
@@ -13,8 +14,6 @@ ChatGPT revient dans la course.
 Et non, ce n'est pas une catastrophe. C'est même exactement ce dont le marché avait besoin.
 
 ---
-
-[IMAGE : Split-screen visuel ChatGPT / Claude, style tech sombre]
 
 ---
 
@@ -48,7 +47,10 @@ L'outil Nano Banana de Google avait fait sensation à sa sortie. Aujourd'hui, Ch
 
 ---
 
-[IMAGE : Exemple de miniature YouTube générée avec ChatGPT, style tech]
+<figure>
+  <a href="/images/blog/chatgpt-retour-bonne-nouvelle/visuels-chatgpt.webp" target="_blank" rel="noopener"><img src="/images/blog/chatgpt-retour-bonne-nouvelle/visuels-chatgpt.webp" alt="Illustration : Du prompt au visuel : Prompt → ChatGPT → Miniature → Réseaux" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Miniatures, posts, supports : le terrain où ChatGPT tape fort. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -92,7 +94,10 @@ Ce qui était une compétence différenciante il y a un an est en train de deven
 
 ---
 
-[IMAGE : Schéma de connexion ChatGPT → Gmail → boîte mail, style flux automatisation]
+<figure>
+  <a href="/images/blog/chatgpt-retour-bonne-nouvelle/chatgpt-gmail.webp" target="_blank" rel="noopener"><img src="/images/blog/chatgpt-retour-bonne-nouvelle/chatgpt-gmail.webp" alt="Illustration : ChatGPT branché sur vos mails : ChatGPT → Connecteur → Gmail → Boîte triée" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Ce qui faisait la différence hier est devenu le minimum. Illustration.</figcaption>
+</figure>
 
 ---
 

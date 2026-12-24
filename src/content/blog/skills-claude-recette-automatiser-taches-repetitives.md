@@ -4,6 +4,7 @@ description: "Les skills Claude transforment vos processus répétitifs en autom
 pubDate: 2025-08-07
 author: "Julian Luneau"
 tags: ["Claude", "Skills", "Automatisation", "Productivité"]
+image: "/images/blog/skills-claude-recette-automatiser-taches-repetitives/skills-recette.jpg"
 ---
 
 Une recette de salade de tomates à la provençale. C'est par là que j'ai expliqué les skills Claude à un groupe de dirigeants la semaine dernière. Pas par un schéma technique. Par une recette de cuisine.
@@ -51,6 +52,11 @@ Il n'a pas commencé à rédiger. Il a posé des questions. Quel est le déclenc
 ## Ce qui compte vraiment : la personnalisation
 
 Une skill que je vous donne toute faite, elle a une valeur limitée. Je publie régulièrement des skills prêtes à l'emploi, et elles rendent service. Mais la vraie puissance, c'est quand la skill part de vous. De votre contexte, de votre métier, de votre façon de traiter les dossiers.
+
+<figure>
+  <a href="/images/blog/skills-claude-recette-automatiser-taches-repetitives/creer-sa-skill.webp" target="_blank" rel="noopener"><img src="/images/blog/skills-claude-recette-automatiser-taches-repetitives/creer-sa-skill.webp" alt="Illustration : frise « Créer sa skill » : Repérer, Faire, Transformer, Affiner" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Une skill n'est jamais finie. C'est normal. Illustration.</figcaption>
+</figure>
 
 Un cabinet comptable et un cabinet d'avocats n'ont pas la même lettre de mission. Un courtier immobilier et un géomètre-expert n'ont pas la même chronologie de dossier. La skill générique, elle dépanne. La skill personnalisée, elle remplace des heures de travail répétitif chaque semaine.
 

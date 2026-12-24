@@ -4,6 +4,7 @@ description: "Un agent IA qui prépare vos déplacements, relance vos fournisseu
 pubDate: 2026-10-31
 author: "Julian Luneau"
 tags: ["Agent IA", "TPE PME", "Automatisation", "Instinct", "Productivité"]
+image: "/images/blog/agent-ia-cas-concrets-tpe-pme-voyages-abonnements-relances/agent-carte-hotels.jpg"
 ---
 
 Un hôtel réservé. Un mail d'arrivée tardive que je n'avais pas vu. Un abonnement à relancer. Un site web sauvé in extremis.
@@ -102,6 +103,11 @@ Chacune prend cinq minutes. Ensemble, elles bouffent des heures. Et surtout, ell
 ## Les limites : ne confiez pas les clés sans réfléchir
 
 Soyons honnêtes, parce que je ne vais pas vous vendre du rêve.
+
+<figure>
+  <a href="/images/blog/agent-ia-cas-concrets-tpe-pme-voyages-abonnements-relances/trois-questions-agent.webp" target="_blank" rel="noopener"><img src="/images/blog/agent-ia-cas-concrets-tpe-pme-voyages-abonnements-relances/trois-questions-agent.webp" alt="Illustration : liste « Avant de confier les clés » : À quoi a-t-il accès ?, Qu&#x27;a-t-il le droit de faire seul ?, Où vont vos données ?" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Trois questions. Pas de réponse, pas d'accès. Illustration.</figcaption>
+</figure>
 
 Un agent qui lit vos mails et envoie des messages en votre nom, c'est puissant. C'est aussi un risque si vous le lancez sans cadre. Avant de vous lancer, trois questions :
 

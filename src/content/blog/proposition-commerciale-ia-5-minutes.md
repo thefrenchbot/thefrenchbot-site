@@ -4,6 +4,7 @@ description: "Trois méthodes concrètes pour générer vos propositions commerc
 pubDate: 2026-07-25
 author: "Julian Luneau"
 tags: ["Proposition commerciale", "Claude", "Automatisation", "TPE-PME"]
+image: "/images/blog/proposition-commerciale-ia-5-minutes/generateur-propales.jpg"
 ---
 
 Deux heures. C'était mon tarif interne pour sortir une propale propre : structurer, reformuler les besoins du client, remettre la mise en page d'aplomb, relire, envoyer.
@@ -13,8 +14,6 @@ Aujourd'hui : cinq minutes.
 Et non, je ne vais pas vous vendre du rêve. On ne part pas d'une page blanche avec une baguette magique. On part de ce qu'on a déjà — les visios, les vocaux, les mails, les notes prises pendant l'appel — et on croise tout ça pour produire un document qui parle à la fois de notre marque et du client en face.
 
 C'est ça, la vraie bascule. Pas "l'IA écrit à ma place". Plutôt : "l'IA arrête de me faire retaper trois fois ce que je sais déjà".
-
-[IMAGE : capture de l'interface du générateur de propales, fond sombre, dégradé bleu → magenta]
 
 ## Le vrai problème n'est pas la rédaction. C'est la redite.
 
@@ -42,7 +41,10 @@ Je n'ai rien inventé. Il me l'avait dit. L'outil a juste arrêté de me faire l
 
 C'est ma méthode préférée, et de loin. Mais soyons raccord : elle demande de mettre les mains dans le code — ou au moins d'accepter de se faire aider pour ça.
 
-[IMAGE : le bloc "constat" avant/après, notes brutes à gauche, texte structuré à droite]
+<figure>
+  <a href="/images/blog/proposition-commerciale-ia-5-minutes/notes-vers-constat.webp" target="_blank" rel="noopener"><img src="/images/blog/proposition-commerciale-ia-5-minutes/notes-vers-constat.webp" alt="Illustration : comparaison entre « Notes brutes » (Phrases en vrac, Abréviations) et « Bloc constat » (Texte structuré, Les mots du client, Prêt à envoyer)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Il l'avait déjà dit. L'outil a juste évité de le retaper. Illustration.</figcaption>
+</figure>
 
 ## Méthode 2 : la skill, ou la recette de cuisine
 
@@ -62,7 +64,10 @@ Les skills sont arrivées il y a quatre ou cinq mois. Tous les jours il sort une
 
 Plus vous attendez pour vous y mettre, plus l'écart sera dur à rattraper.
 
-[IMAGE : proposition commerciale courtier générée, avec le simulateur de mensualités]
+<figure>
+  <a href="/images/blog/proposition-commerciale-ia-5-minutes/proposition-simulateur.webp" target="_blank" rel="noopener"><img src="/images/blog/proposition-commerciale-ia-5-minutes/proposition-simulateur.webp" alt="Illustration : tableau de bord « Proposition courtier » : Montant, Durée, Mensualité" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le client manipule. Il ne feuillette plus. Illustration.</figcaption>
+</figure>
 
 ## Méthode 3 : le projet. Celle que j'aime le moins.
 
@@ -92,7 +97,10 @@ Alors arrêtons l'hypocrisie.
 
 Mais que ce soit un choix technique lucide, pas un prétexte pour ne rien faire pendant trois ans.
 
-[IMAGE : schéma simple — où partent vos données selon l'outil, France / USA / local]
+<figure>
+  <a href="/images/blog/proposition-commerciale-ia-5-minutes/ou-vont-vos-donnees.webp" target="_blank" rel="noopener"><img src="/images/blog/proposition-commerciale-ia-5-minutes/ou-vont-vos-donnees.webp" alt="Illustration : Où partent vos données ? : Votre outil → États-Unis → France → En local" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un choix lucide. Pas une excuse pour attendre trois ans. Illustration.</figcaption>
+</figure>
 
 ## L'écart se creuse, et il se creuse vite
 

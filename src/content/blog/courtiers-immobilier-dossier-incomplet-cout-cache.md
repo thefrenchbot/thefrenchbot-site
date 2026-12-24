@@ -4,6 +4,7 @@ description: "Un dossier de prêt incomplet coûte trois jours par dossier aux c
 pubDate: 2026-08-02
 author: "Julian Luneau"
 tags: ["Courtage", "Automatisation", "N8N", "Immobilier", "Productivité"]
+image: "/images/blog/courtiers-immobilier-dossier-incomplet-cout-cache/dossier-incomplet-courtier.jpg"
 ---
 
 Un dossier de prêt incomplet. Ça a l'air anodin. C'est en réalité le trou noir de productivité numéro un chez les courtiers.
@@ -21,6 +22,11 @@ Chaque pièce manquante déclenche un aller-retour. Chaque aller-retour, c'est u
 ## Ce qu'on a mis en place : le contrôle automatique à chaque dépôt
 
 Le principe est simple. Le client dépose ses documents où il veut — Drive, SharePoint, ou directement dans si-Facile si vous êtes connecté à l'outil. Chaque dépôt déclenche un contrôle automatique via une automatisation N8N.
+
+<figure>
+  <a href="/images/blog/courtiers-immobilier-dossier-incomplet-cout-cache/controle-automatique.webp" target="_blank" rel="noopener"><img src="/images/blog/courtiers-immobilier-dossier-incomplet-cout-cache/controle-automatique.webp" alt="Illustration : À chaque dépôt : Pièce déposée → Une heure d&#x27;attente → Claude compare → Validé ou manquant" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Une seule relance, complète. Pas dix. Illustration.</figcaption>
+</figure>
 
 Concrètement :
 

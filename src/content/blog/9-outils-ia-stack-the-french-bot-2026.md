@@ -4,6 +4,7 @@ description: "Whisper Flow, Claude, NotebookLM, Granola, n8n… Les 9 outils IA 
 pubDate: 2026-07-04
 author: "Julian Luneau"
 tags: ["Outils IA", "Productivité", "Stack", "Automatisation", "TPE PME"]
+image: "/images/blog/9-outils-ia-stack-the-french-bot-2026/stack-9-outils.jpg"
 ---
 
 Neuf. Pas douze, pas vingt. Neuf outils que j'utilise **tous les jours**, à répétition, et que si vous me les retirez demain matin, je perds deux heures dans ma journée. Pas une estimation en l'air — un fait vérifié sur le terrain, chez moi et chez les dizaines d'entreprises que j'accompagne chaque mois.
@@ -15,8 +16,6 @@ On est début juillet 2026. Tout le monde vous vend le dernier modèle à la mod
 Soyons honnêtes. La majorité des dirigeants de TPE/PME que je forme arrivent avec quinze onglets ouverts, trois abonnements qu'ils n'utilisent jamais, et zéro méthode. Résultat : ils passent plus de temps à choisir l'outil qu'à travailler avec.
 
 Alors j'ai fait le tri. Pas sur la base du buzz LinkedIn. Sur la base de ce qui me fait réellement gagner du temps, jour après jour, dans une activité de conseil et de formation IA où je n'ai pas une minute à perdre en gadgets.
-
-[IMAGE : capture d'écran d'un bureau de travail avec plusieurs applications IA ouvertes]
 
 ## Whisper Flow : l'outil que personne ne voit, mais que tout le monde devrait avoir
 
@@ -42,7 +41,10 @@ Je dis à Claude : "regarde le transcript de mon appel avec David dans Granola, 
 
 **J'adore.** Et je ne dis pas ça pour vendre une formation — je le vis tous les jours.
 
-[IMAGE : schéma des connexions Claude ↔ Granola ↔ HubSpot ↔ Gmail]
+<figure>
+  <a href="/images/blog/9-outils-ia-stack-the-french-bot-2026/connexions-claude.webp" target="_blank" rel="noopener"><img src="/images/blog/9-outils-ia-stack-the-french-bot-2026/connexions-claude.webp" alt="Illustration : Claude relié à Granola, HubSpot, Gmail" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Trois prises. Vingt minutes de manipulations en moins. Illustration.</figcaption>
+</figure>
 
 ### Et Claude dans Excel, Word, PowerPoint ?
 
@@ -70,7 +72,10 @@ Autre usage quotidien : je lui donne un audio, je précise "transcript mot par m
 
 **C'est ça, la vraie productivité.** Pas produire plus. Produire une fois, bien, et dupliquer intelligemment.
 
-[IMAGE : capture NotebookLM avec sources multiples et sortie podcast]
+<figure>
+  <a href="/images/blog/9-outils-ia-stack-the-french-bot-2026/notebooklm-sources-podcast.webp" target="_blank" rel="noopener"><img src="/images/blog/9-outils-ia-stack-the-french-bot-2026/notebooklm-sources-podcast.webp" alt="Illustration : NotebookLM : une source, plusieurs sorties : Vidéo → NotebookLM → Podcast → Quiz → Synthèse" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Produire une fois, bien. Puis dupliquer. Illustration.</figcaption>
+</figure>
 
 ## Granola : le petit nouveau qui a déjà pris sa place
 

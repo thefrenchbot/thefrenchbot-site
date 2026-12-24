@@ -4,13 +4,17 @@ description: "Ghost, L99, God Mode : cinq prétendus codes secrets de Claude pas
 pubDate: 2026-11-22
 author: "Julian Luneau"
 tags: ["Claude", "Prompt", "Productivité", "Formation IA"]
+image: "/images/blog/codes-secrets-claude-nexistent-pas/codes-secrets-claude.jpg"
 ---
 
 Cinq codes secrets pour débloquer Claude. Vous avez forcément croisé ce titre. Je l'ai moi-même utilisé en vidéo.
 
 Parlons vrai : il n'y a aucun code secret. Aucune commande cachée, aucun mode interdit qu'Anthropic aurait planqué au fond d'un menu. Ce qui existe, ce sont des consignes bien écrites et deux vraies fonctionnalités. Et ça change tout, pour vous, pour votre ROI.
 
-[IMAGE : capture de l'interface Claude avec un prompt « OODA » rempli]
+<figure>
+  <a href="/images/blog/codes-secrets-claude-nexistent-pas/code-ooda-claude.webp" target="_blank" rel="noopener"><img src="/images/blog/codes-secrets-claude-nexistent-pas/code-ooda-claude.webp" alt="Le code OODA expliqué à l&#x27;écran" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>OODA, l'un des codes montrés dans la vidéo.</figcaption>
+</figure>
 
 ## Pourquoi ces « codes » circulent partout
 
@@ -53,7 +57,10 @@ Concrètement, vous écrivez « utilise la méthode OODA » et Claude déroule :
 
 La vraie valeur, c'est la fin. Trois actions. Pas un exposé de 2000 mots que vous ne relirez jamais. Si vous ne devez retenir qu'un seul « code », c'est celui-là.
 
-[IMAGE : schéma de la boucle OODA en quatre étapes]
+<figure>
+  <a href="/images/blog/codes-secrets-claude-nexistent-pas/boucle-ooda.webp" target="_blank" rel="noopener"><img src="/images/blog/codes-secrets-claude-nexistent-pas/boucle-ooda.webp" alt="Illustration : La boucle OODA : Observer → Orienter → Décider → Agir" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le seul « code » à retenir. Et il n'a rien de secret. Illustration.</figcaption>
+</figure>
 
 ## 4. L99 : demander un expert, pas un résumé
 

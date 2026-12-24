@@ -4,13 +4,12 @@ description: "20 dollars par mois pour transformer votre façon de travailler de
 pubDate: 2026-04-21
 author: "Julian Luneau"
 tags: ["Claude", "Microsoft Office", "Gmail", "Automatisation", "TPE", "PME", "Productivité"]
+image: "/images/blog/claude-dans-office-gmail-revolution/claude-powerpoint.jpg"
 ---
 
 20 dollars par mois. C'est le prix d'une pizza. Et c'est le prix auquel vous pouvez transformer votre façon de travailler avec Microsoft Office et Gmail — pas avec un outil de plus à apprendre, mais depuis les applications que vous utilisez déjà chaque jour.
 
 Sauf que personne ne vous le dit clairement. Alors je vais le faire.
-
-[IMAGE : capture d'écran de Claude intégré dans PowerPoint, interface propre et professionnelle]
 
 ---
 
@@ -40,7 +39,10 @@ Le côté caméléon de Claude, c'est ça : il s'adapte à votre univers si vous
 
 **Et non** — vous n'avez pas besoin d'être designer pour ça.
 
-[IMAGE : exemple d'une slide générée par Claude avec une charte graphique professionnelle]
+<figure>
+  <a href="/images/blog/claude-dans-office-gmail-revolution/slide-charte.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-dans-office-gmail-revolution/slide-charte.webp" alt="Illustration : comparaison entre « Sans contraintes » (Générique, Couleurs au hasard) et « Avec des contraintes » (Votre charte, Votre ton, Un message par slide)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Bien cadré, il devient bon. Laissé libre, il devient moyen. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -72,7 +74,10 @@ J'adore.
 
 Pour un courtier en crédit, un agent immobilier, un consultant RH qui jongle avec 50 dossiers actifs : c'est de la mémoire opérationnelle externalisée. Claude se souvient de ce que vous avez oublié.
 
-[IMAGE : capture d'écran du workflow Gmail avec brouillons de relance générés automatiquement]
+<figure>
+  <a href="/images/blog/claude-dans-office-gmail-revolution/brouillons-relance-gmail.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-dans-office-gmail-revolution/brouillons-relance-gmail.webp" alt="Illustration : liste « Brouillons de relance » : Dossier en attente, Pièce manquante, Devis sans réponse" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Claude se souvient de ce que vous avez oublié. Illustration.</figcaption>
+</figure>
 
 ---
 

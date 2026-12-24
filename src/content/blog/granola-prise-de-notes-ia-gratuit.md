@@ -4,6 +4,7 @@ description: "Granola enregistre vos réunions Zoom, Meet et Teams sans bot ni v
 pubDate: 2026-10-14
 author: "Julian Luneau"
 tags: ["IA", "Productivité", "Outils", "Réunions"]
+image: "/images/blog/granola-prise-de-notes-ia-gratuit/granola.jpg"
 ---
 
 Zéro euro. Un transcript mot par mot de chacun de vos rendez-vous.
@@ -54,6 +55,11 @@ C'est tout.
 Voilà ce qui fait de Granola autre chose qu'un énième outil de notes.
 
 Granola dispose d'un connecteur MCP. Traduction : vous le branchez à Claude (ou à ChatGPT) et votre IA a accès à vos conversations passées. Dans mes connecteurs, je tape « Granola », le logo apparaît, c'est branché.
+
+<figure>
+  <a href="/images/blog/granola-prise-de-notes-ia-gratuit/connecteur-granola-connecte.webp" target="_blank" rel="noopener"><img src="/images/blog/granola-prise-de-notes-ia-gratuit/connecteur-granola-connecte.webp" alt="Connecteur Granola affiché comme connecté dans Claude" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le connecteur Granola, branché. C'est tout ce qu'il y a à faire. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Concrètement, voici le type de demande que je peux faire :
 

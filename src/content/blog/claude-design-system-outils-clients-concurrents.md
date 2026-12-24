@@ -4,6 +4,7 @@ description: "Design système en 10 minutes, identités de marque en quelques pr
 pubDate: 2026-05-27
 author: "Julian Luneau"
 tags: ["Claude", "Design", "Design System", "Immobilier", "CGP", "Automatisation", "TPE", "PME"]
+image: "/images/blog/claude-design-system-outils-clients-concurrents/design-systeme-10-minutes.jpg"
 ---
 
 Un promoteur immobilier qui galère à vendre ses appartements. Un conseiller en gestion de patrimoine qui veut se démarquer. Une agence qui passe des heures à refaire ses présentations à chaque client.
@@ -13,8 +14,6 @@ Ce que ces trois profils ont en commun ? Ils perdent du temps et de l'argent sur
 Voilà ce qu'on va voir aujourd'hui.
 
 ---
-
-[IMAGE : capture d'un design système généré par Claude, style The French Bot]
 
 ## Un design système en 10 minutes. Vraiment.
 
@@ -34,7 +33,10 @@ Pour une TPE, c'est du luxe accessible. Faites le calcul.
 
 ---
 
-[IMAGE : exemple d'identité de marque générée en HTML puis convertie en PDF]
+<figure>
+  <a href="/images/blog/claude-design-system-outils-clients-concurrents/identite-de-marque.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-design-system-outils-clients-concurrents/identite-de-marque.webp" alt="Illustration : Une identité, tous les supports : Charte en mémoire → HTML → PDF → Cohérence" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La charte s'applique à chaque livrable. Sans la réexpliquer. Illustration.</figcaption>
+</figure>
 
 ## Des identités de marque en quelques prompts
 
@@ -50,7 +52,10 @@ Et le point souvent manqué dans les retours clients : ce n'est pas "l'IA qui fa
 
 ---
 
-[IMAGE : prototype de site internet généré pour un promoteur immobilier avec simulateur de financement]
+<figure>
+  <a href="/images/blog/claude-design-system-outils-clients-concurrents/simulateur-promoteur.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-design-system-outils-clients-concurrents/simulateur-promoteur.webp" alt="Illustration : tableau de bord « Simulateur de financement » : Prix du lot, Apport, Mensualité" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>L'acheteur joue avec les chiffres. Le promoteur récolte un contact. Illustration.</figcaption>
+</figure>
 
 ## Des outils clients qui bluffent (dans le bon sens)
 
@@ -70,7 +75,10 @@ Et c'est ça que j'essaie de faire comprendre à longueur de formations : l'IA n
 
 ---
 
-[IMAGE : application Google Ads générée avec plan de contenu 4 semaines + landing page]
+<figure>
+  <a href="/images/blog/claude-design-system-outils-clients-concurrents/plan-contenu-4-semaines.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-design-system-outils-clients-concurrents/plan-contenu-4-semaines.webp" alt="Illustration : frise « Plan de contenu » : Semaine 1, Semaine 2, Semaine 3, Semaine 4" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Du bluff, oui. Du bluff qui vend. Illustration.</figcaption>
+</figure>
 
 ## Pour le CGP, l'agent immo, le courtier : c'est maintenant
 

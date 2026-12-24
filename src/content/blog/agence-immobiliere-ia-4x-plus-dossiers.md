@@ -4,6 +4,7 @@ description: "Quatre démonstrations concrètes de Claude déployé en agence im
 pubDate: 2026-06-13
 author: "Julian Luneau"
 tags: ["Immobilier", "Claude", "Automatisation", "Productivité", "IA"]
+image: "/images/blog/agence-immobiliere-ia-4x-plus-dossiers/agence-immobiliere-quatre-demos.jpg"
 ---
 
 Il y a des secteurs où la charge administrative tue silencieusement les marges. L'immobilier et la gestion de copropriété en font partie.
@@ -86,6 +87,11 @@ On automatise tout en gardant l'humain dans la boucle.
 ## Démo 4 — Trois devis de toiture, un tableau comparatif, zéro prise de tête
 
 C'est peut-être le cas d'usage le plus concret pour un syndicat de copropriété.
+
+<figure>
+  <a href="/images/blog/agence-immobiliere-ia-4x-plus-dossiers/trois-devis-toiture.webp" target="_blank" rel="noopener"><img src="/images/blog/agence-immobiliere-ia-4x-plus-dossiers/trois-devis-toiture.webp" alt="Illustration : tableau « Trois devis de toiture » (Artisan, Prix, À noter)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le moins cher n'est pas toujours le moins cher. Illustration.</figcaption>
+</figure>
 
 Vous avez une toiture à refaire. Vous avez contacté trois artisans locaux. Résultat : trois devis avec des formats différents, des appellations différentes, des postes qui n'ont rien à voir.
 

@@ -4,6 +4,7 @@ description: "18,42 €, livraison comprise, 10 minutes chrono. Mon agent IA a c
 pubDate: 2026-12-08
 author: "Julian Luneau"
 tags: ["Agent IA", "Automatisation", "Productivité", "Claude", "Formation IA"]
+image: "/images/blog/agent-ia-commande-tshirt-18-euros/tshirt-commande-par-agent.jpg"
 ---
 
 **18,42 €. Livraison comprise. 10 minutes chrono.**
@@ -51,6 +52,11 @@ Le t-shirt était créé sur un site de personnalisation. Noir, taille S, les qu
 Vous savez quoi ? Je m'en fiche de la police. Je voulais le t-shirt. Un assistant humain m'aurait probablement posé trois questions sur la typo. L'agent, lui, a livré et signalé l'écart. C'est exactement ce que j'attends d'un collaborateur.
 
 Panier : 18,42 €. Production 4 à 6 jours, livraison 2 à 3 jours. Sous les 20 €. Et surtout : rien n'était payé.
+
+<figure>
+  <a href="/images/blog/agent-ia-commande-tshirt-18-euros/prix-paye-tshirt.webp" target="_blank" rel="noopener"><img src="/images/blog/agent-ia-commande-tshirt-18-euros/prix-paye-tshirt.webp" alt="Prix payé : 18,42 euros livraison comprise" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>18,42 €, livraison comprise. La facture de l'expérience. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ## Le vrai sujet : la carte bancaire
 

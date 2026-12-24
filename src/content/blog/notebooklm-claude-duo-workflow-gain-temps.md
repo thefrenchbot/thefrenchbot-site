@@ -4,6 +4,7 @@ description: "1h22 de vidéo, 20 minutes disponibles. Voici comment NotebookLM e
 pubDate: 2026-05-25
 author: "Julian Luneau"
 tags: ["NotebookLM", "Claude", "Workflow IA", "Productivité", "Outils IA"]
+image: "/images/blog/notebooklm-claude-duo-workflow-gain-temps/notebooklm-claude-duo.jpg"
 ---
 
 Il est tard. Demain, je dois publier une vidéo sur l'audition d'Arthur Mensch devant l'Assemblée nationale — le fondateur de Mistral face aux députés. Vidéo de 1h22. Dense. Technique. Politique.
@@ -13,8 +14,6 @@ J'ai pas 1h22.
 J'en ai 20.
 
 Voilà comment NotebookLM et Claude ont transformé cette contrainte en workflow. Et pourquoi vous devriez arrêter de traiter ces deux outils comme des concurrents.
-
-[IMAGE : capture d'écran du notebook NotebookLM avec la vidéo Arthur Mensch chargée]
 
 ## NotebookLM, ce n'est pas "un autre ChatGPT"
 
@@ -50,7 +49,10 @@ C'est tout.
 
 Et c'est ÉNORME.
 
-[IMAGE : mind map NotebookLM autour de l'audition Arthur Mensch / Mistral]
+<figure>
+  <a href="/images/blog/notebooklm-claude-duo-workflow-gain-temps/carte-mentale-audition.webp" target="_blank" rel="noopener"><img src="/images/blog/notebooklm-claude-duo-workflow-gain-temps/carte-mentale-audition.webp" alt="Illustration : L&#x27;audition relié à Énergie, Cloud, Modèles, Souveraineté" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La carte mentale : ce que vous auriez raté en regardant en diagonale. Illustration.</figcaption>
+</figure>
 
 ## Là où Claude entre en jeu
 
@@ -85,7 +87,10 @@ Vous préparez une formation, une présentation, un pitch. Vous avez 10 articles
 
 Brutal, mais libérateur.
 
-[IMAGE : exemple de tableau généré par NotebookLM résumant les échanges clés d'une vidéo]
+<figure>
+  <a href="/images/blog/notebooklm-claude-duo-workflow-gain-temps/tableau-synthese.webp" target="_blank" rel="noopener"><img src="/images/blog/notebooklm-claude-duo-workflow-gain-temps/tableau-synthese.webp" alt="Illustration : tableau « Ce que chaque outil fait le mieux » (Étape, Outil, Sortie)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Ne les mettez pas en concurrence. Mettez-les à la suite. Illustration.</figcaption>
+</figure>
 
 ## L'angle que personne ne vous donne
 

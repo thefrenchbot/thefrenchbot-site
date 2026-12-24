@@ -4,6 +4,7 @@ description: "Un plan de maison en entrée, un métré Excel complet en sortie. 
 pubDate: 2026-09-19
 author: "Julian Luneau"
 tags: ["BTP", "Claude", "Automatisation", "Productivité", "Formation IA"]
+image: "/images/blog/du-plan-au-devis-ia-btp/plan-maison-metre.jpg"
 ---
 
 **Un plan de maison en entrée. Un métré Excel complet en sortie, avec les surfaces pièce par pièce, les quantités de matériaux et le récap budget.**
@@ -45,6 +46,11 @@ Même logique pour la prospection. Des visuels propres, ça donne de la visibili
 ## Démo n°3 : du terrain au bureau
 
 Celle-ci, je la trouve encore plus concrète.
+
+<figure>
+  <a href="/images/blog/du-plan-au-devis-ia-btp/terrain-au-bureau.webp" target="_blank" rel="noopener"><img src="/images/blog/du-plan-au-devis-ia-btp/terrain-au-bureau.webp" alt="Illustration : Du terrain au bureau : Note vocale → Photos → IA → Compte-rendu" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Un métré généré, ça se relit. Un compte-rendu aussi. Illustration.</figcaption>
+</figure>
 
 Votre collaborateur sort d'un chantier. Il prend son téléphone et dicte : « Je suis passé sur le chantier, il était 10 heures. La personne qui devait faire le placo n'est pas venue. On a du retard. Est-ce que l'électricien peut intervenir en parallèle ? »
 

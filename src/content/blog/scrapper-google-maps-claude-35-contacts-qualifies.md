@@ -4,6 +4,7 @@ description: "35 cabinets de conseil en gestion de patrimoine. Nom, adresse, té
 pubDate: 2026-05-01
 author: "Julian Luneau"
 tags: ["prospection", "google-maps", "scraping", "claude", "ia", "tpe-pme", "automatisation"]
+image: "/images/blog/scrapper-google-maps-claude-35-contacts-qualifies/35-contacts-google-maps.jpg"
 ---
 
 35 cabinets de conseil en gestion de patrimoine. Nom, adresse, téléphone, site web, note Google. Sur mon bureau, en moins d'une heure.
@@ -45,6 +46,11 @@ Et j'ai tout fait avec Claude.
 ### Étape 1 — Ouvrir un projet sur Google Cloud
 
 La première chose à faire, c'est de vous rendre sur Google Cloud Console. C'est le tableau de bord de Google pour accéder à ses API. Vous créez un nouveau projet — moi je l'ai appelé "Dijon Contact Google Maps", sans originalité excessive — et vous activez la Places API.
+
+<figure>
+  <a href="/images/blog/scrapper-google-maps-claude-35-contacts-qualifies/places-api.webp" target="_blank" rel="noopener"><img src="/images/blog/scrapper-google-maps-claude-35-contacts-qualifies/places-api.webp" alt="Illustration : La voie officielle : Clé Places API → Clé restreinte → Claude → Tableau" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Restreignez la clé à votre adresse IP. Trente secondes bien investies. Illustration.</figcaption>
+</figure>
 
 Google va vous demander un moyen de paiement. C'est normal. Vous ne payez que ce que vous consommez, et pour des volumes humains (50, 100, 200 contacts), on parle de quelques dizaines de centimes.
 

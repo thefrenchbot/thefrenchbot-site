@@ -4,13 +4,17 @@ description: "Quatre agents IA spécialisés — commercial, RH, opérations, ma
 pubDate: 2026-09-05
 author: "Julian Luneau"
 tags: ["IA", "Agents", "ChatGPT", "Productivité", "Entreprise"]
+image: "/images/blog/quatre-employes-ia-piloter-entreprise-quota-grille/quatre-agents-ia.jpg"
 ---
 
 Cinq heures d'utilisation. Épuisées. Sur ma limite hebdomadaire, il me restait 52%.
 
 Voilà ce qui arrive quand vous demandez à un outil IA de faire tourner une entreprise entière à votre place. Et non, ce n'est pas de la science-fiction. C'est ce que j'ai fait la semaine dernière, en vrai, sur mon propre business.
 
-[IMAGE : capture d'écran d'un tableau de bord avec quota d'utilisation épuisé]
+<figure>
+  <a href="/images/blog/quatre-employes-ia-piloter-entreprise-quota-grille/quota-epuise.webp" target="_blank" rel="noopener"><img src="/images/blog/quatre-employes-ia-piloter-entreprise-quota-grille/quota-epuise.webp" alt="Illustration : Quota atteint ce que les démos ne montrent jamais" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Quatre employés IA, un seul compteur. Illustration.</figcaption>
+</figure>
 
 ---
 
@@ -68,7 +72,10 @@ Faites le calcul : combien de dirigeants savent, aujourd'hui, en temps réel, qu
 
 Campagne de prise de rendez-vous, deux publications LinkedIn, un email, et un créneau horaire dédié bloqué dans l'agenda pour le travail marketing. Le marketing n'est plus un vague "on devrait s'y mettre". C'est un plan d'action produit en quelques minutes.
 
-[IMAGE : schéma des quatre agents autour d'un orchestrateur central]
+<figure>
+  <a href="/images/blog/quatre-employes-ia-piloter-entreprise-quota-grille/orchestrateur-central.webp" target="_blank" rel="noopener"><img src="/images/blog/quatre-employes-ia-piloter-entreprise-quota-grille/orchestrateur-central.webp" alt="Illustration : Un objectif, quatre exécutants : Objectif → Orchestrateur → Quatre agents → Plan d&#x27;action" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le « on devrait s'y mettre » devient un créneau dans l'agenda. Illustration.</figcaption>
+</figure>
 
 ## Le mur du quota : la réalité que les démos ne montrent jamais
 

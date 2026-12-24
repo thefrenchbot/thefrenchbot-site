@@ -4,6 +4,7 @@ description: "Podia coûtait trop cher pour ce que j'en faisais. Nous avons recr
 pubDate: 2026-11-01
 author: "Julian Luneau"
 tags: ["Outils sur mesure", "Automatisation", "TPE/PME"]
+image: "/images/blog/remplace-podia-outil-maison-400-euros-economises/page-ressources-the-french-bot.jpg"
 ---
 
 400 €.
@@ -11,8 +12,6 @@ tags: ["Outils sur mesure", "Automatisation", "TPE/PME"]
 C'est ce que je viens d'économiser en remplaçant une application tierce par un outil créé en interne chez The French Bot. De A à Z. Sur mesure.
 
 Et ce n'est pas un coup d'éclat pour le plaisir. C'est exactement ce que j'essaie de vous faire comprendre depuis des mois : aujourd'hui, vous pouvez créer vos propres applications. Pas dans cinq ans. Maintenant.
-
-[IMAGE : capture du tableau de bord de l'outil maison, vue d'ensemble]
 
 ## Le contexte : un lead magnet, c'est quoi au juste ?
 
@@ -42,7 +41,10 @@ Aïe.
 
 Et c'est là que la question s'est posée, très simplement : pourquoi continuer à louer un outil dont je n'ai besoin que d'une petite partie, quand je peux construire exactement ce qu'il me faut ?
 
-[IMAGE : capture de l'interface Podia, en anglais, avec les fonctionnalités inutilisées entourées]
+<figure>
+  <a href="/images/blog/remplace-podia-outil-maison-400-euros-economises/20-pourcent-fonctions.webp" target="_blank" rel="noopener"><img src="/images/blog/remplace-podia-outil-maison-400-euros-economises/20-pourcent-fonctions.webp" alt="Illustration : graphique « Une plateforme complète » : Ce que je payais 100 %, Ce que j&#x27;utilisais 20 %" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Payer 100 %, utiliser 20 %. Faites le calcul. Illustration.</figcaption>
+</figure>
 
 ## La solution : on l'a refait nous-mêmes
 
@@ -58,7 +60,10 @@ Un outil pensé pour mon usage. Rien de plus, rien de moins.
 
 C'est tout.
 
-[IMAGE : écran de confirmation d'envoi de la ressource]
+<figure>
+  <a href="/images/blog/remplace-podia-outil-maison-400-euros-economises/confirmation-envoi-guide.webp" target="_blank" rel="noopener"><img src="/images/blog/remplace-podia-outil-maison-400-euros-economises/confirmation-envoi-guide.webp" alt="Page de confirmation d&#x27;envoi du guide par mail" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La page de confirmation. Le guide part tout seul. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ## Mon take : le vrai sujet n'est pas Podia
 
@@ -84,7 +89,10 @@ Vous imaginez la différence avec un tableur qu'on ouvre une fois par mois en es
 
 Pour aller plus loin, nous faisons aussi des **audits** : on cartographie vos besoins, on regarde vos processus. Beaucoup de devis ? Beaucoup de factures ? On repère ce qui se répète et on automatise. Et des **formations** pour vos équipes, afin qu'elles sachent se servir des outils.
 
-[IMAGE : capture du cockpit financier avec le chatbot]
+<figure>
+  <a href="/images/blog/remplace-podia-outil-maison-400-euros-economises/cockpit-financier.webp" target="_blank" rel="noopener"><img src="/images/blog/remplace-podia-outil-maison-400-euros-economises/cockpit-financier.webp" alt="Cockpit financier sur mesure affichant des données de démonstration" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Même logique côté finance : un cockpit sur mesure. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ## Ce qu'il faut retenir
 

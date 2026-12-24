@@ -4,6 +4,7 @@ description: "Claude transforme vos fichiers comptables, CRM et banque en tablea
 pubDate: 2026-10-09
 author: "Julian Luneau"
 tags: ["Claude", "Dashboards", "Comptabilité", "Productivité"]
+image: "/images/blog/dashboards-claude-poste-pilotage-live/dashboard-fec-boulangerie.jpg"
 ---
 
 Un FEC. Une balance générale. Un export CRM. Trois fichiers qui dorment dans vos dossiers, et que personne ne lit jamais jusqu'au bout.
@@ -48,6 +49,11 @@ Il lit la balance, s'appuie sur le dashboard vierge et construit de toutes pièc
 ## Deuxième test : HubSpot et Qonto dans le même tableau
 
 C'est là que ça devient sérieux.
+
+<figure>
+  <a href="/images/blog/dashboards-claude-poste-pilotage-live/sources-en-direct.webp" target="_blank" rel="noopener"><img src="/images/blog/dashboards-claude-poste-pilotage-live/sources-en-direct.webp" alt="Illustration : Dashboard relié à HubSpot, Qonto, FEC" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Deux sources dans le même tableau. En direct. Illustration.</figcaption>
+</figure>
 
 Mon CRM, c'est HubSpot : mes clients, mes deals en cours, ceux qui veulent travailler avec moi mais n'ont pas encore signé. Ma banque, c'est Qonto.
 

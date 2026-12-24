@@ -4,6 +4,7 @@ description: "Claude Code n'est pas réservé aux développeurs. Voici comment d
 pubDate: 2026-04-18
 author: "Julian Luneau"
 tags: ["Claude Code", "Automatisation", "TPE", "Non-développeur", "IA"]
+image: "/images/blog/claude-code-pour-non-developpeurs/claude-code-sans-developpeur.jpg"
 ---
 
 "Claude Code ? C'est pour les développeurs, ça."
@@ -16,7 +17,10 @@ Non, Claude Code n'est pas réservé aux développeurs. C'est peut-être l'idée
 
 Voilà ce que personne ne vous dit.
 
-[IMAGE : écran Claude Code avec une tâche simple en cours d'exécution]
+<figure>
+  <a href="/images/blog/claude-code-pour-non-developpeurs/tache-en-cours.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-code-pour-non-developpeurs/tache-en-cours.webp" alt="Illustration : terminal Claude Code en action" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Une phrase en français. Pas une commande de geek. Illustration.</figcaption>
+</figure>
 
 ## Ce qu'est vraiment Claude Code
 
@@ -44,7 +48,10 @@ Vous dites ce que vous voulez. Claude Code traduit votre demande en instructions
 
 La seule compétence requise : être capable de décrire une tâche clairement. Ce que vous faites déjà chaque jour.
 
-[IMAGE : schéma simple — vous parlez en français / Claude Code exécute / vous récupérez le résultat]
+<figure>
+  <a href="/images/blog/claude-code-pour-non-developpeurs/parler-executer-recuperer.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-code-pour-non-developpeurs/parler-executer-recuperer.webp" alt="Illustration : Trois temps : Vous parlez → Claude Code exécute → Vous récupérez" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Votre rôle : savoir ce que vous voulez. Illustration.</figcaption>
+</figure>
 
 ## Ce que les non-développeurs automatisent avec Claude Code
 
@@ -75,7 +82,10 @@ Il va peut-être se tromper au premier essai. C'est normal — et c'est là où 
 
 Brutal, mais libérateur : vous n'avez pas besoin de comprendre comment il s'y prend. Vous avez besoin de savoir si le résultat est correct.
 
-[IMAGE : exemple de dialogue avec Claude Code — demande en français, correction, résultat final]
+<figure>
+  <a href="/images/blog/claude-code-pour-non-developpeurs/dialogue-correction.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-code-pour-non-developpeurs/dialogue-correction.webp" alt="Illustration : conversation avec Claude Code sur téléphone" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Trois à cinq échanges. Ensuite, vous vérifiez. Illustration.</figcaption>
+</figure>
 
 ## Ce que Claude Code ne fait pas (soyons honnêtes)
 

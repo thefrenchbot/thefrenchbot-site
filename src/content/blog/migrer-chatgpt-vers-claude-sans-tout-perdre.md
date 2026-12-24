@@ -4,6 +4,7 @@ description: "ChatGPT perd des utilisateurs, Claude en profite. Mais migrer sans
 pubDate: 2026-05-15
 author: "Julian Luneau"
 tags: ["ChatGPT", "Claude", "Migration", "Productivité", "IA", "Mémoire", "Anthropic"]
+image: "/images/blog/migrer-chatgpt-vers-claude-sans-tout-perdre/migrer-chatgpt-claude.jpg"
 ---
 
 **ChatGPT perd des utilisateurs.** Pas en masse, pas du jour au lendemain — mais la tendance est là, visible, mesurable. Et Claude en profite. Anthropic a réussi quelque chose que peu de gens anticipaient : convaincre des gens habitués, rodés, fidèles à GPT depuis des mois ou des années de changer de crémerie.
@@ -43,6 +44,11 @@ Arf. Pas de transfert magique, pas d'API inter-assistants. On fait ça à la mai
 ## Étape 3 : Récupérez la mémoire accumulée
 
 ChatGPT mémorise des choses au fil de vos conversations — parfois parce que vous lui avez demandé, parfois de façon automatique si la mémoire est activée.
+
+<figure>
+  <a href="/images/blog/migrer-chatgpt-vers-claude-sans-tout-perdre/reconstruire-contexte.webp" target="_blank" rel="noopener"><img src="/images/blog/migrer-chatgpt-vers-claude-sans-tout-perdre/reconstruire-contexte.webp" alt="Illustration : liste « Une fois dans Claude » : Instructions personnalisées, Données exportées, Mémoire" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le contexte se déménage. Il ne se réinvente pas. Illustration.</figcaption>
+</figure>
 
 Allez dans `Personnalisation → Mémoire → Gérer`. Vous verrez la liste de tout ce qu'il a retenu sur vous.
 

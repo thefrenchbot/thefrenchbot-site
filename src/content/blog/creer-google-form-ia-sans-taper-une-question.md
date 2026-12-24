@@ -4,6 +4,7 @@ description: "47 questions, 4 minutes, zéro copier-coller. Comment Claude gén�
 pubDate: 2026-09-16
 author: "Julian Luneau"
 tags: ["Claude", "Google Form", "Automatisation", "Productivité", "Formation"]
+image: "/images/blog/creer-google-form-ia-sans-taper-une-question/google-form-47-questions.jpg"
 ---
 
 47 questions. 4 minutes 16. Zéro copier-coller manuel.
@@ -23,6 +24,11 @@ Aïe. Une heure et demie à faire ce qu'une machine fait en quatre minutes.
 ## Ce que j'ai découvert (et que je n'avais pas vu)
 
 À la fin d'une génération de questionnaire, Claude m'a signalé un détail que j'avais loupé : il peut générer directement le script qui construit le formulaire. Pas les questions à copier — le code qui crée le Google Form lui-même.
+
+<figure>
+  <a href="/images/blog/creer-google-form-ia-sans-taper-une-question/formulaire-genere.webp" target="_blank" rel="noopener"><img src="/images/blog/creer-google-form-ia-sans-taper-une-question/formulaire-genere.webp" alt="Questionnaire Google Forms généré par IA" width="433" height="493" loading="lazy" decoding="async"></a>
+  <figcaption>Des questions prêtes à envoyer dans Google Forms. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Concrètement, Claude produit du JavaScript. Vous n'avez besoin de rien comprendre à ce langage. Vous copiez le code, vous allez sur script.google.com, vous créez un nouveau projet, vous collez, vous cliquez sur "Exécuter". Google vous demande d'autoriser l'accès à votre Drive — logique, c'est là que vit votre formulaire. Vous validez.
 

@@ -4,6 +4,7 @@ description: "Test réel de Claude dans la suite Microsoft Office : 4 cas d'usag
 pubDate: 2026-09-11
 author: "Julian Luneau"
 tags: ["IA", "Claude", "Microsoft Office", "Productivité"]
+image: "/images/blog/claude-excel-word-powerpoint-outlook-10-minutes/claude-office-10-minutes.jpg"
 ---
 
 Deux minutes. C'est le temps qu'il a fallu à Claude pour me sortir un tableau croisé mensuel de mes ventes, avec un graphique, pendant que je continuais à lui parler à voix haute. Pas de souris. Pas de formule Excel. Juste ma voix, un micro, et un outil de dictée.
@@ -13,6 +14,11 @@ Je sais, dit comme ça, ça sonne comme une pub. Sauf que je l'ai fait en vrai, 
 ## Le contexte : pourquoi je teste tout en public
 
 Depuis que j'ai lancé The French Bot, j'ai formé plus de 110 entreprises. Des cabinets comptables, des courtiers, des agences immo, des cabinets d'avocats, des professions de santé. Et à chaque fois, la même question revient : "Oui mais concrètement, ça sert à quoi dans MON quotidien, pas dans une pub OpenAI ?"
+
+<figure>
+  <a href="/images/blog/claude-excel-word-powerpoint-outlook-10-minutes/claude-word-excel-powerpoint.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-excel-word-powerpoint-outlook-10-minutes/claude-word-excel-powerpoint.webp" alt="Slide présentant Claude dans Word, Excel et PowerPoint" width="908" height="509" loading="lazy" decoding="async"></a>
+  <figcaption>Claude dans la suite Office. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Alors au lieu de vous faire un énième post théorique sur "l'IA qui va transformer votre entreprise", j'ai pris ma fiche produit, mon ordinateur, et j'ai enregistré ce qui se passe vraiment quand on utilise Claude directement dans Excel, Word, PowerPoint et Outlook. En dictant à voix haute, avec Whisper Flow, sans retoucher mes phrases.
 

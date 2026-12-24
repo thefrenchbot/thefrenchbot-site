@@ -4,6 +4,7 @@ description: "À partir d'un simple plan 2D, ChatGPT et Claude Opus 5.5 construi
 pubDate: 2026-11-20
 author: "Julian Luneau"
 tags: ["BTP", "ChatGPT", "Claude", "Maquette 3D", "IA"]
+image: "/images/blog/maquette-3d-simulateur-4d-chatgpt-claude-opus-plan-2d-btp/maquette-3d-structure.jpg"
 ---
 
 Un plan PDF en 2D. Un prompt. Quelques minutes.
@@ -14,7 +15,10 @@ Je vais être honnête : je ne suis pas du BTP. Je n'ai jamais monté d'opérati
 
 **Verdict : ils se talonnent. Mais pas sur tout.**
 
-[IMAGE : capture du plan structurel 2D (implantations, fondations, portiques transversaux) à côté de la maquette 3D générée]
+<figure>
+  <a href="/images/blog/maquette-3d-simulateur-4d-chatgpt-claude-opus-plan-2d-btp/plan-vers-maquette.webp" target="_blank" rel="noopener"><img src="/images/blog/maquette-3d-simulateur-4d-chatgpt-claude-opus-plan-2d-btp/plan-vers-maquette.webp" alt="Illustration : Du plan à la maquette : Plan structurel → Cotes et portiques → Maquette 3D" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Du plan structurel à la maquette. C'est là que les écarts se voient. Illustration.</figcaption>
+</figure>
 
 ## Le test : un plan 2D, un prompt, deux modèles
 
@@ -34,7 +38,10 @@ Petite précision, parce que la question revient : les couleurs que vous voyez s
 
 **Mon verdict du round : léger avantage Claude.**
 
-[IMAGE : maquette ChatGPT vs maquette Claude, côte à côte, avec les cotes affichées]
+<figure>
+  <a href="/images/blog/maquette-3d-simulateur-4d-chatgpt-claude-opus-plan-2d-btp/maquettes-comparees.webp" target="_blank" rel="noopener"><img src="/images/blog/maquette-3d-simulateur-4d-chatgpt-claude-opus-plan-2d-btp/maquettes-comparees.webp" alt="Illustration : comparaison entre « ChatGPT » (Au coude à coude, Belle maquette) et « Claude Opus 5.5 » (Charte reprise, Cotes affichées, Léger avantage)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Ils se talonnent. Ce round va à Claude, de peu. Illustration.</figcaption>
+</figure>
 
 ## Round 2 : la visionneuse 4D, là où ça devient sérieux
 
@@ -50,7 +57,10 @@ Claude me rend un fichier HTML que j'ouvre directement dans mon navigateur. Là,
 
 Ce type d'outil, j'en ai déjà bâti un pour un client : un diagramme de Gantt qui permet de suivre l'avancée au jour le jour, de l'installation de chantier et du terrassement jusqu'aux structures béton, du rez-de-chaussée au R+6. On pilote le chantier avec une vue claire plutôt que dans un tableur que personne n'ouvre.
 
-[IMAGE : visionneuse 4D Claude avec le Gantt et les tâches actives]
+<figure>
+  <a href="/images/blog/maquette-3d-simulateur-4d-chatgpt-claude-opus-plan-2d-btp/simulation-4d-chantier.webp" target="_blank" rel="noopener"><img src="/images/blog/maquette-3d-simulateur-4d-chatgpt-claude-opus-plan-2d-btp/simulation-4d-chantier.webp" alt="Simulation 4D des phases d&#x27;un chantier" width="1450" height="764" loading="lazy" decoding="async"></a>
+  <figcaption>La simulation 4D : la maquette avance avec le planning. Projet fictif. Extrait de ma vidéo.</figcaption>
+</figure>
 
 ## Round 3 : 5 000 simulations pour savoir si on livre à temps
 

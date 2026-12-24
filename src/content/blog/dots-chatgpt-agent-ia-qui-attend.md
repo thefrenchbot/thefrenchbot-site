@@ -4,6 +4,7 @@ description: "Les Dots arrivent sur ChatGPT pour les particuliers. Agent IA ou s
 pubDate: 2026-12-03
 author: "Julian Luneau"
 tags: ["ChatGPT", "Agent IA", "OpenAI", "Instinct", "Productivité"]
+image: "/images/blog/dots-chatgpt-agent-ia-qui-attend/dots-chatgpt.jpg"
 ---
 
 **Un mois.** C'est le temps que j'ai eu les Dots entre les mains avant tout le monde.
@@ -13,8 +14,6 @@ OpenAI nous avait ouvert l'accès en avant-première. J'ai testé, retesté, ess
 Et aujourd'hui, les Dots débarquent pour tout le monde. Jusqu'ici réservés aux plans entreprise, ils arrivent sur les abonnements particuliers, ceux à 20 dollars par mois que la plupart d'entre vous payent déjà. Sur le papier, c'est une excellente nouvelle. Dans les faits, c'est plus nuancé.
 
 Parlons vrai.
-
-[IMAGE : capture d'écran de l'interface ChatGPT avec l'onglet Dots et ses petites figurines]
 
 ## Ce que sont les Dots (et ce qu'OpenAI vous promet)
 
@@ -56,7 +55,10 @@ Attendez, il y a une confusion que je vois tout le temps en formation. Une tâch
 
 La différence est énorme. Une tâche planifiée exécute ce que vous avez prévu. Un agent repère ce que vous n'avez pas vu.
 
-[IMAGE : schéma simple « Chat / Tâche planifiée / Agent IA » avec qui déclenche l'action dans chaque cas]
+<figure>
+  <a href="/images/blog/dots-chatgpt-agent-ia-qui-attend/chat-tache-agent.webp" target="_blank" rel="noopener"><img src="/images/blog/dots-chatgpt-agent-ia-qui-attend/chat-tache-agent.webp" alt="Illustration : liste « Qui déclenche ? » : Chat, Tâche planifiée, Agent IA" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>L'un exécute ce que vous avez prévu. L'autre repère ce que vous n'avez pas vu. Illustration.</figcaption>
+</figure>
 
 ## Mon verdict après un mois de test : déçu
 
@@ -92,7 +94,10 @@ C'est ça, un agent. Un assistant qui absorbe tout l'administratif pendant que v
 
 Aujourd'hui, Instinct fonctionne sur invitation et c'est gratuit. Ça ne durera pas. Je pense qu'ils vont nous tenir pieds et poings liés le jour où ils passeront au payant. Et franchement ? Je serais prêt à payer 200 ou 300 dollars par mois. Faites le calcul : combien d'heures d'administratif vous coûtent vos déplacements, vos relances et vos dossiers chaque mois ?
 
-[IMAGE : capture d'une notification Instinct annonçant une réservation de train et d'hôtel]
+<figure>
+  <a href="/images/blog/dots-chatgpt-agent-ia-qui-attend/voyage-reserve.webp" target="_blank" rel="noopener"><img src="/images/blog/dots-chatgpt-agent-ia-qui-attend/voyage-reserve.webp" alt="Illustration : conversation avec Agent IA sur téléphone" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Voilà ce que j'attends d'un agent. Reconstitution.</figcaption>
+</figure>
 
 ## Ce qu'il faut retenir (et faire maintenant)
 

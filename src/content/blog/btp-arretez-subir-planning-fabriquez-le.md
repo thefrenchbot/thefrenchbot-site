@@ -4,6 +4,7 @@ description: "Gantt sur mesure, suivi de chantier, devis, mails : l'IA permet au
 pubDate: 2026-10-18
 author: "Julian Luneau"
 tags: ["BTP", "IA", "Automatisation"]
+image: "/images/blog/btp-arretez-subir-planning-fabriquez-le/chantier-3d-grue.jpg"
 ---
 
 Plus d'une vingtaine d'entreprises du BTP accompagnées. Et un constat qui revient à chaque fois : le logiciel de suivi de chantier standard ne colle jamais vraiment à leur façon de travailler.
@@ -25,6 +26,11 @@ Un autre exemple, réalisé avec Codex : façade, menuiseries extérieures, plom
 Je sais. Je vous réponds.
 
 Le diagramme de Gantt, c'est une liste de tâches avec une barre qui avance. Planning, conditionnement, marketing : une barre par ligne, point.
+
+<figure>
+  <a href="/images/blog/btp-arretez-subir-planning-fabriquez-le/gantt-chantier.webp" target="_blank" rel="noopener"><img src="/images/blog/btp-arretez-subir-planning-fabriquez-le/gantt-chantier.webp" alt="Diagramme de Gantt d&#x27;un chantier" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le Gantt d'exemple : qui fait quoi, quand, et ce qui bloque. Extrait de ma vidéo.</figcaption>
+</figure>
 
 Oui, ça existe. Oui, c'est très bien.
 

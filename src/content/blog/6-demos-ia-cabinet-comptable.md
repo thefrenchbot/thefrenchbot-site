@@ -4,6 +4,7 @@ description: "Lettres de mission, dashboards, rémunération du dirigeant : six 
 pubDate: 2026-08-20
 author: "Julian Luneau"
 tags: ["IA", "Experts-comptables", "Claude", "Automatisation"]
+image: "/images/blog/6-demos-ia-cabinet-comptable/six-demos-comptables.jpg"
 ---
 
 30 experts-comptables formés. Un seul constat qui revient à chaque fois : ils utilisent 5% de ce que l'IA peut faire pour eux.
@@ -49,6 +50,11 @@ Même sans documents partagés, Claude produit un tableau comparatif solide sur 
 ## Démo 4 : le tableau de bord client en quelques minutes
 
 Celle-là, c'est ma préférée.
+
+<figure>
+  <a href="/images/blog/6-demos-ia-cabinet-comptable/tableau-de-bord-client.webp" target="_blank" rel="noopener"><img src="/images/blog/6-demos-ia-cabinet-comptable/tableau-de-bord-client.webp" alt="Illustration : tableau de bord « Tableau de bord client » : Activité, Marge, Trésorerie" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le client comprend sans qu'on lui traduise. Données fictives.</figcaption>
+</figure>
 
 On partage un fichier Excel avec une balance générale. Un seul prompt : "ne modifie pas les données sources, crée une feuille dédiée dashboard organisée autour de quatre blocs — la production, les échéances, les charges et les retards."
 

@@ -4,6 +4,7 @@ description: "37 fichiers triés, renommés et classés en deux minutes sans tou
 pubDate: 2026-06-25
 author: "Julian Luneau"
 tags: ["Claude", "Cowork", "Productivité", "IA", "Automatisation"]
+image: "/images/blog/claude-cowork-ranger-dossiers-automatiquement/cowork-range-dossiers.jpg"
 ---
 
 37 fichiers HTML balancés n'importe où dans un dossier Téléchargements. Triés, renommés, classés. En moins de deux minutes. Sans toucher une souris.
@@ -40,7 +41,10 @@ Concrètement, Cowork peut :
 
 C'est disponible aujourd'hui sur tous les plans payants, via l'application desktop Claude. Anthropic l'a fait passer en disponibilité générale en avril 2026, avec des contrôles d'entreprise pour ceux qui en ont besoin (RBAC, limites de dépenses par équipe, audit). Pour vous, indépendant ou dirigeant de TPE, l'essentiel c'est que ce n'est plus une fonctionnalité expérimentale réservée à trois geeks. C'est un outil de production.
 
-[IMAGE : capture d'écran de l'interface Cowork avec un dossier en cours de traitement]
+<figure>
+  <a href="/images/blog/claude-cowork-ranger-dossiers-automatiquement/dossier-en-cours.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-cowork-ranger-dossiers-automatiquement/dossier-en-cours.webp" alt="Illustration : documents (Scan_001, Facture, Doc final v3, IMG_204) transformés en « Dossier rangé »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le dossier « à trier plus tard ». Plus tard, c'est maintenant. Illustration.</figcaption>
+</figure>
 
 ---
 

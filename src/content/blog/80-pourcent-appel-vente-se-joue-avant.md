@@ -4,6 +4,7 @@ description: "Comment l'IA transforme la préparation commerciale : scoring, fic
 pubDate: 2026-09-10
 author: "Julian Luneau"
 tags: ["Automatisation", "Commercial", "IA", "MCP"]
+image: "/images/blog/80-pourcent-appel-vente-se-joue-avant/preparation-appel-vente.jpg"
 ---
 
 14 minutes et 50 secondes. C'est le temps qu'il a fallu à une IA pour transformer une simple réservation Calendly en dossier de prospection complet : scoring de l'entreprise, fiche client dans le CRM, prépa d'appel visuelle, et même la proposition commerciale prête à l'envoi.
@@ -25,6 +26,11 @@ Et c'est précisément là que la majorité des commerciaux perdent leur temps :
 ## Ce que l'automatisation change concrètement (pas la théorie, le terrain)
 
 Prenons un cas réel de mes formations. Un client réserve un créneau via Calendly. Il laisse son numéro, l'objectif de l'appel, son budget, son niveau de maturité sur le sujet, son site internet.
+
+<figure>
+  <a href="/images/blog/80-pourcent-appel-vente-se-joue-avant/fiche-prospect.webp" target="_blank" rel="noopener"><img src="/images/blog/80-pourcent-appel-vente-se-joue-avant/fiche-prospect.webp" alt="Illustration : Avant l&#x27;appel : Agenda → CRM → Scoring → Fiche de préparation" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Vous décrochez avec le terrain déjà défriché. Illustration.</figcaption>
+</figure>
 
 Jusque-là, rien d'extraordinaire. C'est ce qui se passe déjà chez la plupart d'entre vous.
 

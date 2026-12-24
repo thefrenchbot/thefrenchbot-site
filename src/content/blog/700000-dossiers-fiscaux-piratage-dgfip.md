@@ -4,6 +4,7 @@ description: "La DGFIP s'est fait pirater 678 000 dossiers fiscaux et a mis deux
 pubDate: 2026-08-16
 author: "Julian Luneau"
 tags: ["Cybersécurité", "Données personnelles", "Souveraineté numérique"]
+image: "/images/blog/700000-dossiers-fiscaux-piratage-dgfip/fuite-dossiers-fiscaux.jpg"
 ---
 
 ## 700 000 dossiers fiscaux dans la nature. Et l'État vous l'annonce deux mois après.
@@ -61,6 +62,11 @@ Pas de blabla protecteur ici, des actions :
 - **Pour votre entreprise**, posez-vous la vraie question : où vont vos données quand vous utilisez un outil d'IA cloud classique ? Si la réponse est "je ne sais pas exactement", vous avez un problème.
 
 C'est précisément là-dessus qu'on travaille chez The French Bot. On déploie des solutions d'IA en local, directement sur les machines de vos locaux. Rien ne sort de chez vous. Pas de dépendance à un tiers qui pourrait, un jour, se faire pirater et vous notifier deux mois après.
+
+<figure>
+  <a href="/images/blog/700000-dossiers-fiscaux-piratage-dgfip/se-proteger.webp" target="_blank" rel="noopener"><img src="/images/blog/700000-dossiers-fiscaux-piratage-dgfip/se-proteger.webp" alt="Illustration : liste « À faire maintenant » : Double authentification partout, Vérifier l&#x27;expéditeur, Prévenir vos équipes" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Pas dans cinq ans. Maintenant. Illustration.</figcaption>
+</figure>
 
 Votre vie numérique n'est pas un sujet abstrait réservé "aux autres". Le lien entre attaque numérique et conséquence physique se resserre chaque mois qui passe.
 

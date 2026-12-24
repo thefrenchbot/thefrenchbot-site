@@ -4,6 +4,7 @@ description: "Opus 5 divise le prix par deux pour une puissance quasi identique 
 pubDate: 2026-07-26
 author: "Julian Luneau"
 tags: ["Intelligence artificielle", "Claude", "Anthropic"]
+image: "/images/blog/claude-opus-5-moitie-prix-meme-puissance/opus-5-moitie-prix.jpg"
 ---
 
 Le 24 juillet dernier, Anthropic a sorti son quatrième modèle en moins de deux mois. Opus 5. Presque aussi puissant que Fable 5, leur modèle le plus costaud, mais deux fois moins cher à l'usage. 5 dollars le million de tokens en entrée, 25 en sortie. Même tarif qu'Opus 4.8, pour un bond de performance qui, sur certains benchmarks, fait plus que doubler les scores.
@@ -33,6 +34,11 @@ Et c'est là que le piège se referme : Anthropic recommande encore Fable 5 pour
 ## Arrêtez de courir après le dernier modèle
 
 Je le vois toutes les semaines en formation. Un dirigeant arrive persuadé qu'il doit tester le dernier arrivé parce que LinkedIn en parle. Il change d'outil, réapprend l'interface, reconfigure ses prompts, et au bout du compte produit moins qu'avant.
+
+<figure>
+  <a href="/images/blog/claude-opus-5-moitie-prix-meme-puissance/opus-5-ou-fable-5.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-opus-5-moitie-prix-meme-puissance/opus-5-ou-fable-5.webp" alt="Illustration : comparaison entre « Fable 5 » (Projets longs, Travail autonome) et « Opus 5 » (Le quotidien, Le volume, Effort réglable)" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Arrêtez de changer de crémerie. Investissez dans votre contexte. Illustration.</figcaption>
+</figure>
 
 Vous savez quoi ? La différence entre deux modèles frontière consécutifs, pour 95% des tâches d'une TPE ou d'une PME, est invisible dans le résultat final. Ce qui fait la différence, c'est votre contexte. Le brief que vous donnez, la donnée métier que vous injectez, la clarté de votre instruction. Un modèle moins puissant avec un contexte étoffé bat systématiquement un modèle dernier cri avec une requête bâclée.
 

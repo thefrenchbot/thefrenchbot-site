@@ -4,6 +4,7 @@ description: "Suivi de chantier, tournées de livraison, veille IA. Trois applic
 pubDate: 2026-11-03
 author: "Julian Luneau"
 tags: ["Applications métier", "IA sur mesure", "PME"]
+image: "/images/blog/3-applications-ia-arretez-payer-400-euros-outils/batiplan-vue-chantier.jpg"
 ---
 
 Quatre heures.
@@ -37,6 +38,11 @@ Un promoteur n'a pas besoin d'un tableur de plus. Il a besoin de savoir où il e
 Celle-ci, je l'adore. Et c'est celle qui parle le plus à un dirigeant de PME.
 
 Le cas : un acteur qui livre cafés et restaurants. Chaque matin, il reçoit un export de ses livraisons. Il fallait ensuite répartir tout ça entre les camions, équilibrer les charges, construire la tournée de chaque chauffeur. À la main.
+
+<figure>
+  <a href="/images/blog/3-applications-ia-arretez-payer-400-euros-outils/optimisation-tournees.webp" target="_blank" rel="noopener"><img src="/images/blog/3-applications-ia-arretez-payer-400-euros-outils/optimisation-tournees.webp" alt="Carte de tournées de livraison en Île-de-France" width="970" height="695" loading="lazy" decoding="async"></a>
+  <figcaption>Chaque couleur, une tournée. L'outil propose, l'exploitant décide. Extrait de ma vidéo.</figcaption>
+</figure>
 
 L'application fait ça seule. Vous déposez le document, elle vous sort la tournée de chaque chauffeur. Le planning des livraisons, camion par camion, géré de bout en bout.
 

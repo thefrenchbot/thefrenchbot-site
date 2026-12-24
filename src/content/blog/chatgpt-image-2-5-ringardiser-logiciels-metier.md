@@ -4,6 +4,7 @@ description: "Plans d'architecte, infographies, packshots produit, home staging 
 pubDate: 2026-09-11
 author: "Julian Luneau"
 tags: ["ChatGPT", "Génération d'images", "IA", "OpenAI", "TPE-PME"]
+image: "/images/blog/chatgpt-image-2-5-ringardiser-logiciels-metier/plan-vers-visuel.jpg"
 ---
 
 Zéro pixel visible. Même sur un écran MacBook haute définition, zoomé à fond. C'est le genre de détail technique qui ne devrait intéresser personne — et qui, en réalité, dit tout sur où on en est avec la génération d'images par IA en 2026.
@@ -37,6 +38,11 @@ J'ai testé avec une infographie sur les usages de l'IA en entreprise. Le rendu 
 ## Cas d'usage n°3 : des packshots produit dignes d'un studio photo
 
 Si vous vendez des produits physiques — e-commerce, artisanat, alimentaire — vous savez que la photo produit fait 80% de la vente. Et vous savez aussi qu'un shooting pro, c'est minimum 500 euros la demi-journée.
+
+<figure>
+  <a href="/images/blog/chatgpt-image-2-5-ringardiser-logiciels-metier/quatre-cas-image.webp" target="_blank" rel="noopener"><img src="/images/blog/chatgpt-image-2-5-ringardiser-logiciels-metier/quatre-cas-image.webp" alt="Illustration : liste « Quatre usages testés » : Plan d&#x27;architecte, Infographie, Packshot, Home staging" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>20 dollars par mois. Pas 500 € par jour. Illustration.</figcaption>
+</figure>
 
 Avec ChatGPT Image 2.5, vous uploadez une photo basique de votre produit — prise au smartphone, fond quelconque — et vous demandez un rendu studio. Fond blanc, éclairage pro, mise en scène. Le résultat n'est pas au niveau d'un photographe professionnel pour un catalogue haute couture, mais pour une fiche produit Amazon, un post Instagram ou une page Shopify ? C'est largement suffisant.
 

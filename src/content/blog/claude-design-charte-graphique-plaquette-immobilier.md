@@ -4,6 +4,7 @@ description: "Test réel de Claude Design sur un cas immobilier de luxe : extrac
 pubDate: 2026-06-30
 author: "Julian Luneau"
 tags: ["Claude", "Claude Design", "Design", "Immobilier", "Charte graphique", "Plaquette commerciale", "TPE", "PME", "Productivité"]
+image: "/images/blog/claude-design-charte-graphique-plaquette-immobilier/charte-extraite.jpg"
 ---
 
 5 à 8 minutes. C'est le temps qu'il faut à Claude pour générer une charte graphique complète à partir d'un site internet et d'un logo.
@@ -40,7 +41,10 @@ Voici le test que j'ai fait. J'ai pris le site de Cheval Blanc Patrimoine — de
 
 Pas de brief de 40 pages. Pas de moodboard Pinterest. Juste : "reproduis cette charte graphique de manière intacte."
 
-[IMAGE : capture de l'interface Claude Design avec le panneau "Brand" affichant la palette de couleurs extraite]
+<figure>
+  <a href="/images/blog/claude-design-charte-graphique-plaquette-immobilier/design-system-luxe.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-design-charte-graphique-plaquette-immobilier/design-system-luxe.webp" alt="Illustration : liste « Design system extrait » : Palette de couleurs, Typographies, Logo, Ton" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Pas de brief de 40 pages. Une adresse et un logo. Illustration.</figcaption>
+</figure>
 
 Cinq à huit minutes plus tard, Claude avait extrait un **design system** complet : la palette de couleurs (or, noir, blanc — exactement celle du site d'origine), les typographies utilisées, les espacements, le style des boutons. Tout ce qu'un designer junior met une demi-journée à documenter à la main.
 
@@ -60,7 +64,10 @@ J'ai ajouté des photos de biens trouvées sur internet — des villas dans le s
 
 **Le résultat ?** Une plaquette avec un nom de programme immobilier inventé tout seul ("Villa Aurore"), une accroche cohérente ("Habiter la lumière de la Méditerranée"), les bons lots, les bons prix, et surtout : la charte graphique de Cheval Blanc Patrimoine respectée du premier au dernier pixel.
 
-[IMAGE : la plaquette commerciale générée par Claude Design, mise en page luxe avec palette or/noir/blanc]
+<figure>
+  <a href="/images/blog/claude-design-charte-graphique-plaquette-immobilier/plaquette-villa.webp" target="_blank" rel="noopener"><img src="/images/blog/claude-design-charte-graphique-plaquette-immobilier/plaquette-villa.webp" alt="Illustration : maquette de site « Habiter la lumière »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>La qualité des photos dépend de ce que vous fournissez. Illustration.</figcaption>
+</figure>
 
 Attendez. Je dois être honnête sur un point : la qualité des images intégrées dépend de ce que vous fournissez. Si vous donnez des photos de mauvaise résolution, le rendu final en pâtit. Ça reste un outil, pas une baguette magique. Mais la mise en page, la structuration, le respect de la charte ? Ça, c'est du niveau professionnel.
 

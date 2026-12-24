@@ -4,6 +4,7 @@ description: "29 000 abonnés LinkedIn, des dizaines de visios par semaine, zér
 pubDate: 2026-08-08
 author: "Julian Luneau"
 tags: ["Granola", "Claude", "Productivité", "Closing", "Formation IA"]
+image: "/images/blog/zero-notes-reunion-granola-claude-closing/zero-notes-en-reunion.jpg"
 ---
 
 **29 000 abonnés LinkedIn. Des dizaines de visios par semaine. Zéro stylo sur ma table.**
@@ -43,6 +44,11 @@ C'est tout.
 ## Comment je structure ça concrètement
 
 Voilà ma méthode, celle que j'utilise tous les jours sans exception.
+
+<figure>
+  <a href="/images/blog/zero-notes-reunion-granola-claude-closing/granola-claude-closing.webp" target="_blank" rel="noopener"><img src="/images/blog/zero-notes-reunion-granola-claude-closing/granola-claude-closing.webp" alt="Illustration : Ce qui se passe après la réunion : Granola → Projet client → Claude → Livrable" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Prendre des notes n'est pas le sujet. S'en servir, si. Illustration.</figcaption>
+</figure>
 
 **Un projet Claude par client.** Dès qu'un prospect devient sérieux, je crée un projet nommé à son nom. Là-dedans, j'agrège tout : les échanges, les documents, le contexte. Ce n'est pas un dossier mort — c'est une mémoire vivante qui s'enrichit à chaque interaction.
 

@@ -4,6 +4,7 @@ description: "Comment un conseiller en gestion de patrimoine peut utiliser l'IA 
 pubDate: 2026-05-20
 author: "Julian Luneau"
 tags: ["IA", "CGP", "Gestion de patrimoine", "Claude", "PowerPoint", "Outlook", "Gmail", "Expérience client", "Automatisation", "RGPD", "Formation"]
+image: "/images/blog/ia-pour-cgp-conseiller-gestion-patrimoine/ia-pour-cgp.jpg"
 ---
 
 ## L'IA chez les CGP : ce n'est pas une histoire de gadget
@@ -35,6 +36,11 @@ Et là, la différence entre un cabinet qui utilise l'IA sérieusement et un cab
 ## Pourquoi les conseillers en gestion de patrimoine sont directement concernés par l'IA
 
 Le métier de CGP repose sur trois piliers : la confiance, l'analyse et la pédagogie.
+
+<figure>
+  <a href="/images/blog/ia-pour-cgp-conseiller-gestion-patrimoine/taches-cgp.webp" target="_blank" rel="noopener"><img src="/images/blog/ia-pour-cgp-conseiller-gestion-patrimoine/taches-cgp.webp" alt="Illustration : liste « Ce que l&#x27;IA prépare pour vous » : Résumé du rendez-vous, Pièces manquantes, Mail clair au client" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le conseil reste à vous. La paperasse, non. Illustration.</figcaption>
+</figure>
 
 Vous devez comprendre une situation patrimoniale, expliquer des sujets parfois complexes, comparer des options, répondre aux questions, rassurer, relancer, documenter, suivre.
 

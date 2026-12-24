@@ -4,6 +4,7 @@ description: "Gemini Notebook, l'outil gratuit de Google, me sert à préparer m
 pubDate: 2026-09-21
 author: "Julian Luneau"
 tags: ["Gemini Notebook", "Productivité", "Relation client"]
+image: "/images/blog/gemini-notebook-preparer-appels-clients-protocole/gemini-notebook-appels.jpg"
 ---
 
 Entre le premier appel avec un client et la phase d'audit, il peut se passer un ou deux mois. Au bout de deux mois, je ne me rappelle plus ce qu'on s'est dit.
@@ -41,6 +42,11 @@ Voici mon automatisme. Quand un prospect réserve un créneau via Calendly, un n
 - les données publiques sur la société : chiffre d'affaires, effectifs, embauches, grâce à Pappers.
 
 Prenez un exemple récent : une entreprise québécoise de pose de revêtements de sol. Je ne la connaissais pas. Le soir, Gemini Notebook me sort une vidéo. Le lendemain, je sais ce qu'elle vend, comment elle se présente, ce qu'elle pèse et ce que le prospect attend de l'appel.
+
+<figure>
+  <a href="/images/blog/gemini-notebook-preparer-appels-clients-protocole/choisir-son-format.webp" target="_blank" rel="noopener"><img src="/images/blog/gemini-notebook-preparer-appels-clients-protocole/choisir-son-format.webp" alt="Illustration : liste « Quel format ? » : Podcast, Vidéo, Infographie" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Même source. À vous de choisir comment l'avaler. Illustration.</figcaption>
+</figure>
 
 Le résultat, c'est que je ne suis plus le nez dans mes notes. Je regarde la personne en face de moi.
 

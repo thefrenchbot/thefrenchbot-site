@@ -4,6 +4,7 @@ description: "Test terrain de Microsoft Copilot sur Excel, PowerPoint, Word et O
 pubDate: 2026-07-09
 author: "Julian Luneau"
 tags: ["Microsoft Copilot", "IA en entreprise", "Test terrain", "Excel", "Productivité"]
+image: "/images/blog/copilot-microsoft-test-terrain-bugs-calcul/bug-calcul-copilot.jpg"
 ---
 
 J'ai testé Copilot, l'IA de Microsoft, sur quatre cas d'usage réels : Excel, PowerPoint, Word, Outlook. Le genre de test qu'on ne voit jamais dans les vidéos promo léchées de Microsoft.
@@ -32,8 +33,6 @@ Sur un fichier fictif, ce loup, on rigole. Sur le vrai tableau de bord commercia
 
 **C'est exactement le sujet.** L'IA ne remplace pas votre œil. Elle accélère votre œil.
 
-[IMAGE : capture d'écran du tableau Excel avec le bug de calcul Copilot — 36 ventes par vendeur pour un total de 36]
-
 ## PowerPoint : correct, avec une bonne surprise
 
 Deuxième test : je demande à Copilote de créer deux nouvelles slides en reprenant la charte graphique des deux premières, avec un message de bienvenue et un call-to-action vers mes dates de formation du 22 juillet et du 12 août.
@@ -42,7 +41,10 @@ Là, franchement, c'est du solide. L'outil respecte le style visuel, comprend le
 
 J'apprécie ce réflexe. Une IA qui devine à votre place, c'est une IA qui va se tromper à votre place. Une IA qui demande une précision avant d'agir, c'est une IA qui vous fait gagner du temps sans vous faire perdre le contrôle.
 
-[IMAGE : capture d'écran des slides générées par Copilot avec la charte graphique respectée]
+<figure>
+  <a href="/images/blog/copilot-microsoft-test-terrain-bugs-calcul/slides-copilot.webp" target="_blank" rel="noopener"><img src="/images/blog/copilot-microsoft-test-terrain-bugs-calcul/slides-copilot.webp" alt="Illustration : pile de diapositives « Résultat correct »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Il a demandé une précision avant d'agir. Bon réflexe. Illustration.</figcaption>
+</figure>
 
 ## Word : la relecture de contrat, le vrai point fort
 
@@ -54,7 +56,10 @@ Elle repère une incohérence de paiement où les pourcentages cumulés dépasse
 
 **Trois failles réelles, sur un vrai contrat.** Ça, c'est un cas d'usage qui a une vraie valeur ROI : une relecture contractuelle de ce niveau, en cabinet, ça se facture.
 
-[IMAGE : capture d'écran de l'analyse Word avec les anomalies repérées par Copilot]
+<figure>
+  <a href="/images/blog/copilot-microsoft-test-terrain-bugs-calcul/relecture-contrat.webp" target="_blank" rel="noopener"><img src="/images/blog/copilot-microsoft-test-terrain-bugs-calcul/relecture-contrat.webp" alt="Illustration : liste « Relecture du contrat » : Clause imprécise, Incohérence, Commentaires internes" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le vrai point fort du test : la relecture dans Word. Illustration.</figcaption>
+</figure>
 
 ## Outlook : la fausse bonne idée
 

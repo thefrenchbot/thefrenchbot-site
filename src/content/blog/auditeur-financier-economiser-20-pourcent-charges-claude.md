@@ -4,6 +4,7 @@ description: "Trois cas d'usage concrets pour les cabinets d'audit et d'expertis
 pubDate: 2026-08-09
 author: "Julian Luneau"
 tags: ["Audit", "Expertise comptable", "Claude", "Formation IA"]
+image: "/images/blog/auditeur-financier-economiser-20-pourcent-charges-claude/economiser-20-pourcent.jpg"
 ---
 
 20 factures fournisseurs. Une minute d'analyse. Six mails de négociation prêts dans les brouillons.
@@ -20,7 +21,10 @@ Un auditeur financier passe ses journées avec des balances générales, des bil
 
 Résultat : les cabinets qui se contentent du service traditionnel commencent à perdre du terrain face à ceux qui structurent leur portefeuille client autrement. Pas dans cinq ans. Maintenant.
 
-[IMAGE : capture d'écran d'un tableau de bord Claude Cowork avec des factures fournisseurs analysées]
+<figure>
+  <a href="/images/blog/auditeur-financier-economiser-20-pourcent-charges-claude/factures-fournisseurs.webp" target="_blank" rel="noopener"><img src="/images/blog/auditeur-financier-economiser-20-pourcent-charges-claude/factures-fournisseurs.webp" alt="Illustration : documents (Énergie, Télécom, Assurance, Logiciels) transformés en « 20 factures analysées »" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Vingt factures en vrac, une négociation prête à partir. Illustration.</figcaption>
+</figure>
 
 ## Démo 1 : transformer 20 factures fournisseurs en négociation active
 
@@ -60,7 +64,10 @@ Le site de The French Bot lui-même est entièrement généré avec Claude. Et d
 
 **C'est ça, le vrai enjeu.** L'IA va bousculer votre métier, que vous le vouliez ou non. La question n'est pas de savoir si ça arrive. C'est de savoir qui, dans votre cabinet, va proposer les nouvelles missions en premier — vous, ou votre concurrent.
 
-[IMAGE : exemple de tableau de bord de pilotage personnalisé généré pour un client]
+<figure>
+  <a href="/images/blog/auditeur-financier-economiser-20-pourcent-charges-claude/tableau-de-bord-client.webp" target="_blank" rel="noopener"><img src="/images/blog/auditeur-financier-economiser-20-pourcent-charges-claude/tableau-de-bord-client.webp" alt="Illustration : tableau de bord « Pilotage client » : Résultat, Charges, Marge" width="1600" height="900" loading="lazy" decoding="async"></a>
+  <figcaption>Le compte de résultat devient un catalogue de missions. Illustration.</figcaption>
+</figure>
 
 ## Démo 3 : la fin des comptes-rendus qui bouffent votre après-midi
 
