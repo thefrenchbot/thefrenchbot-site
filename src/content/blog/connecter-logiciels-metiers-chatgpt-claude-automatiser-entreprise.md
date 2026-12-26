@@ -274,7 +274,7 @@ Vous souhaitez identifier les automatisations les plus utiles pour votre entrepr
 
 Et pour voir concrètement les connecteurs que j'utilise, retrouvez ma démonstration vidéo :
 
-**[Voir la vidéo : Connecter ses outils à l'IA](https://www.tella.tv/video/connecter-ses-outils-a-l-ia-0qml97xg)**
+**[Voir la vidéo : Connecter ses outils à l'IA](https://www.youtube.com/watch?v=3M4Zer2WDt4)**
 
 ---
 

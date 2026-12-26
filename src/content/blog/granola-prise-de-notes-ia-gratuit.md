@@ -102,4 +102,4 @@ Et si vous préférez avancer à votre rythme, chaque semaine je décrypte les n
 
 ---
 
-*Vidéo source : [Granola, montage sobre](https://www.tella.tv/video/vid_cmv9m65ru001202mp9e00hp9x/view)*
+*Vidéo source : [Granola, la prise de notes en vidéo](https://www.youtube.com/watch?v=sAsFE6d_P3Q)*

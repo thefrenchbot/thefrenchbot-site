@@ -25,7 +25,7 @@ Je n’ai donné à Claude que le site du cabinet. Un site extrêmement bien con
 </figure>
 
 <figure>
-  <iframe src="https://www.tella.com/video/vid_cmy1omn4i000a02p0cz4k5egv/embed?t=27&amp;autoLoad=0" title="Démonstration vidéo : Cheval Blanc Patrimoine" loading="lazy" allow="autoplay; fullscreen" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:1rem"></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/tHXSVI2l_LQ?start=27" title="Démonstration vidéo : Cheval Blanc Patrimoine" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:1rem"></iframe>
   <figcaption>Le film Cheval Blanc Patrimoine, de 0:27 à 1:04. Démo non officielle.</figcaption>
 </figure>
 
@@ -43,7 +43,7 @@ C’est énorme.
 Même exercice avec [thefrenchbot.com](https://thefrenchbot.com/). Formation, automatisation, coaching : les trois missions y sont.
 
 <figure>
-  <iframe src="https://www.tella.com/video/vid_cmy1omn4i000a02p0cz4k5egv/embed?t=104&amp;autoLoad=0" title="Démonstration vidéo : The French Bot" loading="lazy" allow="autoplay; fullscreen" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:1rem"></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/tHXSVI2l_LQ?start=104" title="Démonstration vidéo : The French Bot" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:1rem"></iframe>
   <figcaption>Le film The French Bot, de 1:44 à 2:21.</figcaption>
 </figure>
 
