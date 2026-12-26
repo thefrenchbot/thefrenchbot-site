@@ -12,7 +12,7 @@ image: "/images/blog/claude-en-3d-menuiserie-plomberie-industrie/claude-en-3d.jp
 Même outil pour dessiner un meuble sous escalier et aménager le camion d’un plombier. **Claude travaille désormais en 3D**, et ça change la façon dont un artisan vend son travail.
 
 <figure>
-  <iframe src="https://www.tella.com/video/vid_cmy36d974001g02qn98ht7aao/embed?autoLoad=0" title="Démonstration vidéo : Claude en 3D, escalier, utilitaire et atelier" loading="lazy" allow="autoplay; fullscreen" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:1rem"></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/lV7177lNzaQ" title="Démonstration vidéo : Claude en 3D, escalier, utilitaire et atelier" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:1rem"></iframe>
   <figcaption>Les trois démonstrations en vidéo.</figcaption>
 </figure>
 
