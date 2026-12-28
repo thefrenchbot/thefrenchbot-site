@@ -13,6 +13,11 @@ C’est Claude qui me l’écrit, après avoir modélisé une maison entière à
 
 Au moins, c’est honnête.
 
+<figure>
+  <iframe src="https://www.youtube-nocookie.com/embed/kL8OB6MKjTU" title="Démonstration vidéo : une étagère, une tiny house et une cuisine avec Claude 3D Builds" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:1rem"></iframe>
+  <figcaption>Les trois démos en 9 minutes : l’étagère, la tiny house, la cuisine.</figcaption>
+</figure>
+
 J’ai déjà poussé Claude 3D Builds assez loin, jusqu’à [une maison de 6 187 pièces](/blog/claude-3d-photo-maison-6187-pieces-btp/). Cette fois, on repart de zéro. Trois projets, trois prompts de quelques lignes, et ce que vous devez contrôler à chaque fois.
 
 **Soyons raccord avant de commencer.** Mes démos viennent de prompts beaucoup plus longs. Ceux que je vous donne ici sont des points de départ. Vous n’aurez pas le même résultat du premier coup. Vous aurez une première maquette à corriger, et c’est comme ça qu’on apprend.
