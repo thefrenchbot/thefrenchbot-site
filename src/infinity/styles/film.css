@@ -885,7 +885,7 @@ html:not(.immersive) .panel {
   }
   .hero-lead {
     margin-top: 0.9em;
-    max-width: 34ch;
+    max-width: min(34ch, 39vw);
     font-size: 15px;
   }
   .hero-acts {
@@ -903,6 +903,46 @@ html:not(.immersive) .panel {
   .immersive .still,
   .immersive .low {
     padding-bottom: 17svh;
+  }
+}
+
+/* téléphone couché : le panneau tient sur une ligne, les documents gardent la place */
+@media (max-height: 500px) and (min-width: 601px) {
+  .panel {
+    grid-template-columns: auto minmax(110px, 1fr) auto;
+    gap: 7px clamp(10px, 1.9vw, 16px);
+    padding: 9px 10px 10px;
+    border-radius: 22px;
+  }
+  .panel-say {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding-inline: 8px;
+  }
+  .panel-title {
+    font-size: 15px;
+  }
+  .panel-note {
+    margin: 0;
+  }
+  .panel .btn {
+    --pad: clamp(10px, 1.75vw, 15px);
+    min-height: 44px;
+    font-size: clamp(13px, 1.65vw, 14px);
+  }
+  .panel-range {
+    padding-left: 0;
+  }
+}
+
+@media (max-height: 500px) and (min-width: 601px) and (max-width: 720px) {
+  .panel-range > span {
+    justify-content: flex-end;
+  }
+  .panel-range > span > span {
+    display: none;
   }
 }
 

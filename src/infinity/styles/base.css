@@ -46,7 +46,9 @@
   --sans: 'TFB Sans', 'TFB Sans Fallback', Calibri, Arial, sans-serif;
   --slab: 'TFB Slab', Rockwell, 'TFB Slab Fallback', Georgia, serif;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --gutter: clamp(20px, 5vw, 80px);
+  /* téléphone couché : le texte reste à l'écart de l'encoche */
+  --gutter: max(clamp(20px, 5vw, 80px), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+  --top: env(safe-area-inset-top, 0px);
   --room: clamp(96px, 13vw, 208px);
   --sheet-shadow: 0 1px 1px rgba(28, 22, 78, 0.05), 0 12px 24px -8px rgba(28, 22, 78, 0.1), 0 48px 80px -24px rgba(28, 22, 78, 0.18);
 }
@@ -65,7 +67,7 @@ html {
   color-scheme: light;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
-  scroll-padding-top: 96px;
+  scroll-padding-top: calc(96px + var(--top));
 }
 body {
   background: var(--night);
