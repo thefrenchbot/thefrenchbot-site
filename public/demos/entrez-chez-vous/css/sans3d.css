@@ -1,0 +1,19 @@
+/* Repli sans WebGL ou sans JavaScript : le même récit, en images fixes, dans le même ordre. */
+#scene, #indice, #fil { display: none; }
+header { position: absolute; }
+#recit { height: auto; max-width: 1240px; margin: 0 auto; padding: 0 var(--bord) 12vh; }
+#titre { position: static; height: 68vh; height: 68svh; }
+.pret h1, h1 { opacity: 1; }
+#ligne { transform: none; }
+.legende { position: static; max-width: none; margin: 0 0 14vh; opacity: 1 !important; visibility: visible !important; transform: none !important; }
+.legende span { display: inline; visibility: visible !important; opacity: 1 !important; }
+.legende::before, #l6::before { content: ""; display: block; aspect-ratio: 8 / 5; margin-bottom: 24px; border-radius: min(28px, 5vw); background: #f5f5f7 center / cover no-repeat; }
+#l1::before { background-image: url(../assets/vues/1.webp); }
+#l2::before { background-image: url(../assets/vues/2.webp); }
+#l3::before { background-image: url(../assets/vues/3.webp); }
+#l4::before { background-image: url(../assets/vues/4.webp); }
+#l5::before { background-image: url(../assets/vues/5.webp); }
+#l6::before { background-image: url(../assets/vues/6.webp); }
+#fin { position: static; }
+#l6 { width: 100%; visibility: visible !important; opacity: 1 !important; transform: none !important; }
+#appel { margin-left: 0; visibility: visible !important; opacity: 1 !important; --plein: 1 !important; }
