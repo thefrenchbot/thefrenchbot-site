@@ -16,7 +16,7 @@ Un placard de 2,40 m. Un plafond à 2,45 m. Cinq centimètres de marge.
 Si vous posez des placards toute l’année, vous l’aviez vu venir. Votre client, non. Votre nouvel apprenti, peut-être pas. Et si c’est votre fournisseur qui a livré le caisson déjà monté, bon courage.
 
 <figure>
-  <iframe src="https://www.tella.com/video/vid_cmy91ncdq001a08l69vw021xc/embed?autoLoad=0" title="Démonstration vidéo : Claude 3D Builds sur un placard, une gaine et une douche sous les combles" loading="lazy" allow="autoplay; fullscreen" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:1rem"></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/cqeR17dv3_c" title="Démonstration vidéo : Claude 3D Builds sur un placard, une gaine et une douche sous les combles" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:1rem"></iframe>
   <figcaption>Les trois démos en 5 minutes : le placard, la gaine, la douche.</figcaption>
 </figure>
 
