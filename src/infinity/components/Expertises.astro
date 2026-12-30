@@ -38,7 +38,7 @@ const items = await Promise.all(
             <ul class="way-facts" data-reveal>
               {e.facts.map((f) => <li>{f}</li>)}
             </ul>
-            <a class="link" href={e.link.href} data-reveal><span>{e.link.label}</span><Arrow /></a>
+            <a class="link" href={e.link.href} {...(e.link.href.startsWith('http') && { target: '_blank', rel: 'noopener' })} data-reveal><span>{e.link.label}</span><Arrow /></a>
           </article>
         ))}
       </div>

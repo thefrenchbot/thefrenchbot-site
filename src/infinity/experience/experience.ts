@@ -15,6 +15,9 @@ import { Trail } from './trails';
 
 const EYE = new Vector3(0, 0, FINAL_DISTANCE);
 const UP = new Vector3(0, 1, 0);
+/** Composition verticale : téléphone, tablette debout, fenêtre presque carrée. Même seuil dans film.css. */
+const TALL = '(max-aspect-ratio: 11/10)';
+const SQUARE = '(max-aspect-ratio: 11/10) and (min-aspect-ratio: 86/100)';
 const PERIMETER = 24.89;
 const RAD = Math.PI / 180;
 const v3 = (x: number, y: number, z: number) => new Vector3(x, y, z);
@@ -291,7 +294,10 @@ export class Experience {
 
   /** Cadrages : chaque plan dit ce qu'il doit contenir, la distance se calcule selon l'écran. */
   private compose(aspect: number, head: number, low: number, foot: number): void {
-    const portrait = (this.portrait = aspect < 0.86);
+    const portrait = (this.portrait = matchMedia(TALL).matches);
+    // de la tablette debout à l'écran large, les focales glissent au lieu de sauter
+    const broad = smooth(0.8, 1.35, aspect);
+    const glide = (tall: number, wide: number): number => mix(tall, wide, broad);
     const { mail, second, sheet, quote } = this.story;
     const o = mail.rest.p.clone();
     const w = (x: number, y: number, z: number) => v3(x, y, z).add(o);
@@ -311,21 +317,21 @@ export class Experience {
     };
 
     // premier et dernier plan : même point de vue, même focale logique
-    const heroFov = vfov(Math.max((portrait ? 11.3 : 19) / aspect, 10), FINAL_DISTANCE);
-    const endFov = vfov(Math.max((portrait ? 11.6 : 19) / aspect, 11.2), FINAL_DISTANCE);
-    const hs: Pair = portrait ? [0, 0.235] : [0.216, 0];
+    const heroFov = vfov(portrait ? Math.max(11.3 / aspect, 14.2) : Math.max(19 / aspect, 10), FINAL_DISTANCE);
+    const endFov = vfov(portrait ? Math.max(11.6 / aspect, 13.4) : Math.max(19 / aspect, 11.2), FINAL_DISTANCE);
+    const hs: Pair = matchMedia(SQUARE).matches ? [0, 0.2] : portrait ? [0, 0.235] : [0.216, 0];
     const m = (a: Pair, x: number, y = x): Pair => [a[0] * x, a[1] * y];
 
     cut(T.hero, EYE, v3(0, 0, 0), heroFov, hs, 30, 0);
     cut(T.reveal, v3(portrait ? 8.5 : 11.5, 3.4, 26), v3(0.25, 0, 0), heroFov * 1.03, m(hs, 0.72, 0.8), 28, 0.02);
-    cut(T.approach, v3(8.2, 2.9, 15.5), v3(1.9, 0.75, 0), portrait ? 44 : 27, m(hs, 0.25, 0.3), 16, 0.04);
-    cut(T.near, v3(5.0, 1.9, 7.6), v3(2.45, 0.98, -3), portrait ? 48 : 34, [0, 0], 8.5, 0.05);
-    cut(T.portal, v3(PORTAL.x + 0.03, PORTAL.y + 0.02, 0.35), v3(2.0, 0.92, -15), portrait ? 56 : 44, [0, 0], 13, 0.075);
+    cut(T.approach, v3(8.2, 2.9, 15.5), v3(1.9, 0.75, 0), glide(44, 27), m(hs, 0.25, 0.3), 16, 0.04);
+    cut(T.near, v3(5.0, 1.9, 7.6), v3(2.45, 0.98, -3), glide(48, 34), [0, 0], 8.5, 0.05);
+    cut(T.portal, v3(PORTAL.x + 0.03, PORTAL.y + 0.02, 0.35), v3(2.0, 0.92, -15), glide(56, 44), [0, 0], 13, 0.075);
     const gate = v3(2.72, 1.05, -3.2);
     const target = v3(portrait ? 1.7 : 1.35, 0.72, -21);
-    const wide = portrait ? 56 : 40;
+    const wide = glide(56, 40);
     cut(T.beyond, gate, target, wide, [0, 0], 12, 0.085);
-    cut(T.chaos, v3(2.5, 1.0, -5.6), v3(portrait ? 1.7 : 1.25, 0.62, -21), portrait ? 52 : 36, [0, 0], 9.8, 0.08);
+    cut(T.chaos, v3(2.5, 1.0, -5.6), v3(portrait ? 1.7 : 1.25, 0.62, -21), glide(52, 36), [0, 0], 9.8, 0.08);
 
     // les plans de lecture, dans le repère du premier mail
     let filming: Vector3;
@@ -356,7 +362,7 @@ export class Experience {
       frame(T.play[1], filmed, 7.7, 3.3, 30, 4, 2, [0.9, 0.74 - tall], [0, 0.07 + tall / 2], 0.035);
     }
     // le grand recul : de côté, tout n'est qu'un sac de nœuds ; dans l'axe, tout s'aligne
-    cut(11.6, v3(10.5, 4.6, -3.5), v3(1.6, -1.2, -23), portrait ? 56 : 42, [0, 0.02], 22, 0.05);
+    cut(11.6, v3(10.5, 4.6, -3.5), v3(1.6, -1.2, -23), glide(56, 42), [0, 0.02], 22, 0.05);
     cut(T.knot, v3(17.5, 8.4, 9.5), v3(-0.6, -0.6, -21), 37, [0, 0.02], 38, 0.05);
     const es: Pair = portrait ? [0, 0.13] : [0, 0.085];
     for (const t of [T.back[1], T.closed[1], T.ask[0]]) cut(t, EYE, v3(0, 0, 0), endFov, es, 46, 0);

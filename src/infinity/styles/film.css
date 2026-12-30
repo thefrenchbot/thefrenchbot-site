@@ -55,15 +55,23 @@
   -webkit-mask-image: radial-gradient(closest-side, #000 74%, transparent 99%);
   mask-image: radial-gradient(closest-side, #000 74%, transparent 99%);
 }
-@container (max-aspect-ratio: 86/100) {
+@media (max-aspect-ratio: 11/10) {
   .night {
     --x: 50%;
     --y: 28.85%;
   }
   .poster {
-    --u: min(100cqw / 11.3, 100cqh / 10);
+    --u: min(100cqw / 11.3, 100cqh / 14.2);
     --cx: 50cqw;
     --cy: 26.5cqh;
+  }
+}
+@media (max-aspect-ratio: 11/10) and (min-aspect-ratio: 86/100) {
+  .night {
+    --y: 32%;
+  }
+  .poster {
+    --cy: 30cqh;
   }
 }
 
@@ -554,6 +562,10 @@ html:not(.immersive) .sky {
   -webkit-mask-image: linear-gradient(#000 78%, transparent);
   mask-image: linear-gradient(#000 78%, transparent);
 }
+/* l'image suivante remonte sous l'accueil : elle ne doit ni couvrir ses boutons ni prendre leurs clics */
+html:not(.immersive) .hero {
+  z-index: 1;
+}
 html:not(.immersive) .still {
   display: grid;
   margin-top: -8svh;
@@ -788,7 +800,25 @@ html:not(.immersive) .panel {
   }
 }
 
-@media (max-aspect-ratio: 86/100) {
+/* sous cette largeur, trois documents côte à côte ne se lisent plus : ils s'empilent */
+@media (max-width: 1020px), (max-aspect-ratio: 11/10) {
+  .desk {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    max-width: 560px;
+  }
+  .desk > * {
+    grid-column: 1;
+    grid-row: auto;
+    align-self: auto;
+  }
+  .letter--second {
+    order: 5;
+  }
+}
+
+/* mêmes seuils que TALL et SQUARE dans experience.ts */
+@media (max-aspect-ratio: 11/10) {
   .immersive .hint {
     display: none !important;
   }
@@ -838,36 +868,33 @@ html:not(.immersive) .panel {
   .immersive .end:has(.ask:not(.ask--task)) {
     padding-bottom: 20svh;
   }
-  .desk {
-    grid-template-columns: 1fr;
-    gap: 14px;
-    max-width: 560px;
-  }
-  .desk > * {
-    grid-column: 1;
-    grid-row: auto;
-    align-self: auto;
-  }
-  .letter--second {
-    order: 5;
-  }
   .work-title {
     font-size: min(9.6vw, 7svh);
   }
 }
 
-/* fenêtre étroite mais couchée : les boutons s'empilent, la sculpture garde sa place */
 /* tablette debout : le titre descend, le tracé respire */
-@media (max-aspect-ratio: 86/100) and (min-width: 601px) {
+@media (max-aspect-ratio: 11/10) and (min-width: 601px) {
   .immersive .low,
   .immersive .still {
     padding-bottom: 17svh;
   }
 }
 
-@media (max-width: 1180px) and (min-aspect-ratio: 86/100) and (min-height: 501px) {
+/* presque carré : la largeur donne de l'air au texte, la hauteur manque */
+@media (max-aspect-ratio: 11/10) and (min-aspect-ratio: 86/100) and (min-width: 601px) {
+  .hero h1 {
+    font-size: min(10.4vw, 7.3svh);
+  }
   .hero-lead {
-    max-width: 32ch;
+    max-width: 56ch;
+  }
+}
+
+/* fenêtre étroite mais couchée : les boutons s'empilent, la sculpture garde sa place */
+@media (max-width: 1180px) and (min-aspect-ratio: 1101/1000) and (min-height: 501px) {
+  .hero-lead {
+    max-width: min(32ch, 40vw);
   }
   .hero-acts {
     flex-direction: column;
@@ -876,7 +903,7 @@ html:not(.immersive) .panel {
 }
 
 /* téléphone couché, fenêtre très basse */
-@media (max-height: 500px) and (min-aspect-ratio: 86/100) {
+@media (max-height: 500px) and (min-aspect-ratio: 1101/1000) {
   .hero {
     padding: 70px var(--gutter) 16px;
   }
