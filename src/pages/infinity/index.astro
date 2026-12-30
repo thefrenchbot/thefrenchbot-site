@@ -1,0 +1,46 @@
+---
+/**
+ * THE FRENCH BOT — THE INFINITY EXPERIENCE
+ * Page de démonstration, isolée du reste du site. Voir src/infinity/README.md.
+ */
+import { getImage } from 'astro:assets';
+import InfinityLayout from '../../layouts/InfinityLayout.astro';
+import Nav from '../../infinity/components/Nav.astro';
+import Film from '../../infinity/components/Film.astro';
+import Expertises from '../../infinity/components/Expertises.astro';
+import Tagline from '../../infinity/components/Tagline.astro';
+import Reel from '../../infinity/components/Reel.astro';
+import Courses from '../../infinity/components/Courses.astro';
+import Method from '../../infinity/components/Method.astro';
+import Clients from '../../infinity/components/Clients.astro';
+import People from '../../infinity/components/People.astro';
+import Questions from '../../infinity/components/Questions.astro';
+import Booking from '../../infinity/components/Booking.astro';
+import Foot from '../../infinity/components/Foot.astro';
+import '../../infinity/styles/light.css';
+import { META } from '../../infinity/content';
+import share from '../../assets/infinity/partage.jpg';
+
+const image = await getImage({ src: share, width: 1200, height: 630, format: 'jpg', quality: 84 });
+---
+
+<InfinityLayout {...META} image={image.src}>
+  <a class="skip" href="#expertises">Aller au contenu</a>
+  <Nav />
+  <main id="contenu">
+    <Film />
+    <Expertises />
+    <Tagline />
+    <Reel />
+    <Courses />
+    <Method />
+    <Clients />
+    <People />
+    <Questions />
+    <Booking />
+  </main>
+  <Foot />
+  <script>
+    import '../../infinity/runtime/boot';
+  </script>
+</InfinityLayout>

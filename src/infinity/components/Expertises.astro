@@ -1,0 +1,47 @@
+---
+import { getImage } from 'astro:assets';
+import Arrow from './Arrow.astro';
+import { EXPERTISES } from '../content';
+import former from '../../assets/infinity/former.webp';
+import accompagner from '../../assets/infinity/accompagner.webp';
+import automatiser from '../../assets/infinity/automatiser.webp';
+import agents from '../../assets/infinity/agents.webp';
+
+const src = { former, accompagner, automatiser, agents };
+const items = await Promise.all(
+  EXPERTISES.map(async (e) => ({
+    ...e,
+    small: await getImage({ src: src[e.id], width: 560, format: 'webp', quality: 84 }),
+    large: await getImage({ src: src[e.id], width: 960, format: 'webp', quality: 84 }),
+  })),
+);
+---
+
+<section id="expertises" class="section ways" data-tone="day" aria-labelledby="t-expertises">
+  <div class="wrap">
+    <header class="head">
+      <h2 class="h2" id="t-expertises" tabindex="-1" data-reveal>Par où on commence&nbsp;?</h2>
+      <p class="lead" data-reveal>Quatre façons de récupérer du temps. Choisissez la vôtre. Ou venez avec votre problème, on choisira ensemble.</p>
+    </header>
+    <div class="ways-grid">
+      <div class="ways-stage" aria-hidden="true">
+        {items.map((e, i) => (
+          <img class:list={['ways-view', { 'is-on': i === 0 }]} data-view={e.id} src={e.large.src} srcset={`${e.small.src} 560w, ${e.large.src} 960w`} sizes="(max-width: 1000px) 1px, 46vw" width="960" height="960" alt="" loading="lazy" decoding="async" />
+        ))}
+      </div>
+      <div class="ways-list">
+        {items.map((e) => (
+          <article class="way" data-way={e.id}>
+            <img class="way-img" src={e.small.src} srcset={`${e.small.src} 560w, ${e.large.src} 960w`} sizes="(max-width: 1000px) 92vw, 1px" width="960" height="960" alt="" loading="lazy" decoding="async" />
+            <h3 data-reveal>{e.title}</h3>
+            <p class="way-text" data-reveal>{e.text}</p>
+            <ul class="way-facts" data-reveal>
+              {e.facts.map((f) => <li>{f}</li>)}
+            </ul>
+            <a class="link" href={e.link.href} data-reveal><span>{e.link.label}</span><Arrow /></a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,39 @@
+---
+import Arrow from './Arrow.astro';
+import { CLIENTS } from '../content';
+import { page } from '../config';
+
+/** Les mots sont ceux des clients ; seule l'apostrophe est composée proprement. */
+const set = (text: string) => text.replaceAll("'", '’');
+---
+
+<section id="clients" class="section clients" data-tone="day" aria-labelledby="t-clients">
+  <div class="wrap">
+    <header class="head">
+      <h2 class="h2" id="t-clients" tabindex="-1" data-reveal>Ils ont repris la&nbsp;main.</h2>
+      <p class="lead" data-reveal>Un artisan, un restaurateur, un courtier. <br />Leurs mots, pas les&nbsp;nôtres.</p>
+    </header>
+    <div class="trades" data-tabs>
+      <div class="trades-tabs" role="tablist" aria-label="Métiers" aria-orientation="vertical">
+        {CLIENTS.map((c, i) => (
+          <button type="button" role="tab" id={`tab-${c.id}`} aria-controls={`cas-${c.id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{c.trade}</button>
+        ))}
+      </div>
+      <div class="trades-panels">
+        {CLIENTS.map((c, i) => (
+          <div class:list={['case', { 'is-on': i === 0 }]} role="tabpanel" id={`cas-${c.id}`} aria-labelledby={`tab-${c.id}`} tabindex="0">
+            <p class="case-trade">{c.trade}</p>
+            <blockquote><p>«&nbsp;{set(c.quote)}&nbsp;»</p></blockquote>
+            <p class="case-who"><b>{c.name}</b><span>{c.role}, {c.sector}</span></p>
+            <dl>
+              <div><dt>Avant</dt><dd>{set(c.before)}</dd></div>
+              <div><dt>Après</dt><dd>{set(c.after)}</dd></div>
+            </dl>
+            <p class="case-result"><span class="mark">{set(c.result)}</span></p>
+          </div>
+        ))}
+      </div>
+    </div>
+    <a class="link" href={page('/cas-clients/')} target="_blank" rel="noopener"><span>Lire tous les cas clients</span><Arrow /></a>
+  </div>
+</section>

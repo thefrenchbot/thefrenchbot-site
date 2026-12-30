@@ -1,0 +1,30 @@
+---
+import { getImage } from 'astro:assets';
+import Arrow from './Arrow.astro';
+import portrait from '../../assets/julian-luneau.jpg';
+import { EXPERTS } from '../content';
+import { page } from '../config';
+const [small, large] = await Promise.all([480, 800].map((width) => getImage({ src: portrait, width, format: 'webp', quality: 82 })));
+---
+
+<section class="section people" data-tone="day" aria-labelledby="t-experts">
+  <div class="wrap people-grid">
+    <figure data-reveal>
+      <img src={large.src} srcset={`${small.src} 480w, ${large.src} 800w`} sizes="(max-width: 900px) 92vw, 42vw" width="800" height="800" alt="Julian Luneau, fondateur de The French Bot." loading="lazy" decoding="async" />
+      <figcaption><b>Julian Luneau</b><span>Fondateur et formateur IA</span></figcaption>
+    </figure>
+    <div class="people-copy">
+      <h2 class="h2" id="t-experts" data-reveal>Derrière le&nbsp;bot, des&nbsp;humains.</h2>
+      <p class="people-say" data-reveal>Je ne forme pas à l’usage de l’IA. Je forme à regagner du temps sur ce qui vous épuise. Et à utiliser l’IA pour ça, concrètement, dans votre métier.</p>
+      <ul data-reveal>
+        {EXPERTS.map((e) => (
+          <li>
+            <h3>{e.role}</h3>
+            <p><b>{e.name}.</b> {e.text}</p>
+          </li>
+        ))}
+      </ul>
+      <a class="link" href={page('/experts/')} target="_blank" rel="noopener" data-reveal><span>Rencontrer l’équipe</span><Arrow /></a>
+    </div>
+  </div>
+</section>

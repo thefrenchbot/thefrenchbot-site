@@ -1,0 +1,186 @@
+---
+/**
+ * Le film et sa version allégée partagent exactement le même HTML.
+ *  - `html.immersive` : une scène collante, les textes sont calés sur le temps du plan-séquence.
+ *  - sinon : la même histoire, en images fixes et en vrais documents HTML.
+ */
+import { getImage } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import '../styles/film.css';
+import poster from '../../assets/infinity/poster.webp';
+import chaosWide from '../../assets/infinity/chaos-large.webp';
+import chaosTall from '../../assets/infinity/chaos-haut.webp';
+import knotWide from '../../assets/infinity/noeud-large.webp';
+import knotTall from '../../assets/infinity/noeud-haut.webp';
+import traceWide from '../../assets/infinity/trace-large.webp';
+import traceTall from '../../assets/infinity/trace-haut.webp';
+import glassWide from '../../assets/infinity/verre-large.webp';
+import glassTall from '../../assets/infinity/verre-haut.webp';
+import { DEMO, LINKS } from '../config';
+import { T } from '../experience/beats';
+import { euros, metres } from '../format';
+
+const at = (src: ImageMetadata, width: number, quality = 80) => getImage({ src, width, format: 'webp', quality });
+const hero = await Promise.all([720, 1240, 2070].map((w) => at(poster, w, w > 1300 ? 78 : 82)));
+const still = async (wide: ImageMetadata, tall: ImageMetadata) => ({ wide: await Promise.all([960, 1600].map((w) => at(wide, w))), tall: await Promise.all([560, 1000].map((w) => at(tall, w))) });
+const chaos = await still(chaosWide, chaosTall);
+const knot = await still(knotWide, knotTall);
+const trace = await still(traceWide, traceTall);
+const glass = await still(glassWide, glassTall);
+const set = (list: { src: string; options: { width?: number } }[]) => list.map((i) => `${i.src} ${i.options.width}w`).join(', ');
+
+const cue = (...n: number[]) => n.map((v) => (Number.isFinite(v) ? v.toFixed(2) : 'x')).join(' ');
+const none = Number.NaN;
+const total = euros(DEMO.first * DEMO.rate);
+---
+
+<section id="film" class="film on-night" data-film data-tone="night" aria-label="Ce que nous faisons, en images">
+  <div class="stage">
+    <div class="sky" data-sky aria-hidden="true">
+      <div class="night"></div>
+      <img class="poster" src={hero[1].src} srcset={set(hero)} sizes="(max-aspect-ratio: 86/100) 122vw, 76vw" width="2070" height="1380" alt="" fetchpriority="high" decoding="async" />
+      <canvas data-canvas></canvas>
+    </div>
+
+    <div class="scene hero" data-live={`0 ${T.reveal - 0.2}`} data-at="0" id="debut">
+      <div class="hero-copy">
+        <h1 data-cue={cue(none, none, 0.12, 0.62)}>
+          <span class="line"><span>Votre temps</span></span>
+          <span class="line"><span>vaut mieux qu’un</span></span>
+          <span class="line"><span>copier-coller.</span></span>
+        </h1>
+        <p class="hero-lead" data-cue={cue(none, none, 0.06, 0.42)}>
+          Nous formons vos équipes à l’IA et automatisons leurs tâches répétitives dans les outils qu’elles utilisent déjà.
+        </p>
+        <div class="hero-acts" data-cue={cue(none, none, 0.04, 0.36)}>
+          <a class="btn btn--main" href={LINKS.call} target="_blank" rel="noopener">Réserver un appel gratuit</a>
+          <a class="btn btn--quiet" href="#formations">Découvrir les formations</a>
+        </div>
+      </div>
+      <button class="tool hero-mode" type="button" data-mode hidden data-cue={cue(none, none, 0.04, 0.36)}>Version allégée</button>
+      <p class="hint" data-cue={cue(none, none, 0.01, 0.12)} aria-hidden="true"><i></i>Faites défiler</p>
+    </div>
+
+    <div class="scene film-only skip-film" data-live={cue(0.72, 14.5)} data-at="1">
+      <a class="tool pass" href="#expertises" data-cue={cue(0.72, 0.95, 14.2, 14.5)}>Passer l’expérience</a>
+    </div>
+
+    <i class="flag film-only" data-cue={cue(2.2, 2.7, 11.7, 12.1)} data-fade aria-hidden="true"></i>
+
+    <div class="scene low film-only" aria-hidden="true">
+      <p class="whisper" data-cue={cue(0.6, 0.86, 1.5, 1.8)}>La 2D vient de devenir 3D.</p>
+    </div>
+
+    <div class="scene still" data-live={cue(T.chaos - 0.2, 5.1)} data-at={cue(4.5)}>
+      <picture class="lite-only">
+        <source media="(max-aspect-ratio: 86/100)" srcset={set(chaos.tall)} sizes="100vw" />
+        <img src={chaos.wide[1].src} srcset={set(chaos.wide)} sizes="100vw" width="2400" height="1350" alt="Des mails, des tableaux, des factures et des devis suspendus dans le noir, à perte de vue." loading="lazy" decoding="async" />
+      </picture>
+      <i class="fall film-only" data-cue={cue(3.55, 4.0, 4.72, 5.1)} data-fade aria-hidden="true"></i>
+      <p class="shout" data-cue={cue(3.8, 4.15, 4.7, 4.98)}>
+        <span class="line"><span>Un lundi comme les autres.</span></span>
+      </p>
+    </div>
+
+    <div class="scene work" data-work data-live={cue(T.play[0] - 0.1, T.play[1] + 0.12)} data-at={cue((T.play[0] + T.play[1]) / 2)}>
+      <h2 class="work-title">Une demande arrive. <br />Le devis se prépare.</h2>
+      <div class="desk">
+        <article class="paper letter" aria-label="Premier mail, exemple fictif">
+          <header><b>Claire Lambert</b><time data-time>09:12</time></header>
+          <h3>Devis peinture</h3>
+          <p>Bonjour, pourriez-vous me faire un devis pour repeindre <strong class="mark is-in" data-from="mail">{metres(DEMO.first)}</strong> de murs&nbsp;?</p>
+        </article>
+        <div class="paper grid" role="group" aria-label="Tableau de calcul, exemple fictif">
+          <p class="grid-bar"><b>chiffrage-peinture.xlsx</b><span>Exemple fictif</span></p>
+          <table>
+            <thead><tr><th scope="col">Poste</th><th scope="col">Surface</th><th scope="col">Prix HT</th><th scope="col">Total HT</th></tr></thead>
+            <tbody><tr><td>Peinture intérieure</td><td class="cell" data-cell><span data-surface>{metres(DEMO.first)}</span></td><td>{DEMO.rate}&nbsp;€/m²</td><td data-sum><span data-total>{total}</span></td></tr></tbody>
+          </table>
+        </div>
+        <article class="paper bill" aria-label="Devis, exemple fictif">
+          <header><b>Devis</b><time data-date></time></header>
+          <p class="bill-from">Atelier Exemple, entreprise fictive<br />Pour Claire Lambert</p>
+          <p class="bill-row"><span>Peinture intérieure</span><span><span data-surface>{metres(DEMO.first)}</span> × {DEMO.rate}&nbsp;€</span></p>
+          <p class="bill-total"><span>TOTAL HT</span><span data-sum><b data-total>{total}</b><small data-delta></small></span></p>
+          <p class="badge" data-badge>Brouillon à valider</p>
+        </article>
+        <article class="paper letter letter--second" aria-label="Second mail, exemple fictif">
+          <header><b>Claire Lambert</b><time data-time2>09:18</time></header>
+          <h3>Re : Devis peinture</h3>
+          <p>Pardon, je viens de vérifier. <br />C’est <strong class="mark is-in" data-from="second">{metres(DEMO.second)}</strong>.</p>
+        </article>
+      </div>
+
+      <div class="panel" data-cue={cue(T.play[0] - 0.08, T.play[0] + 0.22, T.play[1], T.play[1] + 0.22)}>
+        <div class="panel-say">
+          <p class="panel-title" data-title>Aïe. Le client s’est trompé.</p>
+          <p class="panel-note">Données fictives, calcul bien réel.</p>
+        </div>
+        <div class="panel-acts">
+          <button class="btn btn--main" type="button" data-apply>Appliquer la correction</button>
+          <button class="btn btn--quiet" type="button" data-revert>Revenir à {metres(DEMO.first)}</button>
+        </div>
+        <label class="panel-range">
+          <span><span>Ou choisissez</span><b data-surface>{metres(DEMO.first)}</b></span>
+          <input type="range" min={DEMO.min} max={DEMO.max} step="1" value={DEMO.first} data-range aria-label="Surface à peindre" />
+        </label>
+        <button class="btn btn--quiet panel-check" type="button" data-validate>
+          <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"></path><path d="M7.5 4 4 7.5 7.5 11M4 7.5h7.5a4.25 4.25 0 0 1 0 8.5H8"></path></svg>
+          <span>Valider le devis</span>
+        </button>
+        <p class="sr" role="status" aria-live="polite" data-say></p>
+      </div>
+    </div>
+
+    <div class="scene still" data-live={cue(T.back[0] + 0.5, T.back[1] + 0.2)} data-at={cue(T.knot)}>
+      <picture class="lite-only">
+        <source media="(max-aspect-ratio: 86/100)" srcset={set(knot.tall)} sizes="100vw" />
+        <img src={knot.wide[1].src} srcset={set(knot.wide)} sizes="100vw" width="2400" height="1350" alt="Les mêmes documents vus de côté, reliés par des fils emmêlés." loading="lazy" decoding="async" />
+      </picture>
+      <p class="shout" data-cue={cue(11.7, 11.98, 12.3, 12.5)}>
+        <span class="line"><span>Un sac de nœuds.</span></span>
+      </p>
+    </div>
+    <div class="scene still" data-live={cue(T.back[0] + 0.5, T.back[1] + 0.2)} data-at={cue(12.8)}>
+      <picture class="lite-only">
+        <source media="(max-aspect-ratio: 86/100)" srcset={set(trace.tall)} sizes="100vw" />
+        <img src={trace.wide[1].src} srcset={set(trace.wide)} sizes="100vw" width="2400" height="1350" alt="Vus de face, les documents et leurs liens dessinent le symbole infini." loading="lazy" decoding="async" />
+      </picture>
+      <p class="shout" data-cue={cue(12.5, 12.76, 13.0, 13.2)}>
+        <span class="line"><span>Nous, on démêle.</span></span>
+      </p>
+    </div>
+
+    <div class="scene still still--last" data-live={cue(T.closed[0] - 0.1, T.closed[1] + 0.1)} data-at={cue(T.closed[0] + 0.3)}>
+      <picture class="lite-only">
+        <source media="(max-aspect-ratio: 86/100)" srcset={set(glass.tall)} sizes="100vw" />
+        <img src={glass.wide[1].src} srcset={set(glass.wide)} sizes="100vw" width="2400" height="1350" alt="Le symbole infini de The French Bot, reconstitué en verre." loading="lazy" decoding="async" />
+      </picture>
+      <p class="whisper" data-cue={cue(T.closed[0], T.closed[0] + 0.24, T.closed[1] - 0.18, T.closed[1] - 0.05)}>La boucle est bouclée.</p>
+    </div>
+
+    <div class="scene end" data-live={cue(T.closed[1] - 0.04, T.ask[1] + 0.12)} data-at={cue(T.ask[0] + 0.35)}>
+      <h2 class="ask" data-cue={cue(T.closed[1] - 0.04, T.ask[0] + 0.16, T.ask[1] - 0.06, T.ask[1] + 0.12)}>
+        <span class="line"><span>Et si vous repreniez</span></span>
+        <span class="line"><span>le contrôle <span class="nb">de votre temps&nbsp;?</span></span></span>
+      </h2>
+    </div>
+
+    <div class="scene end" data-live={cue(T.task[0] - 0.02, T.end + 1)} data-at={cue(T.task[0] + 0.55)}>
+      <div class="task">
+        <h2 class="ask ask--task" data-cue={cue(T.task[0], T.task[0] + 0.32)}>
+          <span class="line"><span data-ink>Quelle tâche <span class="nb">aimeriez-vous arrêter</span></span></span>
+          <span class="line"><span data-ink>de refaire <span class="nb">chaque semaine&nbsp;?</span></span></span>
+        </h2>
+        <form class="wish" data-wish data-cue={cue(T.task[0] + 0.16, T.task[0] + 0.46)}>
+          <label class="sr" for="wish">Votre tâche (facultatif)</label>
+          <input id="wish" name="tache" type="text" maxlength="90" autocomplete="off" enterkeyhint="go" placeholder="Recopier des factures dans Excel" />
+          <button class="btn btn--main" type="submit">En parler avec Julian</button>
+        </form>
+        <p class="wish-note" data-ink data-cue={cue(T.task[0] + 0.24, T.task[0] + 0.54)}>30 minutes en visio, gratuites et sans engagement.</p>
+      </div>
+    </div>
+
+  </div>
+  <div class="dawn lite-only" aria-hidden="true"><i data-tone="day"></i></div>
+</section>

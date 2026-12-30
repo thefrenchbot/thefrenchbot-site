@@ -1,0 +1,11 @@
+---
+const lines = ['On vous promet pas la Wi-Fi.', 'On vous promet une bonne connexion.'];
+---
+
+<section class="section tagline" data-tone="day" aria-label="Notre promesse">
+  <div class="wrap">
+    <p data-words>
+      {lines.map((l) => <span class="tag-line">{l.split(' ').map((w) => <Fragment><span class="w">{w}</span>{' '}</Fragment>)}</span>)}
+    </p>
+  </div>
+</section>
