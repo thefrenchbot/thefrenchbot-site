@@ -1,7 +1,7 @@
 // Point d'entrée. Une page, une scène, une timeline : le scroll avance ou recule, l'image suit.
 import * as THREE from '../vendor/three-r187.min.js';
 import { S, lisse, mix } from './etat.js';
-import { FIGE, QUALITE, SOBRE, TEST, TITRE, SOCLE } from './config.js';
+import { FIGE, QUALITE, SOBRE, TEST, SOCLE } from './config.js';
 import { U } from './matieres.js';
 import { charger } from './chargement.js';
 import { fabriquerTitre } from './titre.js';
@@ -14,7 +14,7 @@ import { creerCamera } from './camera.js';
 import { composer } from './chronologie.js';
 import { brancherContact, legender, tracerFil } from './interface.js';
 
-const { gsap, ScrollTrigger } = window;
+const { gsap, ScrollTrigger, ajusterTitre } = window;
 const racine = document.documentElement, canvas = document.getElementById('scene'), h1 = document.querySelector('h1');
 
 // Course du soleil : azimut (depuis le sud, vers l'ouest), hauteur, intensité, tangente du demi-disque, couleur
@@ -30,6 +30,7 @@ const PORTENT = Object.keys(S).filter((k) => !['cam', 'trait', 'poche', 'notes',
 async function demarrer() {
   gsap.registerPlugin(ScrollTrigger);
   ScrollTrigger.config({ ignoreMobileResize: true });
+  gsap.ticker.lagSmoothing(0);                             // machine lente : l'image rejoint le défilement au lieu de courir derrière
 
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
   renderer.setClearColor(0xffffff, 1);
@@ -101,9 +102,10 @@ async function demarrer() {
   function cadrer() {
     L = canvas.clientWidth; H = canvas.clientHeight;
     net = Math.min(devicePixelRatio, QUALITE.dpr); dpr = 0; definir(net);
+    ajusterTitre();
     const r = h1.getBoundingClientRect(), base = h1.querySelector('i').getBoundingClientRect().bottom;
-    const ppm = parseFloat(getComputedStyle(h1).fontSize) / TITRE.corps;
-    camera.cadrer(L, H, { ppm, x: titre.x0 - (r.left - L / 2) / ppm, z: TITRE.base - (base - H / 2) / ppm });
+    const ppm = parseFloat(getComputedStyle(h1).fontSize) / titre.corps;
+    camera.cadrer(L, H, { ppm, x: titre.x0 - (r.left - L / 2) / ppm, z: titre.base - (base - H / 2) / ppm });
     carte = tracerFil(); sale = true;
   }
 

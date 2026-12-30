@@ -3,6 +3,7 @@
   "private": true,
   "description": "Outils de fabrication de la page Entrez chez vous. La page elle-même n'a aucune dépendance à installer.",
   "scripts": {
+    "autonome": "node autonome.mjs",
     "modele": "node optimise.mjs out/scene_raw.glb ../../public/demos/entrez-chez-vous/assets/salon.glb",
     "bibliotheques": "esbuild vendor-entry.js --bundle --format=esm --minify --target=es2020 --legal-comments=eof --outfile=../../public/demos/entrez-chez-vous/vendor/three-r187.min.js"
   },

@@ -4,6 +4,7 @@ import * as THREE from '../vendor/three-r187.min.js';
 import { TITRE, LIGNE } from './config.js';
 
 export const INTERLETTRE = -.036;    // en cadratins, doit suivre le CSS
+const LARGEUR = 8.2;                 // place disponible sur la terrasse, en mètres
 const FONTE = (px) => `600 ${px}px "Inter Display", "SF Pro Display", "Helvetica Neue", Arial, sans-serif`;
 
 // Position de chaque glyphe : le crénage avec la lettre précédente est compris dans le préfixe
@@ -34,9 +35,10 @@ export function fabriquerTitre(texte, renderer) {
   tex.generateMipmaps = true; tex.minFilter = THREE.LinearMipmapLinearFilter; tex.magFilter = THREE.LinearFilter;
   tex.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
   tex.needsUpdate = true;
-  const F = TITRE.corps, x0 = -avance * F / 2;
+  const k = Math.min(1, LARGEUR / (avance * TITRE.corps));                                   // un titre plus large que la terrasse rétrécit, trait compris
+  const F = TITRE.corps * k, base = LIGNE - (LIGNE - TITRE.base) * k, x0 = -avance * F / 2;
   return {
-    tex, largeur: avance * F, x0, x1: -x0, base: TITRE.base, ligne: LIGNE,
-    rect: [x0 - marge * F, TITRE.base - haut * F, 1 / ((avance + 2 * marge) * F), 1 / ((haut + bas) * F)],
+    tex, largeur: avance * F, x0, x1: -x0, base, corps: F, epaisseur: TITRE.epaisseur * k,
+    rect: [x0 - marge * F, base - haut * F, 1 / ((avance + 2 * marge) * F), 1 / ((haut + bas) * F)],
   };
 }

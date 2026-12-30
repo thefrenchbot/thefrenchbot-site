@@ -1,7 +1,7 @@
 // Vérifie la page dans un vrai navigateur. Chaque essai répond OK ou ÉCHEC ; un seul échec et la commande sort en erreur.
 //   node essais/essais.js [cas] [largeur hauteur]
-//   cas : aller-retour | molette | reprise | zoom | allure | contact | sobre | sans3d | sansjs (tous si rien n'est précisé)
-// La page doit être servie : npm run dev à la racine du site, ou SITE=http://… pour une autre adresse.
+//   cas : aller-retour | molette | reprise | zoom | allure | retard | titre | contact | sobre | sans3d | sansjs (tous si rien n'est précisé)
+// La page doit être servie : npm run dev à la racine du site, ou SITE=… pour une autre adresse (http://… ou file://…).
 const { chromium } = require('playwright');
 const { createHash } = require('crypto');
 
@@ -96,6 +96,41 @@ const CAS = {
     return [false, 'la page calcule encore après 40 s sans rien toucher'];
   },
 
+  // Sans carte graphique, l'image rejoint le défilement en quelques images : elle ne court pas derrière.
+  async retard(b) {
+    const p = await ouvrir(b, 1280, 800);
+    await p.goto(`${SITE}?test`); await attendre(p);
+    const [ms, images] = await p.evaluate(() => new Promise((fin) => {
+      const t0 = performance.now(); let n = 0; scrollTo(0, 1e6);
+      const suivre = () => { const ms = Math.round(performance.now() - t0); n++; if (__aplomb.t.progress() > .998 || ms > 20000) fin([ms, n]); else requestAnimationFrame(suivre); };
+      requestAnimationFrame(suivre);
+    }));
+    return [ms < 1500 || images <= 4, `du haut au bas de la page : l'image arrive en ${ms} ms, ${images} images`];
+  },
+
+  // On change le titre : il tient à l'écran, et la 3D se pose toujours dessus.
+  async titre(b) {
+    const vus = []; let ok = true;
+    // étendue des pixels sombres, en-tête et pied de page exclus
+    const encre = async (p, l, h) => p.evaluate(async (png) => {
+      const i = new Image(); i.src = `data:image/png;base64,${png}`; await i.decode();
+      const c = Object.assign(document.createElement('canvas'), { width: i.width, height: i.height }).getContext('2d'); c.drawImage(i, 0, 0);
+      const d = c.getImageData(0, 0, i.width, i.height).data, r = [1e4, 1e4, 0, 0];
+      for (let k = 0; k < d.length; k += 4) if (d[k] < 128) { const x = k / 4 % i.width, y = Math.floor(k / 4 / i.width); r[0] = Math.min(r[0], x); r[1] = Math.min(r[1], y); r[2] = Math.max(r[2], x); r[3] = Math.max(r[3], y); }
+      return r;
+    }, (await p.screenshot({ clip: { x: 0, y: 80, width: l, height: h - 160 } })).toString('base64'));
+    for (const [l, h, texte] of [[390, 780, 'Entrez chez vous.'], [390, 780, 'Bienvenue dans votre maison.'], [1000, 600, 'Et si vous rentriez enfin chez vous ?']]) {
+      const p = await ouvrir(b, l, h);
+      await p.addInitScript((t) => new MutationObserver((_, o) => { const n = document.querySelector('h1')?.firstChild; if (n) { o.disconnect(); n.data = t; } }).observe(document, { childList: true, subtree: true }), texte);
+      await p.goto(`${SITE}?fige&dpr=1`); await attendre(p);
+      const en3d = await encre(p, l, h); await p.evaluate(() => document.documentElement.classList.remove('pret')); await p.waitForTimeout(400); const page = await encre(p, l, h);
+      const ecart = Math.max(...en3d.map((v, i) => Math.abs(v - page[i]))), tient = page[0] > l * .03 && page[2] < l * .97;
+      ok &&= tient && ecart <= 1; vus.push(`${texte.length} signes sur ${l} px : ${tient ? 'tient' : 'COUPÉ'}, écart avec la 3D ${ecart} px`);
+      await p.close();
+    }
+    return [ok, vus.join(' ; ')];
+  },
+
   // Le formulaire répond et se ferme au clavier. Rien ne part : l'envoi, s'il est branché, est intercepté.
   async contact(b) {
     const p = await ouvrir(b, 390, 844);
@@ -126,10 +161,10 @@ const CAS = {
   },
 
   async sansjs(b) {
-    const p = await ouvrir(b, 390, 844, { javaScriptEnabled: false }), images = [];
-    p.on('response', (r) => /vues\/\d\.webp/.test(r.url()) && r.ok() && images.push(r.url()));
+    const p = await ouvrir(b, 390, 844, { javaScriptEnabled: false }); let vues = 0;
     await p.goto(SITE); await p.waitForTimeout(800);
-    return [images.length === 6, `sans JavaScript : ${images.length}/6 images de repli`];
+    for (let i = 1; i <= 6; i++) vues += (await p.locator(`#l${i}`).screenshot()).length > 16000;      // la photo d'un bloc sans son image pèse moins de 14 Ko
+    return [vues === 6, `sans JavaScript : ${vues}/6 images de repli`];
   },
 };
 

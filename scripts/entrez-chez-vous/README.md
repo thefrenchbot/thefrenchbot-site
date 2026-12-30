@@ -15,7 +15,16 @@ npm run dev      # puis http://localhost:4321/demos/entrez-chez-vous/index.html
 ```
 
 Rien à compiler : n'importe quel serveur de fichiers convient (`npx serve public/demos/entrez-chez-vous`).
-Ouvrir `index.html` depuis le disque ne marche pas, le navigateur bloque les modules et les textures.
+Ouvrir `index.html` depuis le disque ne marche pas, le navigateur bloque les modules et les textures. Pour ça, il y a la version en un seul fichier.
+
+## En un seul fichier
+
+```sh
+node scripts/entrez-chez-vous/autonome.mjs      # écrit scripts/entrez-chez-vous/out/entrez-chez-vous.html
+```
+
+Toute la page dans un HTML de 5 Mo : il s'ouvre d'un double-clic, sans serveur ni connexion, et s'héberge tel quel.
+Les retouches faites à la main dans ce fichier sont perdues au passage suivant. Pour les garder, changer la page puis relancer la commande.
 
 ## Changer quelque chose
 
@@ -77,6 +86,7 @@ Les cotes de `js/config.js` doivent suivre celles de `house.py`.
 npm run dev                                              # à la racine, dans un autre terminal
 node scripts/entrez-chez-vous/essais/essais.js           # tous les essais, OK ou ÉCHEC
 node scripts/entrez-chez-vous/essais/essais.js molette   # un seul
+SITE="file://$PWD/scripts/entrez-chez-vous/out/entrez-chez-vous.html" node scripts/entrez-chez-vous/essais/essais.js   # sur le fichier unique
 ```
 
 `?p=0.6` ouvre la page à 60 % du récit. `?fige` coupe la parallaxe, l'affinage et l'allègement.

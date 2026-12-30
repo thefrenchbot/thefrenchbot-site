@@ -1,7 +1,7 @@
 // Le plan. Un seul geste : le soulignement du titre s'allonge des deux côtés, tourne aux angles de la
 // terrasse, remonte, ferme la maison ; chaque fois que la plume passe une jonction, un trait en part.
 import * as THREE from '../vendor/three-r187.min.js';
-import { MURS, LIGNE, PORTE, VERRIERE, VITRES, TITRE } from './config.js';
+import { MURS, LIGNE, PORTE, VERRIERE, VITRES } from './config.js';
 import { U } from './matieres.js';
 
 const V = .058;                    // durée de tracé d'un mètre (part de la séquence)
@@ -29,7 +29,7 @@ export function traits(titre) {
   const { x0, x1, z0, z1 } = MURS, L = [], demi = titre.largeur / 2;
   const add = (pts, t0, o = {}) => L.push({ pts, t0, g: GROS, c: ENC, v: 1, tiret: 0, groupe: 0, ...o });
   // la ligne du titre, déjà là
-  add([[titre.x0, LIGNE], [titre.x1, LIGNE]], -1, { g: TITRE.epaisseur, deja: true });
+  add([[titre.x0, LIGNE], [titre.x1, LIGNE]], -1, { g: titre.epaisseur, deja: true });
   const cote = x1 - demi;                                     // du bout du titre à l'angle
   const quand = (z) => (cote + (LIGNE - z)) * V;              // passage de la plume à la hauteur z
   for (const s of [-1, 1]) add([[s * demi, LIGNE], [s * x1, LIGNE], [s * x1, z0], [0, z0]], 0, { g: GROS });
