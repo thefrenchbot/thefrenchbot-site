@@ -1,0 +1,25 @@
+---
+import { STEPS } from '../content';
+---
+
+<section class="section method" data-tone="day" aria-labelledby="t-methode">
+  <div class="wrap">
+    <h2 class="h2" id="t-methode" data-reveal>De l’appel à la première heure gagnée</h2>
+    <div class="steps" data-path>
+      <svg class="path" viewBox="0 0 1200 220" preserveAspectRatio="none" fill="none" aria-hidden="true">
+        <defs><linearGradient id="fil" x1="0" x2="1"><stop stop-color="#3524E8"></stop><stop offset=".5" stop-color="#7B2FF2"></stop><stop offset="1" stop-color="#E93BF3"></stop></linearGradient></defs>
+        <path class="path-bed" d="M0 60C140 60 150 160 300 160S470 60 600 60 760 160 900 160 1060 60 1200 60" vector-effect="non-scaling-stroke"></path>
+        <path class="path-line" d="M0 60C140 60 150 160 300 160S470 60 600 60 760 160 900 160 1060 60 1200 60" pathLength="1" stroke="url(#fil)" vector-effect="non-scaling-stroke"></path>
+      </svg>
+      <ol>
+        {STEPS.map((s) => (
+          <li data-reveal>
+            <p class="step-big">{s.big}</p>
+            <h3>{s.title}</h3>
+            <p>{s.text}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </div>
+</section>

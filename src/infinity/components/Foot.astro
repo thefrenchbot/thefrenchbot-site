@@ -1,0 +1,31 @@
+---
+import { getImage } from 'astro:assets';
+import poster from '../../assets/infinity/poster.webp';
+import { FOOT, NAV } from '../content';
+import { LINKS } from '../config';
+const [small, large] = await Promise.all([720, 1240].map((width) => getImage({ src: poster, width, format: 'webp', quality: 82 })));
+---
+
+<footer class="foot on-night" data-tone="night">
+  <img class="foot-art" src={large.src} srcset={`${small.src} 720w, ${large.src} 1240w`} sizes="(max-width: 700px) 130vw, 70vw" width="2070" height="1380" alt="" loading="lazy" decoding="async" />
+  <div class="wrap">
+    <p class="foot-say">Votre temps <br />vaut mieux qu’un <br />copier-coller.</p>
+    <a class="btn btn--main" href={LINKS.call} target="_blank" rel="noopener">Réserver un appel gratuit</a>
+    <nav class="foot-cols" aria-label="Pied de page">
+      <ul>{NAV.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+      <ul>{FOOT.pages.map((l) => <li><a href={l.href} target="_blank" rel="noopener">{l.label}</a></li>)}</ul>
+      <ul>
+        {FOOT.social.map((l) => <li><a href={l.href} target="_blank" rel="noopener">{l.label}</a></li>)}
+        <li><a href={`mailto:${LINKS.mail}`}>{LINKS.mail}</a></li>
+      </ul>
+    </nav>
+    <div class="foot-low">
+      <p>© {new Date().getFullYear()} The French Bot</p>
+      <ul>
+        {FOOT.legal.map((l) => <li><a href={l.href} target="_blank" rel="noopener">{l.label}</a></li>)}
+        <li><button type="button" data-mode hidden>Version allégée</button></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<p class="toast" role="status" aria-live="polite" data-toast></p>

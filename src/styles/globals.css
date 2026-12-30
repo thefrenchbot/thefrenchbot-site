@@ -1,6 +1,11 @@
 @import "tailwindcss";
 @import "./fonts.css";
 
+/* La démo /infinity a sa propre feuille de style : rien de chez elle n'entre ici. */
+@source not "../infinity";
+@source not "../pages/infinity";
+@source not "../layouts/InfinityLayout.astro";
+
 /* ============================================
    Icon font — self-hosted Material Symbols subset
    Only the ~60 icons used on the site (1.12 MB → 17 KB).

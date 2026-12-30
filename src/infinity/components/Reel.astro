@@ -1,0 +1,29 @@
+---
+import { getImage } from 'astro:assets';
+import posterSrc from '../../assets/infinity/film.webp';
+import webm from '../../assets/hero-film.webm?url';
+import mp4 from '../../assets/hero-film.mp4?url';
+const [small, large] = await Promise.all([720, 1280].map((width) => getImage({ src: posterSrc, width, format: 'webp', quality: 76 })));
+---
+
+<section class="section reel" data-tone="day" aria-labelledby="t-film">
+  <div class="wrap">
+    <header class="head head--tight">
+      <h2 class="h2" id="t-film" data-reveal>Nous, en 52 secondes.</h2>
+      <p class="lead" data-reveal>Le film n’a pas de son. Parfait pendant une réunion.</p>
+    </header>
+    <div class="reel-frame" data-reel data-reveal>
+      <img src={large.src} srcset={`${small.src} 720w, ${large.src} 1280w`} sizes="(max-width: 1440px) 92vw, 1280px" width="1280" height="720" alt="" loading="lazy" decoding="async" />
+      <video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-label="Film de présentation de The French Bot : audit, formation et suivi IA pour les entreprises">
+        <source src={webm} type='video/webm; codecs="av01.0.05M.08"' />
+        <source src={mp4} type='video/mp4; codecs="avc1.640028"' />
+      </video>
+      <button type="button" data-reel-toggle aria-label="Lire le film">
+        <span class="reel-disc" aria-hidden="true">
+          <svg class="i-play" viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8.5 5.2c0-.9 1-1.4 1.7-.9l9.4 6.8c.6.4.6 1.4 0 1.8l-9.4 6.8c-.7.5-1.7 0-1.7-.9z"></path></svg>
+          <svg class="i-pause" viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><rect x="6.5" y="5" width="4" height="14" rx="1.2"></rect><rect x="13.5" y="5" width="4" height="14" rx="1.2"></rect></svg>
+        </span>
+      </button>
+    </div>
+  </div>
+</section>

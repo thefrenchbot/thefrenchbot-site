@@ -34,7 +34,7 @@ export default defineConfig({
   adapter: vercel(),
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/dashboard'),
+      filter: (page) => !page.includes('/dashboard') && !page.includes('/infinity'),
       serialize(item) {
         const slug = /\/blog\/([^/]+)\/?$/.exec(item.url)?.[1];
         const lastmod = slug && blogDates.get(slug);

@@ -1,0 +1,41 @@
+---
+import { MARK_BOX, MARK_CUT, MARK_FRONT, MARK_LINE, MARK_WIDTH } from '../data/mark';
+
+interface Props {
+  /** le tracé se remplit au fil de l'expérience : variable CSS --p, de 0 à 1 */
+  progress?: boolean;
+  class?: string;
+}
+const { progress = false, class: name } = Astro.props;
+const id = progress ? 'trou-suivi' : 'trou';
+---
+
+<svg class:list={['mark-svg', name]} viewBox={MARK_BOX} width="38" height="25" fill="none" stroke="currentColor" stroke-width={MARK_WIDTH} aria-hidden="true" focusable="false">
+  <mask id={id} maskUnits="userSpaceOnUse" x="-6" y="-4" width="12" height="8">
+    <rect x="-6" y="-4" width="12" height="8" fill="#fff" stroke="none"></rect>
+    <path d={MARK_CUT} stroke="#000" stroke-width={MARK_WIDTH * 1.5}></path>
+  </mask>
+  <g opacity={progress ? 0.34 : 1}>
+    <path d={MARK_LINE} mask={`url(#${id})`}></path>
+    <path d={MARK_FRONT}></path>
+  </g>
+  {
+    progress && (
+      <g>
+        <path class="fill" d={MARK_LINE} mask={`url(#${id})`} pathLength="1" />
+        <path class="fill fill--front" d={MARK_FRONT} pathLength="1" />
+      </g>
+    )
+  }
+</svg>
+
+<style>
+  .fill {
+    stroke-dasharray: 1 1.02;
+    stroke-dashoffset: calc(1 - var(--p, 0));
+  }
+  /* le brin avant se remplit quand le tracé l'atteint */
+  .fill--front {
+    stroke-dashoffset: calc(1 - clamp(0, (var(--p, 0) - 0.5872) / 0.134, 1));
+  }
+</style>

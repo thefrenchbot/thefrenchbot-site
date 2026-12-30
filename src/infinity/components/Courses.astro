@@ -1,0 +1,46 @@
+---
+import Arrow from './Arrow.astro';
+import Mark from './Mark.astro';
+import { COURSES } from '../content';
+import { LINKS } from '../config';
+import { featuredEvent, isFeaturedEventActive } from '../../data/events';
+const live = isFeaturedEventActive();
+const out = (href: string) => (href.startsWith('#') ? {} : { target: '_blank', rel: 'noopener' });
+---
+
+<section id="formations" class="section offer" data-tone="day" aria-labelledby="t-formations">
+  <div class="wrap">
+    <div class="sheet" data-reveal>
+      <header class="sheet-head">
+        <h2 class="h2" id="t-formations" tabindex="-1">Formations</h2>
+        <div class="sheet-brand">
+          <Mark />
+          <p>The French Bot<br />Dijon, et partout en visio</p>
+        </div>
+      </header>
+      {live && (
+        <a class="ticket" href={featuredEvent.url} target="_blank" rel="noopener" data-event-end={featuredEvent.endISO}>
+          <span class="ticket-top">Prochaine session en groupe</span>
+          <b>{featuredEvent.name}, {featuredEvent.city}</b>
+          <span class="ticket-low"><span>{featuredEvent.dates.replace(' & ', ' et ')}</span><Arrow /></span>
+        </a>
+      )}
+      <ul class="rows">
+        {COURSES.map((c) => (
+          <li>
+            <a class="row" href={c.href} {...out(c.href)}>
+              <span class="row-name"><b><span class="mark">{c.name}</span></b><span>{c.text}</span></span>
+              <span class="row-time">{c.time}</span>
+              <span class="row-price">{c.price}</span>
+              <span class="row-go"><span class="sr">{c.cta}</span><Arrow /></span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <footer class="sheet-foot">
+        <p><b>Financement possible.</b> OPCO, AGEFICE ou CPF dans la plupart des cas. On monte le dossier avec vous.</p>
+        <a class="btn btn--main" href={LINKS.call} target="_blank" rel="noopener">Réserver un appel gratuit</a>
+      </footer>
+    </div>
+  </div>
+</section>

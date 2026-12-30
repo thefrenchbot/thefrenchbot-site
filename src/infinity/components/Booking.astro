@@ -1,0 +1,48 @@
+---
+import { CALL } from '../content';
+import { LINKS } from '../config';
+---
+
+<section id="rendez-vous" class="section meet" data-tone="day" aria-labelledby="t-appel">
+  <div class="wrap">
+    <div class="call-top">
+      <h2 class="h2" id="t-appel" tabindex="-1" data-reveal>Trente minutes.<br />Zéro engagement.</h2>
+      <p class="call-echo" data-echo hidden>La tâche à arrêter&nbsp;: <b></b></p>
+      <ol class="call-plan" data-reveal>
+        {CALL.map((c) => (
+          <li style={`--min:${c.min}`}><b>{c.min} min</b><span>{c.text}</span></li>
+        ))}
+      </ol>
+      <div class="call-acts" data-reveal>
+        <a class="btn btn--main btn--big" href={LINKS.call} target="_blank" rel="noopener">Choisir mon créneau</a>
+        <p>Vous repartez avec au moins une piste concrète, même si on ne travaille pas ensemble.<span class="call-time" data-time-spent hidden></span></p>
+      </div>
+    </div>
+
+    <form class="mail" action={LINKS.form} method="POST" data-mail novalidate data-reveal>
+      <div class="mail-bar"><b>Ou écrivez-nous</b><span>Réponse sous 24&nbsp;h</span></div>
+      <div class="mail-row"><span class="mail-key">À</span><a href={`mailto:${LINKS.mail}`}>{LINKS.mail}</a></div>
+      <div class="mail-row">
+        <label class="mail-key" for="m-name">Nom</label>
+        <input id="m-name" name="name" type="text" autocomplete="name" required />
+        <p class="mail-err" id="e-name" hidden>Indiquez votre nom.</p>
+      </div>
+      <div class="mail-row">
+        <label class="mail-key" for="m-email">E-mail</label>
+        <input id="m-email" name="email" type="email" autocomplete="email" inputmode="email" required />
+        <p class="mail-err" id="e-email" hidden>Cette adresse semble incomplète.</p>
+      </div>
+      <div class="mail-row mail-row--body">
+        <label class="sr" for="m-message">Votre message</label>
+        <textarea id="m-message" name="message" rows="5" required placeholder="Bonjour Julian, chaque semaine, je dois encore…"></textarea>
+        <p class="mail-err" id="e-message" hidden>Décrivez la tâche en une phrase, même courte.</p>
+      </div>
+      <input type="hidden" name="subject" value="Site Infinity : une tâche à arrêter" />
+      <label class="mail-trap" aria-hidden="true">Ne pas remplir<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label>
+      <div class="mail-send">
+        <p role="status" aria-live="polite" data-mail-say></p>
+        <button class="btn btn--quiet" type="submit">Envoyer le message</button>
+      </div>
+    </form>
+  </div>
+</section>

@@ -1,0 +1,22 @@
+---
+import Arrow from './Arrow.astro';
+import { QUESTIONS } from '../content';
+import { page } from '../config';
+---
+
+<section id="questions" class="section asks" data-tone="day" aria-labelledby="t-questions">
+  <div class="wrap asks-grid">
+    <header>
+      <h2 class="h2" id="t-questions" tabindex="-1" data-reveal>Vous vous demandez sûrement…</h2>
+      <a class="link" href={page('/faq/')} target="_blank" rel="noopener" data-reveal><span>Toutes les questions</span><Arrow /></a>
+    </header>
+    <div class="asks-list">
+      {QUESTIONS.map(({ q, a }) => (
+        <details name="questions">
+          <summary><h3>{q}</h3><i aria-hidden="true"></i></summary>
+          <p>{a}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
