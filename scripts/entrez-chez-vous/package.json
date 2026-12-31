@@ -1,0 +1,20 @@
+{
+  "name": "entrez-chez-vous",
+  "private": true,
+  "description": "Outils de fabrication de la page Entrez chez vous. La page elle-même n'a aucune dépendance à installer.",
+  "scripts": {
+    "autonome": "node autonome.mjs",
+    "modele": "node optimise.mjs out/scene_raw.glb ../../public/demos/entrez-chez-vous/assets/salon.glb",
+    "bibliotheques": "esbuild vendor-entry.js --bundle --format=esm --minify --target=es2020 --legal-comments=eof --outfile=../../public/demos/entrez-chez-vous/vendor/three-r187.min.js"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "esbuild": "0.28.2",
+    "gsap": "3.15.1",
+    "meshoptimizer": "1.3.0",
+    "playwright": "1.63.0",
+    "three": "0.187.0"
+  }
+}

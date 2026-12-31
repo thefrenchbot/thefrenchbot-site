@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<!-- Mode d'emploi et fabrication : scripts/entrez-chez-vous/README.md -->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Entrez chez vous</title>
+<script>if (!/\/$|\.html$/.test(location.pathname)) location.replace(location.pathname + '/' + location.search + location.hash);</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Rénovation haut de gamme : une ligne devient un plan, le plan devient un salon.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="fonts/InterDisplay-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Inter-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="modulepreload" href="vendor/three-r187.min.js">
+<script defer src="vendor/gsap.min.js"></script>
+<script defer src="vendor/ScrollTrigger.min.js"></script>
+<script type="module" src="js/main.js"></script>
+<noscript><link rel="stylesheet" href="css/sans3d.css"></noscript>
+</head>
+<body>
+<header>
+  <a class="marque" href="#haut">Aplomb</a>
+  <button type="button" class="lien" data-contact>Contact</button>
+</header>
+
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<main id="recit">
+  <span id="haut"></span>
+  <div id="titre">
+    <h1>Entrez chez vous.<i aria-hidden="true"></i><b id="ligne" aria-hidden="true"></b></h1>
+    <p id="indice">Faites défiler</p>
+  </div>
+  <script>
+    // Un titre trop long pour l'écran rétrécit jusqu'à tenir. La 3D suit : elle mesure le <h1>.
+    function ajusterTitre() {
+      const h = document.querySelector('h1'); h.style.fontSize = '';
+      const trop = h.offsetWidth / document.documentElement.clientWidth / .9;
+      if (trop > 1) h.style.fontSize = parseFloat(getComputedStyle(h).fontSize) / trop + 'px';
+    }
+    document.fonts.load('600 20px "Inter Display"').then(ajusterTitre);
+  </script>
+
+  <h2 class="legende" id="l1">Tout commence par un&nbsp;trait.</h2>
+  <h2 class="legende" id="l2">Le trait prend de la&nbsp;hauteur.</h2>
+  <h2 class="legende" id="l3"><span>Chêne naturel.</span> <span>Béton brut.</span> <span>Verre.</span></h2>
+  <h2 class="legende" id="l4">Chaque chose trouve sa&nbsp;place.</h2>
+  <h2 class="legende" id="l5">Et la lumière s’installe.</h2>
+
+  <section id="fin">
+    <h2 id="l6">Il ne manque que&nbsp;vous.</h2>
+    <button type="button" id="appel" data-contact><span>Parlons de votre projet</span></button>
+    <svg id="fil" aria-hidden="true"><path pathLength="1"/></svg>
+  </section>
+</main>
+
+<dialog id="contact" aria-labelledby="contact-titre">
+  <button type="button" id="fermer" aria-label="Fermer">
+    <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  </button>
+  <h2 id="contact-titre">Parlons de votre projet</h2>
+  <form>
+    <label>Votre nom<input id="nom" name="nom" autocomplete="name" required></label>
+    <label>Votre e-mail<input id="email" name="email" type="email" autocomplete="email" required></label>
+    <label>Ce que vous voulez changer chez vous<textarea id="projet" name="projet" rows="4"></textarea></label>
+    <button type="submit" class="plein">Envoyer</button>
+    <p id="etat" role="status"></p>
+  </form>
+</dialog>
+</body>
+</html>

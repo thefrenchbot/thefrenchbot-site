@@ -1,0 +1,5 @@
+bpy==5.2.6
+numpy==2.6.0
+scipy==1.18.1
+pillow==13.0.0
+pyoidn==2.5.1.0
